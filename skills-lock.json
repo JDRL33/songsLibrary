@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "chord-pro": {
+      "commit": "347cd7dc4c9b53a42fcc39b332b972c687cf9fdc",
+      "computedHash": "7c21fe8a82667d795333a224367d7c8e899a4233f8b3948cb4c3fa6ed88f0d3d",
+      "skillPath": "skills/chord-pro/SKILL.md",
+      "source": "glincker/ableton-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
