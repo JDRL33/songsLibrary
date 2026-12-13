@@ -8,14 +8,14 @@
  * The importer therefore inserts every `[Chord]` at the exact column the
  * chord occupies in the chord row, i.e. above its syllable in the lyric.
  *
- * Usage: node tools/fetch-cifraclub.mjs <artist-slug> <song-slug> <category> [key] [tempo]
+ * Usage: node tools/fetch-cifraclub.mjs <artist-slug> <song-slug> [key] [tempo] [archivo]
  */
 import fs from "fs";
 import path from "path";
 
-const [, , artist, song, category, keyArg, tempoArg, fileSlugArg] = process.argv;
-if (!artist || !song || !category) {
-  console.error("Usage: node tools/fetch-cifraclub.mjs <artist-slug> <song-slug> <category> [key] [tempo]");
+const [, , artist, song, keyArg, tempoArg, fileSlugArg] = process.argv;
+if (!artist || !song) {
+  console.error("Usage: node tools/fetch-cifraclub.mjs <artist-slug> <song-slug> [key] [tempo] [archivo]");
   process.exit(1);
 }
 
@@ -38,9 +38,9 @@ const titleMatch = html.match(/<title>([^<]+)<\/title>/);
 if (titleMatch) {
   const parts = titleMatch[1].split(" - ");
   if (parts.length >= 2) {
-    const t = parts[0].replace(/\s*\(acordes\)\s*$/, "").trim();
+    const t = decodeEntities(parts[0]).replace(/\s*\(acordes\)\s*$/, "").trim();
     if (t) title = t;
-    if (parts[1]) artistName = parts[1].trim();
+    if (parts[1]) artistName = decodeEntities(parts[1]).trim();
   }
 }
 
@@ -302,7 +302,7 @@ function slugify(s) {
     .replace(/^-|-$/g, "");
 }
 
-const dir = path.join("canciones", category);
+const dir = "canciones";
 fs.mkdirSync(dir, { recursive: true });
 const file = path.join(dir, (fileSlugArg || slugify(title)) + ".cho");
 fs.writeFileSync(file, content, "utf8");

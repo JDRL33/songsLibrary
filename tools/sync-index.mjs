@@ -6,8 +6,8 @@ const rows = out.trim().split("\n").filter(Boolean);
 const section = [
   "## Índice",
   "",
-  "| Canción | Categoría | Tono | Archivo |",
-  "|---|---|---|---|",
+  "| Canción | Tono | Archivo |",
+  "|---|---|---|",
   ...rows,
   "",
 ].join("\n");

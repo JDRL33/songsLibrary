@@ -1,14 +1,11 @@
 # Librería de Canciones Cristianas (ChordPro)
 
-Colección de canciones cristianas en formato [ChordPro](https://www.chordpro.org/) (`.cho`), organizadas por categoría.
+Colección de canciones cristianas en formato [ChordPro](https://www.chordpro.org/) (`.cho`).
 
 ## Estructura
 
 ```text
-canciones/
-  adoracion/   # Canciones de adoración
-  alabanza/    # Canciones de alabanza
-  himnos/      # Himnos tradicionales
+canciones/   # Un archivo .cho por canción
 ```
 
 ## Formato ChordPro
@@ -40,7 +37,7 @@ Cada archivo `.cho` usa directivas y acordes en línea:
 
 ## Cómo agregar una canción
 
-1. Crea un archivo `.cho` dentro de la categoría correspondiente.
+1. Crea un archivo `.cho` dentro de `canciones/`.
 2. Usa nombre en minúsculas y guiones: `mi-cancion.cho`.
 3. Completa al menos `title`, `key` y los acordes sobre la letra.
 
@@ -48,574 +45,1048 @@ Cada archivo `.cho` usa directivas y acordes en línea:
 
 La biblioteca contiene canciones de los siguientes artistas:
 
+- Averly Morillo
 - Barak
+- Christine D'Clario
 - Danilo Montero
+- Elevation Español
 - En Espiritu Y En Verdad
+- Gateway Worship Español
+- Generación 12
+- Grupo Grace
+- Hakuna Group Music
 - Jesús Adrián Romero
+- Marcela Gándara
 - Marco Barrientos
 - Marcos Witt
 - Miel San Marcos
 - Montesanto
+- Oasis Ministry
+- Un Corazón
 
 ## Índice
 
-| Canción | Categoría | Tono | Archivo |
-|---|---|---|---|
-| Abre mis ojos | Adoracion | E | `canciones/adoracion/abre-mis-ojos.cho` |
-| Agnus Dei | Adoracion | A | `canciones/adoracion/agnus-dei-en-espiritu-en-verdad.cho` |
-| Agnus Dei | Adoracion | A | `canciones/adoracion/agnus-dei-marco-barrientos.cho` |
-| Amor Sin Condicion | Adoracion | G | `canciones/adoracion/amor-sin-condicion.cho` |
-| Como David | Adoracion | A | `canciones/adoracion/como-david.cho` |
-| Con Mi Dios | Adoracion | E | `canciones/adoracion/con-mi-dios.cho` |
-| Dame De Beber | Adoracion | D | `canciones/adoracion/dame-de-beber.cho` |
-| Hermoso Eres | Adoracion | A | `canciones/adoracion/hermoso-eres.cho` |
-| Lo Único Que Quiero | Adoracion | F# | `canciones/adoracion/lo-unico-que-quiero.cho` |
-| Mi Universo | Adoracion | G | `canciones/adoracion/mi-universo.cho` |
-| No Hay Lugar Más Alto | Adoracion | B | `canciones/adoracion/no-hay-lugar-mas-alto.cho` |
-| Preciosa Sangre | Adoracion | A | `canciones/adoracion/preciosa-sangre.cho` |
-| Renuévame | Adoracion | D | `canciones/adoracion/renuevame.cho` |
-| Sumergeme | Adoracion | C | `canciones/adoracion/sumergeme.cho` |
-| Tu Fidelidad | Adoracion | D | `canciones/adoracion/tu-fidelidad.cho` |
-| Ven Espíritu Ven | Adoracion | F | `canciones/adoracion/ven-espiritu-ven.cho` |
-| A Danzar | Alabanza | C# | `canciones/alabanza/a-danzar.cho` |
-| A Dios El Padre | Alabanza | F | `canciones/alabanza/a-dios-el-padre.cho` |
-| A Sus Pies | Alabanza | C | `canciones/alabanza/a-sus-pies.cho` |
-| A tí sea la Gloria | Alabanza | A | `canciones/alabanza/a-ti-sea-la-gloria.cho` |
-| A ti | Alabanza | F | `canciones/alabanza/a-ti.cho` |
-| Abba Padre | Alabanza | C | `canciones/alabanza/abba-padre-miel-san-marcos.cho` |
-| Abba Padre | Alabanza | Bb | `canciones/alabanza/abba-padre.cho` |
-| Abre los cielos | Alabanza | Bb | `canciones/alabanza/abre-los-cielos.cho` |
-| Abre Mis Ojos Oh Cristo | Alabanza | E | `canciones/alabanza/abre-mis-ojos-oh-cristo.cho` |
-| Acepta | Alabanza | Bb | `canciones/alabanza/acepta.cho` |
-| Acuérdate | Alabanza | F | `canciones/alabanza/acuerdate.cho` |
-| Admirable | Alabanza | D | `canciones/alabanza/admirable.cho` |
-| Adonai | Alabanza | G | `canciones/alabanza/adonai.cho` |
-| Agradecido | Alabanza | Eb | `canciones/alabanza/agradecido.cho` |
-| Ahora Vuelvo | Alabanza | E | `canciones/alabanza/ahora-vuelvo.cho` |
-| Al Estar Ante Tí | Alabanza | D | `canciones/alabanza/al-estar-ante-ti.cho` |
-| Al Estar Aqui | Alabanza | F# | `canciones/alabanza/al-estar-aqui-marcos-witt.cho` |
-| Al Estar Aquí | Alabanza | A | `canciones/alabanza/al-estar-aqui.cho` |
-| Al Que Es Digno | Alabanza | D | `canciones/alabanza/al-que-es-digno.cho` |
-| Al que está sentado | Alabanza | F | `canciones/alabanza/al-que-esta-sentado.cho` |
-| Al Que Me Ciñe | Alabanza | G | `canciones/alabanza/al-que-me-cine.cho` |
-| Al que murió | Alabanza | D | `canciones/alabanza/al-que-murio.cho` |
-| Al Rey | Alabanza | Bb | `canciones/alabanza/al-rey.cho` |
-| Alabadle | Alabanza | G | `canciones/alabanza/alabadle.cho` |
-| Alabemos | Alabanza | C | `canciones/alabanza/alabemos.cho` |
-| Alegrense | Alabanza | E | `canciones/alabanza/alegrense.cho` |
-| Alegría | Alabanza | C | `canciones/alabanza/alegria.cho` |
-| Aleluya a nuestro Dios | Alabanza | B | `canciones/alabanza/aleluya-a-nuestro-dios.cho` |
-| Aleluya | Alabanza | D | `canciones/alabanza/aleluya-marcos-witt.cho` |
-| Aleluya | Alabanza | F | `canciones/alabanza/aleluya.cho` |
-| Alfa y Omega | Alabanza | D | `canciones/alabanza/alfa-y-omega.cho` |
-| Algo Está Cayendo Aquí | Alabanza | G | `canciones/alabanza/algo-esta-cayendo-aqui.cho` |
-| Algo Más | Alabanza | F | `canciones/alabanza/algo-mas.cho` |
-| Algo Sucede | Alabanza | B | `canciones/alabanza/algo-sucede.cho` |
-| Alzad Oh Puertas | Alabanza | Eb | `canciones/alabanza/alzad-oh-puertas.cho` |
-| Amamos tu presencia | Alabanza | E | `canciones/alabanza/amamos-tu-presencia.cho` |
-| Amanece | Alabanza | E | `canciones/alabanza/amanece.cho` |
-| Amante de ti, Senhor | Alabanza | A | `canciones/alabanza/amante-de-ti-senhor.cho` |
-| Amarte más | Alabanza | F | `canciones/alabanza/amarte-mas.cho` |
-| Amo A Cristo | Alabanza | C | `canciones/alabanza/amo-a-cristo.cho` |
-| Amor Eterno | Alabanza | E | `canciones/alabanza/amor-eterno.cho` |
-| Apasionados | Alabanza | D | `canciones/alabanza/apasionados.cho` |
-| Aqui estoy | Alabanza | E | `canciones/alabanza/aqui-estoy-marco-barrientos.cho` |
-| Aqui estoy otra vez | Alabanza | F | `canciones/alabanza/aqui-estoy-otra-vez.cho` |
-| Aquí Estoy | Alabanza | A | `canciones/alabanza/aqui-estoy.cho` |
-| Así te anhelo | Alabanza | F# | `canciones/alabanza/asi-te-anhelo.cho` |
-| Asombrado estoy de tí | Alabanza | F | `canciones/alabanza/asombrado-estoy-de-ti.cho` |
-| Aumenta Mi Fé | Alabanza | F | `canciones/alabanza/aumenta-mi-fe.cho` |
-| Avivanos | Alabanza | E | `canciones/alabanza/avivanos.cho` |
-| Ayer Te Vi | Alabanza | Eb | `canciones/alabanza/ayer-te-vi.cho` |
-| Ayúdame | Alabanza | F | `canciones/alabanza/ayudame.cho` |
-| Bajo sus pies | Alabanza | G | `canciones/alabanza/bajo-sus-pies.cho` |
-| Baruch Hashem | Alabanza | A | `canciones/alabanza/baruch-hashem.cho` |
-| Bautizados En Fuego | Alabanza | D | `canciones/alabanza/bautizados-en-fuego.cho` |
-| Bautizame | Alabanza | A | `canciones/alabanza/bautizame.cho` |
-| Bendito Jesús | Alabanza | B | `canciones/alabanza/bendito-jesus.cho` |
-| Bienaventurado | Alabanza | C | `canciones/alabanza/bienaventurado.cho` |
-| Bienvenido Espíritu Santo (Part. Marco Barrientos) | Alabanza | C | `canciones/alabanza/bienvenido-espiritu-santo-part-marco-barrientos.cho` |
-| Bigger than my imagination | Alabanza | Bb | `canciones/alabanza/bigger-than-my-imagination.cho` |
-| Bondadoso Dios | Alabanza | Bb | `canciones/alabanza/bondadoso-dios.cho` |
-| Brilla | Alabanza | G | `canciones/alabanza/brilla.cho` |
-| Bueno es alabar | Alabanza | G | `canciones/alabanza/bueno-es-alabar.cho` |
-| Buscando Refugio | Alabanza | B | `canciones/alabanza/buscando-refugio.cho` |
-| Cada Dia | Alabanza | C | `canciones/alabanza/cada-dia.cho` |
-| Cada mañana | Alabanza | D | `canciones/alabanza/cada-manana.cho` |
-| Caigo Rendido | Alabanza | G | `canciones/alabanza/caigo-rendido.cho` |
-| Canción a Dios | Alabanza | G | `canciones/alabanza/cancion-a-dios.cho` |
-| Canta Al Señor | Alabanza | A | `canciones/alabanza/canta-al-senor.cho` |
-| Cantad Alegres | Alabanza | Eb | `canciones/alabanza/cantad-alegres.cho` |
-| Cantare de Tu Amor | Alabanza | C | `canciones/alabanza/cantare-de-tu-amor.cho` |
-| Cantaremos de tu amor | Alabanza | G | `canciones/alabanza/cantaremos-de-tu-amor.cho` |
-| Celebrad a Cristo | Alabanza | E | `canciones/alabanza/celebrad-a-cristo.cho` |
-| Celebraré Tu Amor | Alabanza | A | `canciones/alabanza/celebrare-tu-amor.cho` |
-| Cerca de Jesus | Alabanza | D | `canciones/alabanza/cerca-de-jesus.cho` |
-| Cerca de Ti | Alabanza | G | `canciones/alabanza/cerca-de-ti.cho` |
-| Cielo y tierra | Alabanza | F | `canciones/alabanza/cielo-y-tierra.cho` |
-| Clamamos | Alabanza | C | `canciones/alabanza/clamamos.cho` |
-| Como Búfalo | Alabanza | Bb | `canciones/alabanza/como-bufalo.cho` |
-| Como David (Part. Jairo High) | Alabanza | A | `canciones/alabanza/como-david-part-jairo-high.cho` |
-| Como el ciervo | Alabanza | G | `canciones/alabanza/como-el-ciervo.cho` |
-| Como en el cielo | Alabanza | C | `canciones/alabanza/como-en-el-cielo.cho` |
-| Como La Brisa | Alabanza | D | `canciones/alabanza/como-la-brisa.cho` |
-| Como Te Lo Puedo Decir | Alabanza | G | `canciones/alabanza/como-te-lo-puedo-decir.cho` |
-| Como tu no hay nadie | Alabanza | A | `canciones/alabanza/como-tu-no-hay-nadie.cho` |
-| Con Brazo Fuerte | Alabanza | F | `canciones/alabanza/con-brazo-fuerte.cho` |
-| Con Manos Vacías | Alabanza | G | `canciones/alabanza/con-manos-vacias.cho` |
-| Con mis manos levantadas | Alabanza | E | `canciones/alabanza/con-mis-manos-levantadas.cho` |
-| Con Poder | Alabanza | B | `canciones/alabanza/con-poder.cho` |
-| Con Tu Sangre | Alabanza | C | `canciones/alabanza/con-tu-sangre.cho` |
-| Con voz de mando | Alabanza | D | `canciones/alabanza/con-voz-de-mando.cho` |
-| Crece Mas Mi Amor Por Ti | Alabanza | A | `canciones/alabanza/crece-mas-mi-amor-por-ti.cho` |
-| Creo en Ti | Alabanza | E | `canciones/alabanza/creo-en-ti.cho` |
-| Cristo, Altísimo Señor | Alabanza | E | `canciones/alabanza/cristo-altisimo-senor.cho` |
-| Cristo Es Mi Señor | Alabanza | D | `canciones/alabanza/cristo-es-mi-senor.cho` |
-| Cristo Yo Te Amo | Alabanza | G | `canciones/alabanza/cristo-yo-te-amo.cho` |
-| Cuán Bello Es El Señor | Alabanza | D | `canciones/alabanza/cuan-bello-es-el-senor.cho` |
-| Cuán Grande Es Dios | Alabanza | C | `canciones/alabanza/cuan-grande-es-dios.cho` |
-| Cuando Pienso | Alabanza | A | `canciones/alabanza/cuando-pienso.cho` |
-| Cuando veo tu amor | Alabanza | B | `canciones/alabanza/cuando-veo-tu-amor.cho` |
-| Cuanto Amo Tu Ley | Alabanza | F | `canciones/alabanza/cuanto-amo-tu-ley.cho` |
-| Cuenta Conmigo | Alabanza | Ab | `canciones/alabanza/cuenta-conmigo.cho` |
-| Dame Este Monte | Alabanza | A | `canciones/alabanza/dame-este-monte.cho` |
-| Dame Tus Ojos | Alabanza | C | `canciones/alabanza/dame-tus-ojos.cho` |
-| Damos Honor A Tí | Alabanza | G | `canciones/alabanza/damos-honor-a-ti.cho` |
-| Danzare, Cantare | Alabanza | B | `canciones/alabanza/danzare-cantare.cho` |
-| Danzo En El Río | Alabanza | D | `canciones/alabanza/danzo-en-el-rio.cho` |
-| De Gloria En Gloria | Alabanza | Bb | `canciones/alabanza/de-gloria-en-gloria-marco-barrientos.cho` |
-| De Gloria En Gloria | Alabanza | D | `canciones/alabanza/de-gloria-en-gloria-marcos-witt.cho` |
-| De Hombro a Hombro | Alabanza | F | `canciones/alabanza/de-hombro-a-hombro.cho` |
-| De Tal Manera | Alabanza | C | `canciones/alabanza/de-tal-manera.cho` |
-| De Ti Dependo | Alabanza | F# | `canciones/alabanza/de-ti-dependo.cho` |
-| Derrama de Tu Fuego | Alabanza | Eb | `canciones/alabanza/derrama-de-tu-fuego.cho` |
-| Derrama de Tu Gloria | Alabanza | F | `canciones/alabanza/derrama-de-tu-gloria.cho` |
-| Derramo El Perfume | Alabanza | Bb | `canciones/alabanza/derramo-el-perfume.cho` |
-| Desciende Espíritu Santo | Alabanza | F# | `canciones/alabanza/desciende-espiritu-santo.cho` |
-| Desciende | Alabanza | C | `canciones/alabanza/desciende-miel-san-marcos.cho` |
-| Desciende | Alabanza | E | `canciones/alabanza/desciende.cho` |
-| Desde el cielo | Alabanza | E | `canciones/alabanza/desde-el-cielo.cho` |
-| Desesperado | Alabanza | B | `canciones/alabanza/desesperado.cho` |
-| Dia de Jubileo | Alabanza | G | `canciones/alabanza/dia-de-jubileo.cho` |
-| Dia Feliz | Alabanza | C | `canciones/alabanza/dia-feliz.cho` |
-| Digno de Adorar | Alabanza | D | `canciones/alabanza/digno-de-adorar.cho` |
-| Digno Eres Señor | Alabanza | A | `canciones/alabanza/digno-eres-senor.cho` |
-| Digno es él | Alabanza | G | `canciones/alabanza/digno-es-el.cho` |
-| Digno y Santo | Alabanza | G | `canciones/alabanza/digno-y-santo.cho` |
-| Dios al mundo amó | Alabanza | D | `canciones/alabanza/dios-al-mundo-amo.cho` |
-| Dios de Amor | Alabanza | G | `canciones/alabanza/dios-de-amor.cho` |
-| Dios De Lo Imposible | Alabanza | Bb | `canciones/alabanza/dios-de-lo-imposible.cho` |
-| Dios de mi salvación | Alabanza | D | `canciones/alabanza/dios-de-mi-salvacion.cho` |
-| Dios De Pactos | Alabanza | A | `canciones/alabanza/dios-de-pactos.cho` |
-| Dios En Casa | Alabanza | C | `canciones/alabanza/dios-en-casa.cho` |
-| Dios En Todo Tiempo | Alabanza | B | `canciones/alabanza/dios-en-todo-tiempo.cho` |
-| Dios Es Mas Grande | Alabanza | C | `canciones/alabanza/dios-es-mas-grande.cho` |
-| Dios esta aquí | Alabanza | A | `canciones/alabanza/dios-esta-aqui.cho` |
-| Dios ha Sido Bueno | Alabanza | F | `canciones/alabanza/dios-ha-sido-bueno.cho` |
-| Dios há sido fiel | Alabanza | C | `canciones/alabanza/dios-ha-sido-fiel.cho` |
-| Dios Háblame | Alabanza | A | `canciones/alabanza/dios-hablame.cho` |
-| Dios Imparable | Alabanza | A | `canciones/alabanza/dios-imparable.cho` |
-| Dios no está muerto | Alabanza | F# | `canciones/alabanza/dios-no-esta-muerto.cho` |
-| Dios | Alabanza | C | `canciones/alabanza/dios.cho` |
-| Directo Al Corazon | Alabanza | G | `canciones/alabanza/directo-al-corazon.cho` |
-| ¿Dónde está Dios? | Alabanza | E | `canciones/alabanza/donde-esta-dios.cho` |
-| Dulce Amor | Alabanza | Eb | `canciones/alabanza/dulce-amor.cho` |
-| Dulce Refugio | Alabanza | C | `canciones/alabanza/dulce-refugio.cho` |
-| Echad La Hoz | Alabanza | C | `canciones/alabanza/echad-la-hoz.cho` |
-| El aire de tu casa | Alabanza | Ab | `canciones/alabanza/el-aire-de-tu-casa.cho` |
-| El Amado Viene | Alabanza | A | `canciones/alabanza/el-amado-viene.cho` |
-| El anhelo de mi voz | Alabanza | C | `canciones/alabanza/el-anhelo-de-mi-voz.cho` |
-| El Brillo de Mis Ojos | Alabanza | D | `canciones/alabanza/el-brillo-de-mis-ojos.cho` |
-| El Deseado de las Naciones | Alabanza | E | `canciones/alabanza/el-deseado-de-las-naciones.cho` |
-| El Es El Rey | Alabanza | G | `canciones/alabanza/el-es-el-rey-jesus-adrian-romero.cho` |
-| El Es El Rey | Alabanza | G | `canciones/alabanza/el-es-el-rey.cho` |
-| El Gozo Del Señor | Alabanza | A | `canciones/alabanza/el-gozo-del-senor.cho` |
-| El Gran Yo Soy | Alabanza | D | `canciones/alabanza/el-gran-yo-soy.cho` |
-| El Jardin | Alabanza | D | `canciones/alabanza/el-jardin.cho` |
-| El Monte Del Señor | Alabanza | A | `canciones/alabanza/el-monte-del-senor.cho` |
-| El que lavó mis pies | Alabanza | Bb | `canciones/alabanza/el-que-lavo-mis-pies.cho` |
-| El Rey Gobierna Todo | Alabanza | C | `canciones/alabanza/el-rey-gobierna-todo.cho` |
-| El Santo de Israel | Alabanza | A | `canciones/alabanza/el-santo-de-israel.cho` |
-| El Señor Es Mi Pastor | Alabanza | C | `canciones/alabanza/el-senor-es-mi-pastor.cho` |
-| El Señor es mi rey | Alabanza | B | `canciones/alabanza/el-senor-es-mi-rey.cho` |
-| En El Estoy Seguro | Alabanza | C | `canciones/alabanza/en-el-estoy-seguro.cho` |
-| En La Azotea | Alabanza | A | `canciones/alabanza/en-la-azotea.cho` |
-| En Los Montes, En Los Valles | Alabanza | D | `canciones/alabanza/en-los-montes-en-los-valles.cho` |
-| En Tí | Alabanza | G | `canciones/alabanza/en-ti.cho` |
-| En Tu Abrazo | Alabanza | B | `canciones/alabanza/en-tu-abrazo.cho` |
-| En Tu Luz | Alabanza | E | `canciones/alabanza/en-tu-luz.cho` |
-| En tu presencia | Alabanza | D | `canciones/alabanza/en-tu-presencia-marco-barrientos.cho` |
-| En Tu Presencia | Alabanza | D | `canciones/alabanza/en-tu-presencia.cho` |
-| En una sola voz | Alabanza | A | `canciones/alabanza/en-una-sola-voz.cho` |
-| Enamorame | Alabanza | E | `canciones/alabanza/enamorame.cho` |
-| Enciende Una Luz | Alabanza | G | `canciones/alabanza/enciende-una-luz.cho` |
-| Enviame a Mi | Alabanza | E | `canciones/alabanza/enviame-a-mi.cho` |
-| Eras Tú | Alabanza | C | `canciones/alabanza/eras-tu.cho` |
-| Eres Bueno | Alabanza | D | `canciones/alabanza/eres-bueno.cho` |
-| Eres Dios | Alabanza | D | `canciones/alabanza/eres-dios-miel-san-marcos.cho` |
-| Eres Dios | Alabanza | G# | `canciones/alabanza/eres-dios.cho` |
-| Eres la fuente | Alabanza | Eb | `canciones/alabanza/eres-la-fuente.cho` |
-| Eres mi padre | Alabanza | Db | `canciones/alabanza/eres-mi-padre.cho` |
-| Eres Mi Pastor (part. Kim Richards) | Alabanza | G | `canciones/alabanza/eres-mi-pastor-part-kim-richards.cho` |
-| Eres mi sanador | Alabanza | C | `canciones/alabanza/eres-mi-sanador.cho` |
-| Eres Santo | Alabanza | A | `canciones/alabanza/eres-santo.cho` |
-| Eres Suficiente | Alabanza | B | `canciones/alabanza/eres-suficiente.cho` |
-| Eres Todopoderoso | Alabanza | G | `canciones/alabanza/eres-todopoderoso.cho` |
-| Eres Tú | Alabanza | G# | `canciones/alabanza/eres-tu.cho` |
-| Es aquí, es ahora | Alabanza | A | `canciones/alabanza/es-aqui-es-ahora.cho` |
-| Es grande | Alabanza | G | `canciones/alabanza/es-grande.cho` |
-| Es Jesús | Alabanza | G | `canciones/alabanza/es-jesus.cho` |
-| Es Navidad | Alabanza | Bb | `canciones/alabanza/es-navidad.cho` |
-| Es por tí | Alabanza | Db | `canciones/alabanza/es-por-ti.cho` |
-| Es por tu amor | Alabanza | F | `canciones/alabanza/es-por-tu-amor.cho` |
-| Es por tu gracia | Alabanza | E | `canciones/alabanza/es-por-tu-gracia.cho` |
-| Es tiempo de amar | Alabanza | G | `canciones/alabanza/es-tiempo-de-amar.cho` |
-| Es tu presencia | Alabanza | G | `canciones/alabanza/es-tu-presencia.cho` |
-| Escalera Con Las Nubes | Alabanza | B | `canciones/alabanza/escalera-con-las-nubes.cho` |
-| Escribiré mil canciones | Alabanza | E | `canciones/alabanza/escribire-mil-canciones.cho` |
-| Escucharte hablar | Alabanza | G | `canciones/alabanza/escucharte-hablar.cho` |
-| Espérame | Alabanza | E | `canciones/alabanza/esperame.cho` |
-| Esperar en ti | Alabanza | G | `canciones/alabanza/esperar-en-ti.cho` |
-| Espíritu Santo ven | Alabanza | E | `canciones/alabanza/espiritu-santo-ven.cho` |
-| Este dia especial | Alabanza | B | `canciones/alabanza/este-dia-especial.cho` |
-| Este Es El Dia | Alabanza | C# | `canciones/alabanza/este-es-el-dia.cho` |
-| Exaltado Estás | Alabanza | C | `canciones/alabanza/exaltado-estas.cho` |
-| Exaltate | Alabanza | G | `canciones/alabanza/exaltate.cho` |
-| Fiesta En El Desierto | Alabanza | C# | `canciones/alabanza/fiesta-en-el-desierto.cho` |
-| Fiesta | Alabanza | C | `canciones/alabanza/fiesta.cho` |
-| Fue en la cruz | Alabanza | C | `canciones/alabanza/fue-en-la-cruz.cho` |
-| Fue Por Mi | Alabanza | F | `canciones/alabanza/fue-por-mi.cho` |
-| Fuente de vida | Alabanza | G | `canciones/alabanza/fuente-de-vida.cho` |
-| Fuerza de Vida | Alabanza | Ab | `canciones/alabanza/fuerza-de-vida.cho` |
-| Generación Que Danza | Alabanza | D | `canciones/alabanza/generacion-que-danza.cho` |
-| Gloria, Reino y Poder | Alabanza | G# | `canciones/alabanza/gloria-reino-y-poder.cho` |
-| Gloria y honor | Alabanza | D | `canciones/alabanza/gloria-y-honor.cho` |
-| Gloria | Alabanza | Ab | `canciones/alabanza/gloria.cho` |
-| Glorifícate | Alabanza | F | `canciones/alabanza/glorificate-miel-san-marcos.cho` |
-| Glorificate | Alabanza | G | `canciones/alabanza/glorificate.cho` |
-| Graças | Alabanza | G | `canciones/alabanza/gracas.cho` |
-| Gracia | Alabanza | G | `canciones/alabanza/gracia.cho` |
-| Gracias / Tu Fidelidad (part. Un Corazón) | Alabanza | C | `canciones/alabanza/gracias-tu-fidelidad-part-un-corazon.cho` |
-| Grande es el Señor | Alabanza | E | `canciones/alabanza/grande-es-el-senor.cho` |
-| Grande Y Fuerte | Alabanza | A | `canciones/alabanza/grande-y-fuerte.cho` |
-| Grandes Cosas | Alabanza | D | `canciones/alabanza/grandes-cosas.cho` |
-| Hacemos Hoy | Alabanza | F | `canciones/alabanza/hacemos-hoy.cho` |
-| Has Aumentado | Alabanza | G | `canciones/alabanza/has-aumentado-jesus-adrian-romero.cho` |
-| Has Aumentado | Alabanza | G | `canciones/alabanza/has-aumentado.cho` |
-| Has Cambiado | Alabanza | G# | `canciones/alabanza/has-cambiado.cho` |
-| Hasta Acabar Mi Viaje | Alabanza | F | `canciones/alabanza/hasta-acabar-mi-viaje.cho` |
-| Hasta ver tu gloria | Alabanza | G | `canciones/alabanza/hasta-ver-tu-gloria.cho` |
-| Hay Libertad | Alabanza | C | `canciones/alabanza/hay-libertad.cho` |
-| Hay Momentos | Alabanza | C | `canciones/alabanza/hay-momentos.cho` |
-| Hay poder | Alabanza | A | `canciones/alabanza/hay-poder.cho` |
-| Hay Victoria | Alabanza | A | `canciones/alabanza/hay-victoria.cho` |
-| Heme Aqui | Alabanza | G | `canciones/alabanza/heme-aqui.cho` |
-| Hombres de Compromiso | Alabanza | G | `canciones/alabanza/hombres-de-compromiso.cho` |
-| Hosanna | Alabanza | B | `canciones/alabanza/hosanna.cho` |
-| Hoy Y Siempre Te Alabaré | Alabanza | G | `canciones/alabanza/hoy-y-siempre-te-alabare.cho` |
-| Hoy | Alabanza | C | `canciones/alabanza/hoy.cho` |
-| Ilumina | Alabanza | D | `canciones/alabanza/ilumina.cho` |
-| Incomparable Dios | Alabanza | G | `canciones/alabanza/incomparable-dios.cho` |
-| Increible | Alabanza | Db | `canciones/alabanza/increible.cho` |
-| Infinito Dios | Alabanza | C | `canciones/alabanza/infinito-dios.cho` |
-| Invencible | Alabanza | D | `canciones/alabanza/invencible.cho` |
-| Jehová de los ejércitos | Alabanza | C | `canciones/alabanza/jehova-de-los-ejercitos.cho` |
-| Jesucristo | Alabanza | D | `canciones/alabanza/jesucristo.cho` |
-| Jesus es el señor | Alabanza | G | `canciones/alabanza/jesus-es-el-senor-marcos-witt.cho` |
-| Jesús es el Señor | Alabanza | C | `canciones/alabanza/jesus-es-el-senor.cho` |
-| Jesús Es Mi Rey Soberano | Alabanza | A | `canciones/alabanza/jesus-es-mi-rey-soberano.cho` |
-| Jesús | Alabanza | B | `canciones/alabanza/jesus-jesus-adrian-romero.cho` |
-| Jesús | Alabanza | Bb | `canciones/alabanza/jesus-marcos-witt.cho` |
-| Jesús (part. Marcos Vidal) | Alabanza | B | `canciones/alabanza/jesus-part-marcos-vidal.cho` |
-| Jesús Salva | Alabanza | D | `canciones/alabanza/jesus-salva.cho` |
-| Jesús | Alabanza | C | `canciones/alabanza/jesus.cho` |
-| Júbilo (part. Maverick City Música) | Alabanza | D | `canciones/alabanza/jubilo-part-maverick-city-musica.cho` |
-| Junto a Tus Pies | Alabanza | C | `canciones/alabanza/junto-a-tus-pies.cho` |
-| La Anunciación | Alabanza | D | `canciones/alabanza/la-anunciacion.cho` |
-| La Bendición | Alabanza | D | `canciones/alabanza/la-bendicion.cho` |
-| La Casa de Dios | Alabanza | D | `canciones/alabanza/la-casa-de-dios.cho` |
-| La Cosecha | Alabanza | A | `canciones/alabanza/la-cosecha.cho` |
-| La Fuerza De Tu Amor | Alabanza | D | `canciones/alabanza/la-fuerza-de-tu-amor.cho` |
-| La Niña Y El Lobo | Alabanza | G | `canciones/alabanza/la-nina-y-el-lobo.cho` |
-| La Sunamita (part. Alex Marquez) | Alabanza | Ab | `canciones/alabanza/la-sunamita-part-alex-marquez.cho` |
-| La Tierra Canta | Alabanza | B | `canciones/alabanza/la-tierra-canta.cho` |
-| La Unica Razon | Alabanza | A | `canciones/alabanza/la-unica-razon.cho` |
-| Las naciones proclamen | Alabanza | C | `canciones/alabanza/las-naciones-proclamen.cho` |
-| Lávame | Alabanza | D | `canciones/alabanza/lavame.cho` |
-| Leche Y Miel | Alabanza | D | `canciones/alabanza/leche-y-miel.cho` |
-| Levántate Señor | Alabanza | A | `canciones/alabanza/levantate-senor.cho` |
-| Levántate Y Resplandece | Alabanza | C# | `canciones/alabanza/levantate-y-resplandece.cho` |
-| Levantaté y Salvame | Alabanza | C | `canciones/alabanza/levantate-y-salvame.cho` |
-| Levántate | Alabanza | Eb | `canciones/alabanza/levantate.cho` |
-| Libertad | Alabanza | F | `canciones/alabanza/libertad.cho` |
-| Libre | Alabanza | C | `canciones/alabanza/libre-miel-san-marcos.cho` |
-| Libre Soy | Alabanza | C | `canciones/alabanza/libre-soy.cho` |
-| Libre | Alabanza | G | `canciones/alabanza/libre.cho` |
-| Llegó El Tiempo | Alabanza | F | `canciones/alabanza/llego-el-tiempo.cho` |
-| Lo hiciste por mí | Alabanza | B | `canciones/alabanza/lo-hiciste-por-mi.cho` |
-| Lord I Seek You | Alabanza | D | `canciones/alabanza/lord-i-seek-you.cho` |
-| Los carros del Faraón | Alabanza | D | `canciones/alabanza/los-carros-del-faraon.cho` |
-| Los muros caen | Alabanza | A | `canciones/alabanza/los-muros-caen.cho` |
-| Los Muros Caerán | Alabanza | C | `canciones/alabanza/los-muros-caeran.cho` |
-| Majestuoso, Poderoso | Alabanza | D | `canciones/alabanza/majestuoso-poderoso.cho` |
-| Manda Lluvia | Alabanza | D | `canciones/alabanza/manda-lluvia.cho` |
-| Manda tu Fuego | Alabanza | Bb | `canciones/alabanza/manda-tu-fuego.cho` |
-| Maravillado estoy de ti | Alabanza | G | `canciones/alabanza/maravillado-estoy-de-ti.cho` |
-| Mas El Dios de Toda Gracia | Alabanza | A | `canciones/alabanza/mas-el-dios-de-toda-gracia.cho` |
-| Mas Que Palabras | Alabanza | G | `canciones/alabanza/mas-que-palabras.cho` |
-| Mas Que Un Concepto | Alabanza | G | `canciones/alabanza/mas-que-un-concepto.cho` |
-| Mayor es El | Alabanza | Bb | `canciones/alabanza/mayor-es-el.cho` |
-| Me Acerco | Alabanza | A | `canciones/alabanza/me-acerco.cho` |
-| Me enamoro más | Alabanza | D | `canciones/alabanza/me-enamoro-mas.cho` |
-| Me Gozaré | Alabanza | E | `canciones/alabanza/me-gozare.cho` |
-| Me Gusta Estar En Tu Casa | Alabanza | G | `canciones/alabanza/me-gusta-estar-en-tu-casa.cho` |
-| Me Has Atraido Jesus | Alabanza | G | `canciones/alabanza/me-has-atraido-jesus.cho` |
-| Me has llamado a conocerte | Alabanza | C | `canciones/alabanza/me-has-llamado-a-conocerte.cho` |
-| Me sanaste con tu bien | Alabanza | A | `canciones/alabanza/me-sanaste-con-tu-bien.cho` |
-| Me vuelvo a tí | Alabanza | C# | `canciones/alabanza/me-vuelvo-a-ti.cho` |
-| Mereces Gloria | Alabanza | G | `canciones/alabanza/mereces-gloria.cho` |
-| Mesias | Alabanza | F# | `canciones/alabanza/mesias.cho` |
-| Mi Anhelo | Alabanza | G | `canciones/alabanza/mi-anhelo.cho` |
-| Mi Corazón Te Canta | Alabanza | Ab | `canciones/alabanza/mi-corazon-te-canta.cho` |
-| Mi Día | Alabanza | E | `canciones/alabanza/mi-dia.cho` |
-| Mi Dios es refugio | Alabanza | A | `canciones/alabanza/mi-dios-es-refugio.cho` |
-| Mi Entorno | Alabanza | G | `canciones/alabanza/mi-entorno.cho` |
-| Mi Fe Se Gastó | Alabanza | G | `canciones/alabanza/mi-fe-se-gasto.cho` |
-| Mi Gozo | Alabanza | D | `canciones/alabanza/mi-gozo.cho` |
-| Mi Herencia | Alabanza | G | `canciones/alabanza/mi-herencia.cho` |
-| Mi Pan, Mi Luz | Alabanza | A | `canciones/alabanza/mi-pan-mi-luz.cho` |
-| MI Primer amor | Alabanza | A | `canciones/alabanza/mi-primer-amor.cho` |
-| Mi Refugio (part. Josh Morales y Sam Rivera) | Alabanza | C | `canciones/alabanza/mi-refugio-part-josh-morales-y-sam-rivera.cho` |
-| Mi Vida Te Daré | Alabanza | G | `canciones/alabanza/mi-vida-te-dare.cho` |
-| Mil Gracias | Alabanza | C# | `canciones/alabanza/mil-gracias.cho` |
-| Mira Nomás | Alabanza | D | `canciones/alabanza/mira-nomas.cho` |
-| Mira | Alabanza | G | `canciones/alabanza/mira.cho` |
-| Motivo de mi cancion | Alabanza | E | `canciones/alabanza/motivo-de-mi-cancion.cho` |
-| Muéstrame tu rostro | Alabanza | F# | `canciones/alabanza/muestrame-tu-rostro.cho` |
-| Muévete | Alabanza | A | `canciones/alabanza/muevete.cho` |
-| Mundo Interior | Alabanza | C# | `canciones/alabanza/mundo-interior.cho` |
-| Música del cielo | Alabanza | E | `canciones/alabanza/musica-del-cielo.cho` |
-| Nada Es Imposible | Alabanza | Bb | `canciones/alabanza/nada-es-imposible.cho` |
-| Nada Soy Sin Tí | Alabanza | G | `canciones/alabanza/nada-soy-sin-ti.cho` |
-| Nadie Como Tú | Alabanza | G | `canciones/alabanza/nadie-como-tu.cho` |
-| Ni ojo vió | Alabanza | G | `canciones/alabanza/ni-ojo-vio.cho` |
-| No a Nosotros | Alabanza | A | `canciones/alabanza/no-a-nosotros.cho` |
-| No Callaré | Alabanza | A | `canciones/alabanza/no-callare.cho` |
-| No cambiaría | Alabanza | C | `canciones/alabanza/no-cambiaria.cho` |
-| No Es Como Yo | Alabanza | E | `canciones/alabanza/no-es-como-yo.cho` |
-| No Hay Argumento | Alabanza | D | `canciones/alabanza/no-hay-argumento.cho` |
-| No Hay Lugar Mas Grande | Alabanza | A | `canciones/alabanza/no-hay-lugar-mas-grande.cho` |
-| No Hay Nadie Como Tu | Alabanza | G | `canciones/alabanza/no-hay-nadie-como-tu.cho` |
-| No Hay Paredes | Alabanza | F | `canciones/alabanza/no-hay-paredes.cho` |
-| No me daba cuenta | Alabanza | Ab | `canciones/alabanza/no-me-daba-cuenta.cho` |
-| No me iré | Alabanza | Bb | `canciones/alabanza/no-me-ire.cho` |
-| No merecía tanto amor | Alabanza | E | `canciones/alabanza/no-merecia-tanto-amor.cho` |
-| No Necesito Mucho | Alabanza | E | `canciones/alabanza/no-necesito-mucho.cho` |
-| No podria vivir | Alabanza | Bb | `canciones/alabanza/no-podria-vivir.cho` |
-| No Soy Huérfano | Alabanza | E | `canciones/alabanza/no-soy-huerfano.cho` |
-| Nuestro Dios | Alabanza | G | `canciones/alabanza/nuestro-dios-marco-barrientos.cho` |
-| Nuestro Dios | Alabanza | E | `canciones/alabanza/nuestro-dios.cho` |
-| Nuestro Padre Eres Tú | Alabanza | D | `canciones/alabanza/nuestro-padre-eres-tu.cho` |
-| Nuestro Salvador | Alabanza | A | `canciones/alabanza/nuestro-salvador.cho` |
-| Padre En Tí | Alabanza | F | `canciones/alabanza/padre-en-ti.cho` |
-| Pan de Vida | Alabanza | G | `canciones/alabanza/pan-de-vida.cho` |
-| Pausa En La Eternidad | Alabanza | A | `canciones/alabanza/pausa-en-la-eternidad.cho` |
-| Pegado A Ti | Alabanza | F | `canciones/alabanza/pegado-a-ti.cho` |
-| Perdonados | Alabanza | D | `canciones/alabanza/perdonados.cho` |
-| Perfume a Tus Pies | Alabanza | E | `canciones/alabanza/perfume-a-tus-pies.cho` |
-| Poderoso de Israel | Alabanza | C | `canciones/alabanza/poderoso-de-israel.cho` |
-| Poderoso Dios | Alabanza | C | `canciones/alabanza/poderoso-dios-marco-barrientos.cho` |
-| Poderoso Dios | Alabanza | C | `canciones/alabanza/poderoso-dios.cho` |
-| Poderoso | Alabanza | G | `canciones/alabanza/poderoso.cho` |
-| Poema de salvación | Alabanza | D | `canciones/alabanza/poema-de-salvacion.cho` |
-| Porque para siempre | Alabanza | E | `canciones/alabanza/porque-para-siempre-marcos-witt.cho` |
-| Porque Para Siempre | Alabanza | G | `canciones/alabanza/porque-para-siempre.cho` |
-| Porque tu eres bueno | Alabanza | A | `canciones/alabanza/porque-tu-eres-bueno.cho` |
-| Prefiero a Cristo | Alabanza | G | `canciones/alabanza/prefiero-a-cristo.cho` |
-| Proezas | Alabanza | A | `canciones/alabanza/proezas.cho` |
-| Puestos los ojos en Jesús | Alabanza | F | `canciones/alabanza/puestos-los-ojos-en-jesus.cho` |
-| Que Baje El Cielo | Alabanza | D | `canciones/alabanza/que-baje-el-cielo.cho` |
-| Que brille Jesús | Alabanza | A | `canciones/alabanza/que-brille-jesus.cho` |
-| Qué Dulce | Alabanza | A | `canciones/alabanza/que-dulce.cho` |
-| Que Huyan Los Fantasmas | Alabanza | A | `canciones/alabanza/que-huyan-los-fantasmas.cho` |
-| Que lindo es mi Cristo | Alabanza | F | `canciones/alabanza/que-lindo-es-mi-cristo.cho` |
-| Que los cielos se abran hoy | Alabanza | D | `canciones/alabanza/que-los-cielos-se-abran-hoy.cho` |
-| Que Ruja El Leon | Alabanza | A | `canciones/alabanza/que-ruja-el-leon.cho` |
-| Que Seas Mi Hogar | Alabanza | G | `canciones/alabanza/que-seas-mi-hogar.cho` |
-| Que Seria De Mi | Alabanza | G | `canciones/alabanza/que-seria-de-mi.cho` |
-| Que Tu Río Fluya | Alabanza | D | `canciones/alabanza/que-tu-rio-fluya.cho` |
-| Quién como Tú? | Alabanza | G# | `canciones/alabanza/quien-como-tu.cho` |
-| Quién es como tú? | Alabanza | A | `canciones/alabanza/quien-es-como-tu.cho` |
-| Quiero cantar una linda canción | Alabanza | E | `canciones/alabanza/quiero-cantar-una-linda-cancion.cho` |
-| Quiero Entender | Alabanza | G | `canciones/alabanza/quiero-entender.cho` |
-| Quiero Levantar Mis Manos | Alabanza | A | `canciones/alabanza/quiero-levantar-mis-manos.cho` |
-| Quiero llenar tu trono de alabanzas | Alabanza | E | `canciones/alabanza/quiero-llenar-tu-trono-de-alabanzas.cho` |
-| Quiero Proclamar | Alabanza | D | `canciones/alabanza/quiero-proclamar.cho` |
-| Quiero quedarme contigo | Alabanza | B | `canciones/alabanza/quiero-quedarme-contigo.cho` |
-| Quizá | Alabanza | Bb | `canciones/alabanza/quiza.cho` |
-| Rebosa Mi Corazón | Alabanza | D | `canciones/alabanza/rebosa-mi-corazon.cho` |
-| Recibe toda la gloria | Alabanza | B | `canciones/alabanza/recibe-toda-la-gloria.cho` |
-| Regalo Celestial | Alabanza | A | `canciones/alabanza/regalo-celestial.cho` |
-| Regocijate Oh Moradora de Sion | Alabanza | F | `canciones/alabanza/regocijate-oh-moradora-de-sion.cho` |
-| Remolineando | Alabanza | C | `canciones/alabanza/remolineando.cho` |
-| Renuevo Espiritual | Alabanza | A | `canciones/alabanza/renuevo-espiritual.cho` |
-| Restauraras el Santo Lugar | Alabanza | E | `canciones/alabanza/restauraras-el-santo-lugar.cho` |
-| Revelación | Alabanza | A | `canciones/alabanza/revelacion.cho` |
-| Rey de Gloria | Alabanza | G | `canciones/alabanza/rey-de-gloria-marcos-witt.cho` |
-| Rey de gloria | Alabanza | E | `canciones/alabanza/rey-de-gloria.cho` |
-| Rey de Reyes | Alabanza | D | `canciones/alabanza/rey-de-reyes.cho` |
-| Rey Vencedor | Alabanza | D | `canciones/alabanza/rey-vencedor.cho` |
-| Roca eterna | Alabanza | C | `canciones/alabanza/roca-eterna.cho` |
-| Salmo 45 | Alabanza | B | `canciones/alabanza/salmo-45.cho` |
-| Salmo 84 | Alabanza | F# | `canciones/alabanza/salmo-84.cho` |
-| Sana Nuestra Tierra | Alabanza | G | `canciones/alabanza/sana-nuestra-tierra.cho` |
-| Sananos | Alabanza | E | `canciones/alabanza/sananos.cho` |
-| Santo es el que Vive (Acústico) | Alabanza | Bb | `canciones/alabanza/santo-es-el-que-vive-acustico.cho` |
-| Santo Es El Que Vive | Alabanza | Eb | `canciones/alabanza/santo-es-el-que-vive.cho` |
-| Santo, Santo, Santo | Alabanza | D | `canciones/alabanza/santo-santo-santo.cho` |
-| Santo y Poderoso | Alabanza | A | `canciones/alabanza/santo-y-poderoso.cho` |
-| Santo | Alabanza | G | `canciones/alabanza/santo.cho` |
-| Se acaba todo | Alabanza | A | `canciones/alabanza/se-acaba-todo.cho` |
-| Se Desbaratan Mis Suenos | Alabanza | Bb | `canciones/alabanza/se-desbaratan-mis-suenos.cho` |
-| Se Oye En Las Naciones | Alabanza | G | `canciones/alabanza/se-oye-en-las-naciones.cho` |
-| Se quedó conmigo | Alabanza | F | `canciones/alabanza/se-quedo-conmigo.cho` |
-| Sendas Antiguas | Alabanza | E | `canciones/alabanza/sendas-antiguas.cho` |
-| Sentado En Su Trono | Alabanza | G | `canciones/alabanza/sentado-en-su-trono-jesus-adrian-romero.cho` |
-| Sentado En Su Trono | Alabanza | E | `canciones/alabanza/sentado-en-su-trono.cho` |
-| Será Llena La Tierra | Alabanza | C | `canciones/alabanza/sera-llena-la-tierra-marcos-witt.cho` |
-| Sera Llena La Tierra | Alabanza | A | `canciones/alabanza/sera-llena-la-tierra.cho` |
-| Si Hubiera Estado Alli | Alabanza | G | `canciones/alabanza/si-hubiera-estado-alli.cho` |
-| Si Puedes Creer | Alabanza | E | `canciones/alabanza/si-puedes-creer.cho` |
-| Sigues siendo Dios | Alabanza | D | `canciones/alabanza/sigues-siendo-dios.cho` |
-| Silencio Interno | Alabanza | Bb | `canciones/alabanza/silencio-interno.cho` |
-| Simplemente Gracias | Alabanza | C | `canciones/alabanza/simplemente-gracias.cho` |
-| Sin Reservas | Alabanza | F | `canciones/alabanza/sin-reservas.cho` |
-| Sin ti no sé vivir | Alabanza | F# | `canciones/alabanza/sin-ti-no-se-vivir.cho` |
-| Sobre Tu regazo | Alabanza | F# | `canciones/alabanza/sobre-tu-regazo.cho` |
-| Sobrenatural | Alabanza | G | `canciones/alabanza/sobrenatural.cho` |
-| Solo El Eco | Alabanza | Bb | `canciones/alabanza/solo-el-eco.cho` |
-| Solo En Tí | Alabanza | C | `canciones/alabanza/solo-en-ti.cho` |
-| Sólo hay uno | Alabanza | A | `canciones/alabanza/solo-hay-uno.cho` |
-| Sólo pienso en tí | Alabanza | Eb | `canciones/alabanza/solo-pienso-en-ti.cho` |
-| Solo Por Tu Sangre | Alabanza | Bb | `canciones/alabanza/solo-por-tu-sangre.cho` |
-| Sólo tu eres mi Dios | Alabanza | G | `canciones/alabanza/solo-tu-eres-mi-dios.cho` |
-| Sólo Tú Señor Jesús | Alabanza | E | `canciones/alabanza/solo-tu-senor-jesus.cho` |
-| Somos El Pueblo de Dios | Alabanza | G | `canciones/alabanza/somos-el-pueblo-de-dios.cho` |
-| Somos Libres | Alabanza | Bb | `canciones/alabanza/somos-libres.cho` |
-| Soplando Vida | Alabanza | F# | `canciones/alabanza/soplando-vida.cho` |
-| Soy Feliz | Alabanza | C | `canciones/alabanza/soy-feliz.cho` |
-| Soy libre de aflicción | Alabanza | D | `canciones/alabanza/soy-libre-de-afliccion.cho` |
-| Soy Nueva Criatura | Alabanza | B | `canciones/alabanza/soy-nueva-criatura.cho` |
-| Soy Una Saeta | Alabanza | E | `canciones/alabanza/soy-una-saeta.cho` |
-| Sublime Poesia | Alabanza | Ab | `canciones/alabanza/sublime-poesia.cho` |
-| Sumergeme En Tu Gloria (feat. Marcos Yaroide) | Alabanza | D | `canciones/alabanza/sumergeme-en-tu-gloria-feat-marcos-yaroide.cho` |
-| Tal Como Soy | Alabanza | G | `canciones/alabanza/tal-como-soy.cho` |
-| Te Alabare Mi Buen Jesus | Alabanza | C | `canciones/alabanza/te-alabare-mi-buen-jesus.cho` |
-| Te Alabo | Alabanza | E | `canciones/alabanza/te-alabo.cho` |
-| Te Amo | Alabanza | F | `canciones/alabanza/te-amo.cho` |
-| Te Anhelo | Alabanza | A | `canciones/alabanza/te-anhelo.cho` |
-| Te Dare Lo Mejor | Alabanza | Eb | `canciones/alabanza/te-dare-lo-mejor.cho` |
-| Te dejo ganar | Alabanza | Ab | `canciones/alabanza/te-dejo-ganar.cho` |
-| Te doy gloria | Alabanza | C | `canciones/alabanza/te-doy-gloria-marco-barrientos.cho` |
-| Te Doy Gloria | Alabanza | C | `canciones/alabanza/te-doy-gloria.cho` |
-| Te Exaltamos | Alabanza | E | `canciones/alabanza/te-exaltamos.cho` |
-| Te Exalto | Alabanza | G | `canciones/alabanza/te-exalto.cho` |
-| Te invito a cantar | Alabanza | D | `canciones/alabanza/te-invito-a-cantar.cho` |
-| Te Mire A Los Ojos | Alabanza | D | `canciones/alabanza/te-mire-a-los-ojos.cho` |
-| Te Necesito Más Que Ayer | Alabanza | A | `canciones/alabanza/te-necesito-mas-que-ayer.cho` |
-| Te proclamamos rey | Alabanza | E | `canciones/alabanza/te-proclamamos-rey.cho` |
-| Te quiero adorar | Alabanza | C# | `canciones/alabanza/te-quiero-adorar.cho` |
-| Te Vengo a Bendecir | Alabanza | E | `canciones/alabanza/te-vengo-a-bendecir.cho` |
-| Te vengo a decir | Alabanza | D | `canciones/alabanza/te-vengo-a-decir.cho` |
-| Te Veo | Alabanza | G | `canciones/alabanza/te-veo.cho` |
-| Temprano Yo Te Buscaré | Alabanza | G | `canciones/alabanza/temprano-yo-te-buscare.cho` |
-| Tengo Hambre de Tí | Alabanza | A | `canciones/alabanza/tengo-hambre-de-ti.cho` |
-| Tengo la palabra | Alabanza | D | `canciones/alabanza/tengo-la-palabra.cho` |
-| Tengo la victoria | Alabanza | A | `canciones/alabanza/tengo-la-victoria.cho` |
-| Tengo Sed | Alabanza | C | `canciones/alabanza/tengo-sed.cho` |
-| Tiempo | Alabanza | A | `canciones/alabanza/tiempo.cho` |
-| Tienen Tu Color | Alabanza | C | `canciones/alabanza/tienen-tu-color.cho` |
-| Toda Gloria Y Majestad | Alabanza | F# | `canciones/alabanza/toda-gloria-y-majestad.cho` |
-| Toda la noche sin parar | Alabanza | C | `canciones/alabanza/toda-la-noche-sin-parar.cho` |
-| Todo Es Tuyo | Alabanza | A | `canciones/alabanza/todo-es-tuyo.cho` |
-| Todo Lo Has Cambiado | Alabanza | C | `canciones/alabanza/todo-lo-has-cambiado.cho` |
-| Todo Lo Que Respira | Alabanza | G | `canciones/alabanza/todo-lo-que-respira.cho` |
-| Todo Poderoso | Alabanza | G | `canciones/alabanza/todo-poderoso-miel-san-marcos.cho` |
-| Todo Poderoso | Alabanza | B | `canciones/alabanza/todo-poderoso.cho` |
-| Todo va a estar bien | Alabanza | A | `canciones/alabanza/todo-va-a-estar-bien.cho` |
-| Toma Toda Mi Vida | Alabanza | C | `canciones/alabanza/toma-toda-mi-vida.cho` |
-| Trae El Cielo Aquí | Alabanza | D | `canciones/alabanza/trae-el-cielo-aqui.cho` |
-| Tu amor por mi | Alabanza | D | `canciones/alabanza/tu-amor-por-mi.cho` |
-| Tu Bandera | Alabanza | F# | `canciones/alabanza/tu-bandera.cho` |
-| Tu, Cordero De Dios | Alabanza | D | `canciones/alabanza/tu-cordero-de-dios.cho` |
-| Tu eres Dios | Alabanza | G | `canciones/alabanza/tu-eres-dios.cho` |
-| Tu eres el gozo | Alabanza | D | `canciones/alabanza/tu-eres-el-gozo.cho` |
-| Tu Eres Fiel | Alabanza | F# | `canciones/alabanza/tu-eres-fiel.cho` |
-| Tu Eres Rey | Alabanza | G | `canciones/alabanza/tu-eres-rey-danilo-montero.cho` |
-| Tu eres rey | Alabanza | C# | `canciones/alabanza/tu-eres-rey.cho` |
-| Tú Estas Aqui | Alabanza | E | `canciones/alabanza/tu-estas-aqui.cho` |
-| Tu Habitación | Alabanza | A | `canciones/alabanza/tu-habitacion.cho` |
-| Tu Habitas | Alabanza | E | `canciones/alabanza/tu-habitas.cho` |
-| Tú Harás | Alabanza | F | `canciones/alabanza/tu-haras.cho` |
-| Tu has sido fiel | Alabanza | C | `canciones/alabanza/tu-has-sido-fiel.cho` |
-| Tu Hijo Soy | Alabanza | Bb | `canciones/alabanza/tu-hijo-soy.cho` |
-| Tu luz brilla | Alabanza | G# | `canciones/alabanza/tu-luz-brilla.cho` |
-| Tú Me Haces Tan Feliz | Alabanza | D | `canciones/alabanza/tu-me-haces-tan-feliz.cho` |
-| Tu Mirada | Alabanza | G | `canciones/alabanza/tu-mirada.cho` |
-| Tu Misericordia | Alabanza | F | `canciones/alabanza/tu-misericordia-marcos-witt.cho` |
-| Tu Misericordia | Alabanza | D | `canciones/alabanza/tu-misericordia.cho` |
-| Tu Nombre Es Cristo | Alabanza | D | `canciones/alabanza/tu-nombre-es-cristo.cho` |
-| Tu Nombre | Alabanza | D | `canciones/alabanza/tu-nombre.cho` |
-| Tu Nos Creaste | Alabanza | D | `canciones/alabanza/tu-nos-creaste.cho` |
-| tu y yo | Alabanza | G | `canciones/alabanza/tu-y-yo.cho` |
-| Tuya la gloria es | Alabanza | F | `canciones/alabanza/tuya-la-gloria-es.cho` |
-| Un Adorador | Alabanza | B | `canciones/alabanza/un-adorador.cho` |
-| Un Destello de Tu Gloria | Alabanza | B | `canciones/alabanza/un-destello-de-tu-gloria.cho` |
-| Una Vez Más | Alabanza | D | `canciones/alabanza/una-vez-mas.cho` |
-| Unidos por su sangre | Alabanza | B | `canciones/alabanza/unidos-por-su-sangre.cho` |
-| Unidos | Alabanza | D | `canciones/alabanza/unidos.cho` |
-| Usa Mi Vida | Alabanza | A | `canciones/alabanza/usa-mi-vida-marcos-witt.cho` |
-| Usa mi vida | Alabanza | F# | `canciones/alabanza/usa-mi-vida.cho` |
-| Vamos a Cantar | Alabanza | E | `canciones/alabanza/vamos-a-cantar.cho` |
-| Vasos de barro | Alabanza | F# | `canciones/alabanza/vasos-de-barro.cho` |
-| Ven a este lugar | Alabanza | D | `canciones/alabanza/ven-a-este-lugar.cho` |
-| Ven, Es Hora de Adorarle | Alabanza | E | `canciones/alabanza/ven-es-hora-de-adorarle.cho` |
-| Ven Te Necesito | Alabanza | D | `canciones/alabanza/ven-te-necesito.cho` |
-| Ven y deleitate | Alabanza | D | `canciones/alabanza/ven-y-deleitate.cho` |
-| Venció | Alabanza | B | `canciones/alabanza/vencio.cho` |
-| Vengan, cantemos al Señor | Alabanza | F# | `canciones/alabanza/vengan-cantemos-al-senor.cho` |
-| Vengo a Vender | Alabanza | F# | `canciones/alabanza/vengo-a-vender.cho` |
-| Venid fieles todos | Alabanza | C | `canciones/alabanza/venid-fieles-todos.cho` |
-| Viene Ya | Alabanza | Bb | `canciones/alabanza/viene-ya.cho` |
-| Viento Recio | Alabanza | B | `canciones/alabanza/viento-recio.cho` |
-| Vino Celestial | Alabanza | A | `canciones/alabanza/vino-celestial.cho` |
-| Vivifica | Alabanza | A | `canciones/alabanza/vivifica.cho` |
-| Viviré | Alabanza | B | `canciones/alabanza/vivire.cho` |
-| Vivo Está | Alabanza | D | `canciones/alabanza/vivo-esta.cho` |
-| Vivo para adorarte | Alabanza | D | `canciones/alabanza/vivo-para-adorarte.cho` |
-| Vuelve A Llamar | Alabanza | G | `canciones/alabanza/vuelve-a-llamar.cho` |
-| Vuelve a Llorar | Alabanza | G | `canciones/alabanza/vuelve-a-llorar.cho` |
-| Vuelvo a tí | Alabanza | Ab | `canciones/alabanza/vuelvo-a-ti.cho` |
-| Yeshua Hamashiaj | Alabanza | Eb | `canciones/alabanza/yeshua-hamashiaj.cho` |
-| Yeshua | Alabanza | A | `canciones/alabanza/yeshua.cho` |
-| Yo Confío | Alabanza | E | `canciones/alabanza/yo-confio.cho` |
-| Yo Creo | Alabanza | C | `canciones/alabanza/yo-creo-miel-san-marcos.cho` |
-| Yo Creo | Alabanza | D | `canciones/alabanza/yo-creo.cho` |
-| Yo Iré | Alabanza | F# | `canciones/alabanza/yo-ire.cho` |
-| Yo me rindo a el | Alabanza | D | `canciones/alabanza/yo-me-rindo-a-el.cho` |
-| Yo quiero mas | Alabanza | C | `canciones/alabanza/yo-quiero-mas.cho` |
-| Yo sé quien soy yo | Alabanza | A | `canciones/alabanza/yo-se-quien-soy-yo.cho` |
-| Yo Soy La Ofrenda | Alabanza | G | `canciones/alabanza/yo-soy-la-ofrenda.cho` |
-| Yo Soy | Alabanza | E | `canciones/alabanza/yo-soy.cho` |
-| Yo te Busco | Alabanza | D | `canciones/alabanza/yo-te-busco.cho` |
-| Yo Venceré | Alabanza | C | `canciones/alabanza/yo-vencere.cho` |
-| You Reign | Alabanza | G | `canciones/alabanza/you-reign.cho` |
-| A el alto y sublime | Himnos | G | `canciones/himnos/a-el-alto-y-sublime.cho` |
-| Cuan grande es El | Himnos | B | `canciones/himnos/cuan-grande-es-el-en-espiritu-en-verdad.cho` |
-| Cuan grande es El | Himnos | B | `canciones/himnos/cuan-grande-es-el-marcos-witt.cho` |
-| Gracia Sublime Es | Himnos | B | `canciones/himnos/gracia-sublime-es.cho` |
-| Gracias | Himnos | C | `canciones/himnos/gracias.cho` |
-| Mas El Dios Toda Gracia | Himnos | A | `canciones/himnos/mas-el-dios-toda-gracia.cho` |
+| Canción | Tono | Archivo |
+|---|---|---|
+| ¿Dónde está Dios? | E | `canciones/donde-esta-dios.cho` |
+| ¿Por Qué Lloras? (María Magdalena) | D | `canciones/por-que-lloras-maria-magdalena.cho` |
+| ¿Porqué Estación Ix | E | `canciones/porque-estacion-ix.cho` |
+| ¿Quién Podrá? | F# | `canciones/quien-podra.cho` |
+| (Tu) El Único Rey | Bb | `canciones/tu-el-unico-rey.cho` |
+| 1000 Pedazos (Part. Kim Richards Y Louie Abrego) | D | `canciones/1000-pedazos-part-kim-richards-y-louie-abrego.cho` |
+| A Danzar | C# | `canciones/a-danzar.cho` |
+| A Dios El Padre | F | `canciones/a-dios-el-padre.cho` |
+| A el alto y sublime | G | `canciones/a-el-alto-y-sublime.cho` |
+| A la sombra de tus alas | C | `canciones/a-la-sombra-de-tus-alas.cho` |
+| A Sus Pies | C | `canciones/a-sus-pies.cho` |
+| A ti | F | `canciones/a-ti.cho` |
+| A tí sea la Gloria | A | `canciones/a-ti-sea-la-gloria.cho` |
+| A Tí Sea La Gloria | B | `canciones/a-ti-sea-la-gloria-marcela-gandara.cho` |
+| A Ti Te Alabo | C | `canciones/a-ti-te-alabo.cho` |
+| A Tus Pies | C | `canciones/a-tus-pies.cho` |
+| A una voz | G | `canciones/a-una-voz.cho` |
+| Abba Padre | C | `canciones/abba-padre-miel-san-marcos.cho` |
+| Abba Padre | Bb | `canciones/abba-padre.cho` |
+| Abre los cielos | Bb | `canciones/abre-los-cielos.cho` |
+| Abre mis ojos | E | `canciones/abre-mis-ojos.cho` |
+| Abre Mis Ojos Oh Cristo | E | `canciones/abre-mis-ojos-oh-cristo.cho` |
+| Abrenos Los Cielos | Bb | `canciones/abrenos-los-cielos.cho` |
+| Acepta | Bb | `canciones/acepta.cho` |
+| Acuérdate | F | `canciones/acuerdate.cho` |
+| Admirable | C | `canciones/admirable-christine-d-clario.cho` |
+| Admirable | D | `canciones/admirable.cho` |
+| Adonai | G | `canciones/adonai.cho` |
+| Agnus Dei | A | `canciones/agnus-dei-en-espiritu-en-verdad.cho` |
+| Agnus Dei | A | `canciones/agnus-dei-marco-barrientos.cho` |
+| Agradecido | Eb | `canciones/agradecido.cho` |
+| Agua Viva | G | `canciones/agua-viva.cho` |
+| Agua Viva ( En Vivo) Gateway | G | `canciones/agua-viva-en-vivo-gateway.cho` |
+| Ahí Estás Tú | D | `canciones/ahi-estas-tu.cho` |
+| Ahora Vuelvo | E | `canciones/ahora-vuelvo.cho` |
+| Al Estar Ante Tí | D | `canciones/al-estar-ante-ti.cho` |
+| Al Estar Aqui | F# | `canciones/al-estar-aqui-marcos-witt.cho` |
+| Al Estar Aquí | A | `canciones/al-estar-aqui.cho` |
+| Al Estar En Tu Presencia | A | `canciones/al-estar-en-tu-presencia.cho` |
+| Al Mundo Paz | E | `canciones/al-mundo-paz.cho` |
+| Al Que Es Digno | D | `canciones/al-que-es-digno.cho` |
+| Al que está sentado | F | `canciones/al-que-esta-sentado.cho` |
+| Al Que Esta Sentado En El Trono | A | `canciones/al-que-esta-sentado-en-el-trono.cho` |
+| Al Que Me Ciñe | G | `canciones/al-que-me-cine.cho` |
+| Al que murió | D | `canciones/al-que-murio.cho` |
+| Al Rey | Bb | `canciones/al-rey.cho` |
+| Alaba | E | `canciones/alaba.cho` |
+| Alaba (Praise) | A | `canciones/alaba-praise.cho` |
+| Alabadle | G | `canciones/alabadle.cho` |
+| Alabanzas Al Rey | C | `canciones/alabanzas-al-rey.cho` |
+| Alabemos | C | `canciones/alabemos.cho` |
+| Alegrense | E | `canciones/alegrense.cho` |
+| Alegría | C | `canciones/alegria.cho` |
+| Aleluya | C | `canciones/aleluya-generacion-12.cho` |
+| Aleluya | D | `canciones/aleluya-marcos-witt.cho` |
+| Aleluya | F | `canciones/aleluya.cho` |
+| Aleluya (Alé-grense Los Justos) | Eb | `canciones/aleluya-ale-grense-los-justos.cho` |
+| Aleluya a nuestro Dios | B | `canciones/aleluya-a-nuestro-dios.cho` |
+| Aleluya Él Viene Ya | E | `canciones/aleluya-el-viene-ya.cho` |
+| Alfa y Omega | D | `canciones/alfa-y-omega.cho` |
+| Algo Está Cayendo Aquí | G | `canciones/algo-esta-cayendo-aqui.cho` |
+| Algo está pasando | Bb | `canciones/algo-esta-pasando.cho` |
+| Algo Más | F | `canciones/algo-mas.cho` |
+| Algo Nuevo | Eb | `canciones/algo-nuevo.cho` |
+| Algo Sucede | B | `canciones/algo-sucede.cho` |
+| Alzad Oh Puertas | Eb | `canciones/alzad-oh-puertas.cho` |
+| Amamos Tu Nombre | C | `canciones/amamos-tu-nombre.cho` |
+| Amamos tu presencia | E | `canciones/amamos-tu-presencia.cho` |
+| Amanece | E | `canciones/amanece.cho` |
+| Amante de ti, Senhor | A | `canciones/amante-de-ti-senhor.cho` |
+| Amarte más | F | `canciones/amarte-mas.cho` |
+| Amén | G | `canciones/amen.cho` |
+| Amo A Cristo | C | `canciones/amo-a-cristo.cho` |
+| Amor Eterno | E | `canciones/amor-eterno.cho` |
+| Amor Sin Condicion | G | `canciones/amor-sin-condicion.cho` |
+| Amor Sin Condición | A | `canciones/amor-sin-condicion-generacion-12.cho` |
+| Ancla | D | `canciones/ancla.cho` |
+| Anhelo Tu Abrazo | G | `canciones/anhelo-tu-abrazo.cho` |
+| Ante Tu Altar | G | `canciones/ante-tu-altar.cho` |
+| Antes de Ti | G | `canciones/antes-de-ti.cho` |
+| Apasionados | D | `canciones/apasionados.cho` |
+| Aqui estoy | E | `canciones/aqui-estoy-marco-barrientos.cho` |
+| Aquí Estoy | A | `canciones/aqui-estoy.cho` |
+| Aqui estoy otra vez | F | `canciones/aqui-estoy-otra-vez.cho` |
+| Arde | C | `canciones/arde.cho` |
+| Arde (San José) | F | `canciones/arde-san-jose.cho` |
+| Arde San Jose | F | `canciones/arde-san-jose-hakuna-group-music.cho` |
+| Así te anhelo | F# | `canciones/asi-te-anhelo.cho` |
+| Asombrado estoy de tí | F | `canciones/asombrado-estoy-de-ti.cho` |
+| Aumenta Mi Fé | F | `canciones/aumenta-mi-fe.cho` |
+| Avivanos | B | `canciones/avivanos-generacion-12.cho` |
+| Avivanos | E | `canciones/avivanos.cho` |
+| Ayer Te Vi | Eb | `canciones/ayer-te-vi.cho` |
+| Ayúdame | F | `canciones/ayudame.cho` |
+| Babel | D | `canciones/babel.cho` |
+| Baila Y Déjate de Historias | D | `canciones/baila-y-dejate-de-historias.cho` |
+| Bajo Control | C | `canciones/bajo-control.cho` |
+| Bajo sus pies | G | `canciones/bajo-sus-pies.cho` |
+| Baruch Hashem | A | `canciones/baruch-hashem.cho` |
+| Bautizados En Fuego | D | `canciones/bautizados-en-fuego.cho` |
+| Bautizame | A | `canciones/bautizame.cho` |
+| Bautízame | A | `canciones/bautizame-generacion-12.cho` |
+| Bautízame Con Tu Fuego | A | `canciones/bautizame-con-tu-fuego.cho` |
+| Bautízanos | F | `canciones/bautizanos.cho` |
+| Bendita Sea Tu Pureza | C | `canciones/bendita-sea-tu-pureza.cho` |
+| Bendito Jesús | B | `canciones/bendito-jesus.cho` |
+| Bienaventurado | C | `canciones/bienaventurado.cho` |
+| Bienvenido Espíritu Santo (Part. Marco Barrientos) | C | `canciones/bienvenido-espiritu-santo-part-marco-barrientos.cho` |
+| Bigger than my imagination | Bb | `canciones/bigger-than-my-imagination.cho` |
+| Bondadoso Dios | Bb | `canciones/bondadoso-dios.cho` |
+| Brilla | C | `canciones/brilla-generacion-12.cho` |
+| Brilla | G | `canciones/brilla.cho` |
+| Bueno es alabar | G | `canciones/bueno-es-alabar.cho` |
+| Buscando Refugio | B | `canciones/buscando-refugio.cho` |
+| Cada Dia | C | `canciones/cada-dia.cho` |
+| Cada mañana | D | `canciones/cada-manana.cho` |
+| Caigo Rendido | G | `canciones/caigo-rendido.cho` |
+| Canción a Dios | G | `canciones/cancion-a-dios.cho` |
+| Canta Al Señor | A | `canciones/canta-al-senor.cho` |
+| Cantad Alegres | Eb | `canciones/cantad-alegres.cho` |
+| Cantamos Aleluya | C# | `canciones/cantamos-aleluya.cho` |
+| Cantaré | A | `canciones/cantare.cho` |
+| Cantare de Tu Amor | C | `canciones/cantare-de-tu-amor.cho` |
+| Cantaremos de tu amor | G | `canciones/cantaremos-de-tu-amor.cho` |
+| Carta de Amor | C | `canciones/carta-de-amor.cho` |
+| Cascada | B | `canciones/cascada.cho` |
+| Celebrad a Cristo | E | `canciones/celebrad-a-cristo.cho` |
+| Celebraré Tu Amor | A | `canciones/celebrare-tu-amor.cho` |
+| Cerca de Jesus | D | `canciones/cerca-de-jesus.cho` |
+| Cerca de Ti | G | `canciones/cerca-de-ti.cho` |
+| Cerca Estás | G | `canciones/cerca-estas.cho` |
+| Cielo En La Tierra | C | `canciones/cielo-en-la-tierra.cho` |
+| Cielo y tierra | F | `canciones/cielo-y-tierra.cho` |
+| Cirineo | G | `canciones/cirineo.cho` |
+| Cirineo Estación V | G | `canciones/cirineo-estacion-v.cho` |
+| Clamamos | C | `canciones/clamamos.cho` |
+| Como Búfalo | Bb | `canciones/como-bufalo.cho` |
+| Como David | A | `canciones/como-david.cho` |
+| Como David (Part. Jairo High) | A | `canciones/como-david-part-jairo-high.cho` |
+| Como Dijiste | Eb | `canciones/como-dijiste.cho` |
+| Como el ciervo | G | `canciones/como-el-ciervo.cho` |
+| Como El Sol (part. Ruli Y Kim Richards) | C | `canciones/como-el-sol-part-ruli-y-kim-richards.cho` |
+| Como en el cielo | C | `canciones/como-en-el-cielo.cho` |
+| Como En El Cielo | D | `canciones/como-en-el-cielo-generacion-12.cho` |
+| Como La Brisa | D | `canciones/como-la-brisa.cho` |
+| Como Rio En Primavera | C | `canciones/como-rio-en-primavera.cho` |
+| Como Te Lo Puedo Decir | G | `canciones/como-te-lo-puedo-decir.cho` |
+| Como tu no hay nadie | A | `canciones/como-tu-no-hay-nadie.cho` |
+| Con Brazo Fuerte | F | `canciones/con-brazo-fuerte.cho` |
+| Con Manos Vacías | G | `canciones/con-manos-vacias.cho` |
+| Con Mi Dios | E | `canciones/con-mi-dios.cho` |
+| Con mis manos levantadas | E | `canciones/con-mis-manos-levantadas.cho` |
+| Con Poder | B | `canciones/con-poder.cho` |
+| Con Tu Sangre | C | `canciones/con-tu-sangre.cho` |
+| Con Tu Voz | A | `canciones/con-tu-voz.cho` |
+| Con voz de mando | D | `canciones/con-voz-de-mando.cho` |
+| Conquistarei Meus Sonhos | A | `canciones/conquistarei-meus-sonhos.cho` |
+| Consolador | Db | `canciones/consolador.cho` |
+| Contigo | F | `canciones/contigo-generacion-12.cho` |
+| Contigo | G | `canciones/contigo.cho` |
+| Contigo Quiero Andar | D | `canciones/contigo-quiero-andar.cho` |
+| Contigo Quiero Caminar | F | `canciones/contigo-quiero-caminar.cho` |
+| Contigo yo quiero estar | A | `canciones/contigo-yo-quiero-estar.cho` |
+| Corazón Abierto | C | `canciones/corazon-abierto.cho` |
+| Corriente / Un Dia A La Vez (part. Montesanto) (Pot-Pourri) | G | `canciones/corriente-un-dia-a-la-vez-part-montesanto-pot-pourri.cho` |
+| Corro A Ti | B | `canciones/corro-a-ti.cho` |
+| Crea en mí | G | `canciones/crea-en-mi.cho` |
+| Crece Mas Mi Amor Por Ti | A | `canciones/crece-mas-mi-amor-por-ti.cho` |
+| Creo en Ti | E | `canciones/creo-en-ti.cho` |
+| Cristo Éres Tu | C | `canciones/cristo-eres-tu.cho` |
+| Cristo Es Mi Señor | D | `canciones/cristo-es-mi-senor.cho` |
+| Cristo Me Ha Sanado | A | `canciones/cristo-me-ha-sanado.cho` |
+| Cristo Te Amo | C | `canciones/cristo-te-amo.cho` |
+| Cristo Yo Te Amo | G | `canciones/cristo-yo-te-amo.cho` |
+| Cristo, Altísimo Señor | E | `canciones/cristo-altisimo-senor.cho` |
+| Cristo, sólo tú | E | `canciones/cristo-solo-tu.cho` |
+| Cuán Bello Es El Señor | D | `canciones/cuan-bello-es-el-senor.cho` |
+| Cuán Grande Es Dios | C | `canciones/cuan-grande-es-dios.cho` |
+| Cuan grande es El | B | `canciones/cuan-grande-es-el-en-espiritu-en-verdad.cho` |
+| Cuan grande es El | B | `canciones/cuan-grande-es-el-marcos-witt.cho` |
+| Cuando Pienso | A | `canciones/cuando-pienso.cho` |
+| Cuando veo tu amor | B | `canciones/cuando-veo-tu-amor.cho` |
+| Cuanto Amo Tu Ley | F | `canciones/cuanto-amo-tu-ley.cho` |
+| Cuanto Más Me Rindo | G | `canciones/cuanto-mas-me-rindo.cho` |
+| Cuanto Te Amo | Bb | `canciones/cuanto-te-amo.cho` |
+| Cuatro Vientos | E | `canciones/cuatro-vientos.cho` |
+| Cuenta Conmigo | Ab | `canciones/cuenta-conmigo.cho` |
+| Da Me Tus Ojos | Db | `canciones/da-me-tus-ojos.cho` |
+| Dame De Beber | D | `canciones/dame-de-beber.cho` |
+| Dame Este Monte | A | `canciones/dame-este-monte.cho` |
+| Dame tus ojos | Db | `canciones/dame-tus-ojos-marcela-gandara.cho` |
+| Dame Tus Ojos | C | `canciones/dame-tus-ojos.cho` |
+| Damos Honor A Tí | G | `canciones/damos-honor-a-ti.cho` |
+| Danzando | B | `canciones/danzando.cho` |
+| Danzando (part. Christine D'Clario, Travy Joe y Daniel Calveti) | B | `canciones/danzando-part-christine-d-clario-travy-joe-y-daniel-calveti.cho` |
+| Danzaré | E | `canciones/danzare.cho` |
+| Danzare, Cantare | B | `canciones/danzare-cantare.cho` |
+| Danzo En El Río | D | `canciones/danzo-en-el-rio.cho` |
+| Daré Todo Por Tí | A | `canciones/dare-todo-por-ti.cho` |
+| Darte Gracias | F# | `canciones/darte-gracias.cho` |
+| De Gloria En Gloria | Bb | `canciones/de-gloria-en-gloria-marco-barrientos.cho` |
+| De Gloria En Gloria | D | `canciones/de-gloria-en-gloria-marcos-witt.cho` |
+| De Hombro a Hombro | F | `canciones/de-hombro-a-hombro.cho` |
+| De Tal Manera | C | `canciones/de-tal-manera.cho` |
+| De Ti Dependo | F# | `canciones/de-ti-dependo.cho` |
+| Dentro De Mí | D | `canciones/dentro-de-mi.cho` |
+| Derrama de Tu Fuego | Eb | `canciones/derrama-de-tu-fuego.cho` |
+| Derrama de Tu Gloria | F | `canciones/derrama-de-tu-gloria.cho` |
+| Derramo El Perfume | Bb | `canciones/derramo-el-perfume.cho` |
+| Desciende | C# | `canciones/desciende-christine-d-clario.cho` |
+| Desciende | C | `canciones/desciende-miel-san-marcos.cho` |
+| Desciende | E | `canciones/desciende.cho` |
+| Desciende Espíritu Santo | F# | `canciones/desciende-espiritu-santo.cho` |
+| Desde el cielo | E | `canciones/desde-el-cielo.cho` |
+| Deseo Amarte | E | `canciones/deseo-amarte.cho` |
+| Desesperado | B | `canciones/desesperado.cho` |
+| Despierta Mi Corazón | D | `canciones/despierta-mi-corazon.cho` |
+| Despojado Estación X | B | `canciones/despojado-estacion-x.cho` |
+| Destellos | C | `canciones/destellos.cho` |
+| Dia de Jubileo | G | `canciones/dia-de-jubileo.cho` |
+| Dia Feliz | C | `canciones/dia-feliz.cho` |
+| Dichosa Herida | B | `canciones/dichosa-herida.cho` |
+| Digno de Adorar | D | `canciones/digno-de-adorar.cho` |
+| Digno Eres Señor | A | `canciones/digno-eres-senor.cho` |
+| Digno es él | G | `canciones/digno-es-el.cho` |
+| Digno Es El Señor | A | `canciones/digno-es-el-senor.cho` |
+| Digno y Santo | G | `canciones/digno-y-santo.cho` |
+| Dime, Padre | B | `canciones/dime-padre.cho` |
+| Dios | C | `canciones/dios.cho` |
+| Dios al mundo amó | D | `canciones/dios-al-mundo-amo.cho` |
+| Dios Conmigo Estás | D | `canciones/dios-conmigo-estas.cho` |
+| Dios de Amor | G | `canciones/dios-de-amor.cho` |
+| Dios De Lo Imposible | Bb | `canciones/dios-de-lo-imposible.cho` |
+| Dios de maravilla | D | `canciones/dios-de-maravilla.cho` |
+| Dios de Maravillas | D | `canciones/dios-de-maravillas.cho` |
+| Dios de mi salvación | D | `canciones/dios-de-mi-salvacion.cho` |
+| Dios De Pactos | A | `canciones/dios-de-pactos.cho` |
+| Dios En Casa | C | `canciones/dios-en-casa.cho` |
+| Dios En Todo Tiempo | B | `canciones/dios-en-todo-tiempo.cho` |
+| Dios es amor | E | `canciones/dios-es-amor.cho` |
+| Dios Es Mas Grande | C | `canciones/dios-es-mas-grande.cho` |
+| Dios es rey | E | `canciones/dios-es-rey.cho` |
+| Dios esta aquí | A | `canciones/dios-esta-aqui.cho` |
+| Dios ha Sido Bueno | F | `canciones/dios-ha-sido-bueno.cho` |
+| Dios há sido fiel | C | `canciones/dios-ha-sido-fiel.cho` |
+| Dios Háblame | A | `canciones/dios-hablame.cho` |
+| Dios Imparable | A | `canciones/dios-imparable.cho` |
+| Dios Incomparable | B | `canciones/dios-incomparable.cho` |
+| Dios no está muerto | F# | `canciones/dios-no-esta-muerto.cho` |
+| Dios Sin Igual | Bb | `canciones/dios-sin-igual.cho` |
+| Dios Sobreprotector | F | `canciones/dios-sobreprotector.cho` |
+| Directo Al Corazon | G | `canciones/directo-al-corazon.cho` |
+| Donde Está El Espíritu de Dios | D | `canciones/donde-esta-el-espiritu-de-dios.cho` |
+| Donde Estás Tú Estación Xiv | A | `canciones/donde-estas-tu-estacion-xiv.cho` |
+| Dulce Amor | Eb | `canciones/dulce-amor.cho` |
+| Dulce Espíritu | G | `canciones/dulce-espiritu.cho` |
+| Dulce Refugio | C | `canciones/dulce-refugio.cho` |
+| Echad La Hoz | C | `canciones/echad-la-hoz.cho` |
+| El aire de tu casa | Ab | `canciones/el-aire-de-tu-casa.cho` |
+| El Amado Viene | A | `canciones/el-amado-viene.cho` |
+| El anhelo de mi voz | C | `canciones/el-anhelo-de-mi-voz.cho` |
+| El Arte de Vivir | G | `canciones/el-arte-de-vivir.cho` |
+| El Brillo de Mis Ojos | D | `canciones/el-brillo-de-mis-ojos.cho` |
+| El Deseado de las Naciones | E | `canciones/el-deseado-de-las-naciones.cho` |
+| El Es El Rey | G | `canciones/el-es-el-rey-jesus-adrian-romero.cho` |
+| El Es El Rey | G | `canciones/el-es-el-rey.cho` |
+| El Futuro Empezo | G | `canciones/el-futuro-empezo.cho` |
+| El Futuro Llegó | Bb | `canciones/el-futuro-llego.cho` |
+| El Gozo Del Señor | A | `canciones/el-gozo-del-senor.cho` |
+| El Gran Yo Soy | D | `canciones/el-gran-yo-soy.cho` |
+| El Jardin | D | `canciones/el-jardin.cho` |
+| El Manto | G | `canciones/el-manto.cho` |
+| El Manto Del Rey | G# | `canciones/el-manto-del-rey.cho` |
+| Él Me Amó Primero | Bb | `canciones/el-me-amo-primero.cho` |
+| El me encontró | Eb | `canciones/el-me-encontro.cho` |
+| El Mismo Cielo | C | `canciones/el-mismo-cielo.cho` |
+| El Monte Del Señor | A | `canciones/el-monte-del-senor.cho` |
+| El Mundo Cambiará | A | `canciones/el-mundo-cambiara.cho` |
+| El Niño de Belén | C | `canciones/el-nino-de-belen.cho` |
+| El Nombre (part. Averly Morillo) | Eb | `canciones/el-nombre-part-averly-morillo.cho` |
+| El Nombre de Jesús | D | `canciones/el-nombre-de-jesus.cho` |
+| El Nos Ama | G | `canciones/el-nos-ama.cho` |
+| El Premio | Db | `canciones/el-premio.cho` |
+| El que lavó mis pies | Bb | `canciones/el-que-lavo-mis-pies.cho` |
+| El Rey Gobierna Todo | C | `canciones/el-rey-gobierna-todo.cho` |
+| El Santo de Israel | A | `canciones/el-santo-de-israel.cho` |
+| El Señor Es Mi Pastor | C | `canciones/el-senor-es-mi-pastor.cho` |
+| El Señor es mi rey | B | `canciones/el-senor-es-mi-rey.cho` |
+| El Shaddai | E | `canciones/el-shaddai.cho` |
+| El Venció | D | `canciones/el-vencio.cho` |
+| En Cristo Puedo (part. Josh Morales) | C | `canciones/en-cristo-puedo-part-josh-morales.cho` |
+| En El Estoy Seguro | C | `canciones/en-el-estoy-seguro.cho` |
+| En El Trono Esta | F | `canciones/en-el-trono-esta.cho` |
+| En La Azotea | A | `canciones/en-la-azotea.cho` |
+| En Libertad | E | `canciones/en-libertad.cho` |
+| En Los Montes, En Los Valles | D | `canciones/en-los-montes-en-los-valles.cho` |
+| En Medio Del Fuego | B | `canciones/en-medio-del-fuego.cho` |
+| En Memoria de Ti | D | `canciones/en-memoria-de-ti.cho` |
+| En Tí | G | `canciones/en-ti.cho` |
+| En Tu Abrazo | B | `canciones/en-tu-abrazo.cho` |
+| En Tu Hogar | Ab | `canciones/en-tu-hogar.cho` |
+| En Tu Luz | E | `canciones/en-tu-luz.cho` |
+| En Tu Mirada | B | `canciones/en-tu-mirada.cho` |
+| En tu presencia | D | `canciones/en-tu-presencia-marco-barrientos.cho` |
+| En Tu Presencia | D | `canciones/en-tu-presencia.cho` |
+| En Tus Brazos | G | `canciones/en-tus-brazos.cho` |
+| En una sola voz | A | `canciones/en-una-sola-voz.cho` |
+| Enamorado (part. Karen Espinosa) | B | `canciones/enamorado-part-karen-espinosa.cho` |
+| Enamorame | E | `canciones/enamorame.cho` |
+| Enciende Una Luz | G | `canciones/enciende-una-luz.cho` |
+| Enciéndeme | D | `canciones/enciendeme.cho` |
+| Encontré | G | `canciones/encontre.cho` |
+| Enquanto Eu Viver | D | `canciones/enquanto-eu-viver.cho` |
+| Entraré | E | `canciones/entrare.cho` |
+| Entre Anestesias | Eb | `canciones/entre-anestesias.cho` |
+| Entre Nosotros | Eb | `canciones/entre-nosotros.cho` |
+| Enviame a Mi | E | `canciones/enviame-a-mi.cho` |
+| Eras Tú | C | `canciones/eras-tu.cho` |
+| Eres | G | `canciones/eres.cho` |
+| Eres Bueno | D | `canciones/eres-bueno.cho` |
+| Eres Dios | G | `canciones/eres-dios-christine-d-clario.cho` |
+| Eres Dios | D | `canciones/eres-dios-miel-san-marcos.cho` |
+| Eres Dios | G# | `canciones/eres-dios.cho` |
+| Eres la fuente | Eb | `canciones/eres-la-fuente.cho` |
+| Eres Mi Canción | A | `canciones/eres-mi-cancion.cho` |
+| Eres mi fuerza | C# | `canciones/eres-mi-fuerza.cho` |
+| Eres mi padre | Db | `canciones/eres-mi-padre.cho` |
+| Eres Mi Pastor (part. Kim Richards) | G | `canciones/eres-mi-pastor-part-kim-richards.cho` |
+| Eres mi sanador | C | `canciones/eres-mi-sanador.cho` |
+| Eres mi todo | D | `canciones/eres-mi-todo.cho` |
+| Eres Santo | D | `canciones/eres-santo-christine-d-clario.cho` |
+| Eres Santo | B | `canciones/eres-santo-generacion-12.cho` |
+| Eres Santo | A | `canciones/eres-santo.cho` |
+| Eres Suficiente | B | `canciones/eres-suficiente.cho` |
+| Eres Todo Para Mí | C | `canciones/eres-todo-para-mi.cho` |
+| Eres Todopoderoso | G | `canciones/eres-todopoderoso.cho` |
+| Eres Tú | B | `canciones/eres-tu-generacion-12.cho` |
+| Eres Tú | G# | `canciones/eres-tu.cho` |
+| Es aquí, es ahora | A | `canciones/es-aqui-es-ahora.cho` |
+| Es grande | G | `canciones/es-grande.cho` |
+| Es Jesús | G | `canciones/es-jesus.cho` |
+| Es Mi Rey | Ab | `canciones/es-mi-rey.cho` |
+| Es Navidad | Bb | `canciones/es-navidad.cho` |
+| Es por tí | Db | `canciones/es-por-ti.cho` |
+| Es por tu amor | F | `canciones/es-por-tu-amor.cho` |
+| Es por tu gracia | E | `canciones/es-por-tu-gracia.cho` |
+| Es tiempo de amar | G | `canciones/es-tiempo-de-amar.cho` |
+| Es Tu Amor | F | `canciones/es-tu-amor.cho` |
+| Es tu presencia | G | `canciones/es-tu-presencia.cho` |
+| És Tudo Para Mim | C | `canciones/es-tudo-para-mim.cho` |
+| Es Una Aventura | Db | `canciones/es-una-aventura.cho` |
+| Esa Es La Razón (Part. Christine D’clario, Miel San Marcos Y Travy Joe) | Db | `canciones/esa-es-la-razon-part-christine-d-clario-miel-san-marcos-y-travy-joe.cho` |
+| Escalera Con Las Nubes | B | `canciones/escalera-con-las-nubes.cho` |
+| Escribiré mil canciones | E | `canciones/escribire-mil-canciones.cho` |
+| Escucharte hablar | G | `canciones/escucharte-hablar.cho` |
+| Espejos | C | `canciones/espejos.cho` |
+| Espérame | E | `canciones/esperame.cho` |
+| Esperándote | D | `canciones/esperandote.cho` |
+| Esperar en ti | G | `canciones/esperar-en-ti.cho` |
+| Espíritu de Dios | E | `canciones/espiritu-de-dios.cho` |
+| Espíritu Santo Fluye | E | `canciones/espiritu-santo-fluye.cho` |
+| Espíritu Santo ven | E | `canciones/espiritu-santo-ven.cho` |
+| Espíritu Ven | G# | `canciones/espiritu-ven.cho` |
+| Espíritu ven (mi oración) | D | `canciones/espiritu-ven-mi-oracion.cho` |
+| Establece Tu Reino | G | `canciones/establece-tu-reino.cho` |
+| Estás en mí | B | `canciones/estas-en-mi.cho` |
+| Este dia especial | B | `canciones/este-dia-especial.cho` |
+| Este Es El Dia | C# | `canciones/este-es-el-dia.cho` |
+| Estoy Convencido | E | `canciones/estoy-convencido.cho` |
+| Eterna Luz | E | `canciones/eterna-luz.cho` |
+| Eterno | D | `canciones/eterno.cho` |
+| Eterno Destino | C | `canciones/eterno-destino.cho` |
+| Evidencia (part. Karen Semprini y Louie Abrego) | D | `canciones/evidencia-part-karen-semprini-y-louie-abrego.cho` |
+| Exaltado Estás | C | `canciones/exaltado-estas.cho` |
+| Exaltate | G | `canciones/exaltate.cho` |
+| Examíname | G# | `canciones/examiname.cho` |
+| Fazedor de Milares | F | `canciones/fazedor-de-milares.cho` |
+| Fidelidad | C | `canciones/fidelidad.cho` |
+| Fidelidad/Grande Es Tu Fidelidad | C | `canciones/fidelidad-grande-es-tu-fidelidad.cho` |
+| Fiesta | C | `canciones/fiesta.cho` |
+| Fiesta En El Desierto | C# | `canciones/fiesta-en-el-desierto.cho` |
+| Fluye en mí | C | `canciones/fluye-en-mi.cho` |
+| Forofos | G | `canciones/forofos.cho` |
+| Frutos | D | `canciones/frutos.cho` |
+| Fue en la cruz | C | `canciones/fue-en-la-cruz.cho` |
+| Fue Por Mi | F | `canciones/fue-por-mi.cho` |
+| Fuente de vida | G | `canciones/fuente-de-vida.cho` |
+| Fuerza de Vida | Ab | `canciones/fuerza-de-vida.cho` |
+| Generación Que Danza | D | `canciones/generacion-que-danza.cho` |
+| Girando Hacia Tí | D | `canciones/girando-hacia-ti.cho` |
+| Gloria | Ab | `canciones/gloria.cho` |
+| Gloria A Dios En Las Alturas | F | `canciones/gloria-a-dios-en-las-alturas.cho` |
+| Gloria En Lo Alto | Eb | `canciones/gloria-en-lo-alto.cho` |
+| Gloria Postrera | G# | `canciones/gloria-postrera.cho` |
+| Gloria y honor | D | `canciones/gloria-y-honor.cho` |
+| Gloria, Reino y Poder | G# | `canciones/gloria-reino-y-poder.cho` |
+| Glorificate | G | `canciones/glorificate.cho` |
+| Glorifícate | F | `canciones/glorificate-miel-san-marcos.cho` |
+| Gozo (Aunque Lo Llamen Locura) | C | `canciones/gozo-aunque-lo-llamen-locura.cho` |
+| Gozo En La Tierra | C | `canciones/gozo-en-la-tierra.cho` |
+| Graças | G | `canciones/gracas.cho` |
+| Gracia | G | `canciones/gracia.cho` |
+| Gracia como explosión | G | `canciones/gracia-como-explosion.cho` |
+| Gracia Sublime Es | B | `canciones/gracia-sublime-es.cho` |
+| Gracia Tan Gloriosa | C | `canciones/gracia-tan-gloriosa.cho` |
+| Gracias | D | `canciones/gracias-generacion-12.cho` |
+| Gracias | C | `canciones/gracias.cho` |
+| Gracias / Tu Fidelidad (part. Un Corazón) | C | `canciones/gracias-tu-fidelidad-part-un-corazon.cho` |
+| Gracias por la cruz | F | `canciones/gracias-por-la-cruz.cho` |
+| Grande es el Señor | E | `canciones/grande-es-el-senor.cho` |
+| Grande Y Fuerte | A | `canciones/grande-y-fuerte.cho` |
+| Grandes Cosas | F# | `canciones/grandes-cosas-generacion-12.cho` |
+| Grandes Cosas | D | `canciones/grandes-cosas.cho` |
+| Gratitud / Gracias (Medley) | E | `canciones/gratitud-gracias-medley.cho` |
+| Guia Nuestro Camino | D | `canciones/guia-nuestro-camino.cho` |
+| Háblame de Cerca (Part. Kairo Worship) | A | `canciones/hablame-de-cerca-part-kairo-worship.cho` |
+| Hacedor de Milagros | F | `canciones/hacedor-de-milagros.cho` |
+| Hacemos Hoy | F | `canciones/hacemos-hoy.cho` |
+| Haré Un Altar En Mi Casa | E | `canciones/hare-un-altar-en-mi-casa.cho` |
+| Has Aumentado | G | `canciones/has-aumentado-jesus-adrian-romero.cho` |
+| Has Aumentado | G | `canciones/has-aumentado.cho` |
+| Has Cambiado | G# | `canciones/has-cambiado.cho` |
+| Hasta Acabar Mi Viaje | F | `canciones/hasta-acabar-mi-viaje.cho` |
+| Hasta ver tu gloria | G | `canciones/hasta-ver-tu-gloria.cho` |
+| Hay Libertad | C | `canciones/hay-libertad.cho` |
+| Hay Momentos | C | `canciones/hay-momentos.cho` |
+| Hay poder | A | `canciones/hay-poder.cho` |
+| Hay Poder | B | `canciones/hay-poder-generacion-12.cho` |
+| Hay Victoria | A | `canciones/hay-victoria.cho` |
+| Heme Aqui | G | `canciones/heme-aqui.cho` |
+| Hemos Vencido | G | `canciones/hemos-vencido.cho` |
+| Hermoso Eres | A | `canciones/hermoso-eres.cho` |
+| Hola, Futuro | E | `canciones/hola-futuro.cho` |
+| Hombres de Compromiso | G | `canciones/hombres-de-compromiso.cho` |
+| Hosanna | B | `canciones/hosanna.cho` |
+| Hoy | C | `canciones/hoy.cho` |
+| Hoy Y Siempre Te Alabaré | G | `canciones/hoy-y-siempre-te-alabare.cho` |
+| Huracán | C | `canciones/huracan.cho` |
+| Ilumina | D | `canciones/ilumina.cho` |
+| Imagina (part. Isma Acosta y Kim Richards) | E | `canciones/imagina-part-isma-acosta-y-kim-richards.cho` |
+| Incomparable Dios | G | `canciones/incomparable-dios.cho` |
+| Incontrolable Amor | Db | `canciones/incontrolable-amor.cho` |
+| Increible | Db | `canciones/increible.cho` |
+| Inexplicable | E | `canciones/inexplicable.cho` |
+| Infinito Dios | C | `canciones/infinito-dios.cho` |
+| Invencible | D | `canciones/invencible.cho` |
+| Irresistible | C | `canciones/irresistible.cho` |
+| Jehová de los ejércitos | C | `canciones/jehova-de-los-ejercitos.cho` |
+| Jerusalem Estación Viii | E | `canciones/jerusalem-estacion-viii.cho` |
+| Jesucristo | D | `canciones/jesucristo.cho` |
+| Jesucristo Basta (Part. Living) | Ab | `canciones/jesucristo-basta-part-living.cho` |
+| Jesus | F | `canciones/jesus-averly-morillo.cho` |
+| Jesús | B | `canciones/jesus-christine-d-clario.cho` |
+| Jesús | D | `canciones/jesus-generacion-12.cho` |
+| Jesús | B | `canciones/jesus-jesus-adrian-romero.cho` |
+| Jesús | Bb | `canciones/jesus-marcos-witt.cho` |
+| Jesús | C | `canciones/jesus.cho` |
+| Jesús (part. Marcos Vidal) | B | `canciones/jesus-part-marcos-vidal.cho` |
+| Jesus es el señor | G | `canciones/jesus-es-el-senor-marcos-witt.cho` |
+| Jesús es el Señor | C | `canciones/jesus-es-el-senor.cho` |
+| Jesús Es Mi Rey Soberano | A | `canciones/jesus-es-mi-rey-soberano.cho` |
+| Jesús Nació | F | `canciones/jesus-nacio.cho` |
+| Jesús Salva | D | `canciones/jesus-salva.cho` |
+| Jesús, Eres El Centro | A | `canciones/jesus-eres-el-centro.cho` |
+| Júbilo (part. Maverick City Música) | D | `canciones/jubilo-part-maverick-city-musica.cho` |
+| Junto a Tus Pies | C | `canciones/junto-a-tus-pies.cho` |
+| Kadosh (Part. Grupo Hope) | D | `canciones/kadosh-part-grupo-hope.cho` |
+| La Anunciación | D | `canciones/la-anunciacion.cho` |
+| La Bendición | D | `canciones/la-bendicion.cho` |
+| La Casa de Dios | D | `canciones/la-casa-de-dios.cho` |
+| La Cosecha | A | `canciones/la-cosecha.cho` |
+| La Fila | C# | `canciones/la-fila.cho` |
+| La Fuerza De Tu Amor | D | `canciones/la-fuerza-de-tu-amor.cho` |
+| La Luz Del Mundo | C | `canciones/la-luz-del-mundo.cho` |
+| La medida del amor | D | `canciones/la-medida-del-amor.cho` |
+| La Medida Del Amor Estación Xi | D | `canciones/la-medida-del-amor-estacion-xi.cho` |
+| La Niña Y El Lobo | G | `canciones/la-nina-y-el-lobo.cho` |
+| La Nube de Tu Gloria | F | `canciones/la-nube-de-tu-gloria.cho` |
+| La Promesa | D | `canciones/la-promesa.cho` |
+| La Promeza | D | `canciones/la-promeza.cho` |
+| La Sangre de Jesus | D | `canciones/la-sangre-de-jesus.cho` |
+| La Sangre De Jesús | F# | `canciones/la-sangre-de-jesus-generacion-12.cho` |
+| La sombra de tus alas | C | `canciones/la-sombra-de-tus-alas.cho` |
+| La Sunamita (part. Alex Marquez) | Ab | `canciones/la-sunamita-part-alex-marquez.cho` |
+| La Tierra Canta | B | `canciones/la-tierra-canta.cho` |
+| La Unica Razon | A | `canciones/la-unica-razon.cho` |
+| Las naciones proclamen | C | `canciones/las-naciones-proclamen.cho` |
+| Lávame | D | `canciones/lavame.cho` |
+| Lazos de Amor | D | `canciones/lazos-de-amor.cho` |
+| Leche Y Miel | D | `canciones/leche-y-miel.cho` |
+| Levántate | D | `canciones/levantate-christine-d-clario.cho` |
+| Levántate | D | `canciones/levantate-levantate.cho` |
+| Levántate | Eb | `canciones/levantate.cho` |
+| Levántate Señor | A | `canciones/levantate-senor.cho` |
+| Levántate Y Resplandece | C# | `canciones/levantate-y-resplandece.cho` |
+| Levantaté y Salvame | C | `canciones/levantate-y-salvame.cho` |
+| Libertad | F | `canciones/libertad.cho` |
+| Libre | C | `canciones/libre-miel-san-marcos.cho` |
+| Libre | G | `canciones/libre.cho` |
+| Libre Soy | D | `canciones/libre-soy-generacion-12.cho` |
+| Libre Soy | C | `canciones/libre-soy.cho` |
+| Llegó El Tiempo | F | `canciones/llego-el-tiempo.cho` |
+| Lléname | D | `canciones/llename.cho` |
+| Llévame al primer amor | A | `canciones/llevame-al-primer-amor.cho` |
+| Llueve | D | `canciones/llueve.cho` |
+| Lo hiciste por mí | B | `canciones/lo-hiciste-por-mi.cho` |
+| Lo único que quiero | F# | `canciones/lo-unico-que-quiero-marcela-gandara.cho` |
+| Lo Único Que Quiero | F# | `canciones/lo-unico-que-quiero.cho` |
+| Lo Único Que Quiero (part. Marco Barrientos) | F# | `canciones/lo-unico-que-quiero-part-marco-barrientos.cho` |
+| Lord I Seek You | D | `canciones/lord-i-seek-you.cho` |
+| Los Brazos De Papá | Ab | `canciones/los-brazos-de-papa.cho` |
+| Los carros del Faraón | D | `canciones/los-carros-del-faraon.cho` |
+| Los Coros Del Universo | C | `canciones/los-coros-del-universo-hakuna-group-music.cho` |
+| Los Coros Del Universo | C | `canciones/los-coros-del-universo.cho` |
+| Los muros caen | A | `canciones/los-muros-caen.cho` |
+| Los Muros Caerán | C | `canciones/los-muros-caeran.cho` |
+| Lugar de Intimidade | G | `canciones/lugar-de-intimidade.cho` |
+| Luz | Bb | `canciones/luz.cho` |
+| Madre De Hakuna | E | `canciones/madre-de-hakuna.cho` |
+| Madre Estación Xiii | E | `canciones/madre-estacion-xiii.cho` |
+| Magnífico | A | `canciones/magnifico.cho` |
+| Majestad | A | `canciones/majestad.cho` |
+| Majestuoso, Poderoso | D | `canciones/majestuoso-poderoso.cho` |
+| Manda El Fuego | D | `canciones/manda-el-fuego.cho` |
+| Manda Lluvia | D | `canciones/manda-lluvia.cho` |
+| Manda tu Fuego | Bb | `canciones/manda-tu-fuego.cho` |
+| Manda Tu Lluvia | F | `canciones/manda-tu-lluvia.cho` |
+| Maravillado estoy de ti | G | `canciones/maravillado-estoy-de-ti.cho` |
+| Mas All De Todo | E | `canciones/mas-all-de-todo.cho` |
+| Mas Alla De Todo | Eb | `canciones/mas-alla-de-todo.cho` |
+| Mas Alto Honor | G | `canciones/mas-alto-honor.cho` |
+| Más de ti | E | `canciones/mas-de-ti.cho` |
+| Más de Ti (part. Lead) | A | `canciones/mas-de-ti-part-lead.cho` |
+| Mas El Dios de Toda Gracia | A | `canciones/mas-el-dios-de-toda-gracia.cho` |
+| Mas El Dios Toda Gracia | A | `canciones/mas-el-dios-toda-gracia.cho` |
+| Más Fuerte Que La Vida | E | `canciones/mas-fuerte-que-la-vida.cho` |
+| Más Que Nunca | G | `canciones/mas-que-nunca.cho` |
+| Mas Que Palabras | G | `canciones/mas-que-palabras.cho` |
+| Mas Que Un Anhelo | B | `canciones/mas-que-un-anhelo.cho` |
+| Mas Que Un Concepto | G | `canciones/mas-que-un-concepto.cho` |
+| Mayor es El | Bb | `canciones/mayor-es-el.cho` |
+| Me Acerco | A | `canciones/me-acerco.cho` |
+| Me amaste a mí | D | `canciones/me-amaste-a-mi.cho` |
+| Me Apasionas | B | `canciones/me-apasionas.cho` |
+| Me Desgarra | A | `canciones/me-desgarra.cho` |
+| Me enamoro más | D | `canciones/me-enamoro-mas.cho` |
+| Me Escogiste | D | `canciones/me-escogiste.cho` |
+| Me Gozaré | E | `canciones/me-gozare.cho` |
+| Me Gusta Estar En Tu Casa | G | `canciones/me-gusta-estar-en-tu-casa.cho` |
+| Me Haces Crecer | D | `canciones/me-haces-crecer.cho` |
+| Me Has Atraido Jesus | G | `canciones/me-has-atraido-jesus.cho` |
+| Me has llamado a conocerte | C | `canciones/me-has-llamado-a-conocerte.cho` |
+| Me Rindo | D | `canciones/me-rindo.cho` |
+| Me Salvaste (Part. Averly Morillo) | E | `canciones/me-salvaste-part-averly-morillo.cho` |
+| Me sanaste con tu bien | A | `canciones/me-sanaste-con-tu-bien.cho` |
+| Me Sobrepasa | D | `canciones/me-sobrepasa.cho` |
+| Me Vuelvo A Ti | B | `canciones/me-vuelvo-a-ti-generacion-12.cho` |
+| Me vuelvo a tí | C# | `canciones/me-vuelvo-a-ti.cho` |
+| Menos de Mi Mas de Ti | Ab | `canciones/menos-de-mi-mas-de-ti.cho` |
+| Mereces Gloria | G | `canciones/mereces-gloria.cho` |
+| Mesias | F# | `canciones/mesias.cho` |
+| Mesías | F | `canciones/mesias-2-averly-morillo.cho` |
+| Mesías | F# | `canciones/mesias-averly-morillo.cho` |
+| Meu Refugio | Eb | `canciones/meu-refugio.cho` |
+| Mi Amado | Eb | `canciones/mi-amado.cho` |
+| Mi Anhelo | G | `canciones/mi-anhelo.cho` |
+| Mi Corazón Te Canta | Ab | `canciones/mi-corazon-te-canta.cho` |
+| Mi deleite esta en ti | B | `canciones/mi-deleite-esta-en-ti.cho` |
+| Mi Día | E | `canciones/mi-dia.cho` |
+| Mi Dios es refugio | A | `canciones/mi-dios-es-refugio.cho` |
+| Mi Entorno | G | `canciones/mi-entorno.cho` |
+| Mi Fe Se Gastó | G | `canciones/mi-fe-se-gasto.cho` |
+| Mi Gozo | D | `canciones/mi-gozo.cho` |
+| Mi Herencia | G | `canciones/mi-herencia.cho` |
+| Mi Manantial | A | `canciones/mi-manantial.cho` |
+| Mi Mayor Necesidad | A | `canciones/mi-mayor-necesidad.cho` |
+| Mi Pan, Mi Luz | A | `canciones/mi-pan-mi-luz.cho` |
+| Mi Paraiso | Eb | `canciones/mi-paraiso-marcela-gandara.cho` |
+| Mi Paraiso | E | `canciones/mi-paraiso.cho` |
+| Mi peor error | G# | `canciones/mi-peor-error.cho` |
+| Mi Peso En Tus Hombros | Ab | `canciones/mi-peso-en-tus-hombros.cho` |
+| Mi pobre loco | E | `canciones/mi-pobre-loco.cho` |
+| MI Primer amor | A | `canciones/mi-primer-amor.cho` |
+| Mi Refugio | C | `canciones/mi-refugio.cho` |
+| Mi Refugio (part. Josh Morales y Sam Rivera) | C | `canciones/mi-refugio-part-josh-morales-y-sam-rivera.cho` |
+| Mi Universo | G | `canciones/mi-universo.cho` |
+| Mi Vida Te Daré | G | `canciones/mi-vida-te-dare.cho` |
+| Mientras Viva | D | `canciones/mientras-viva.cho` |
+| Mil Gracias | C# | `canciones/mil-gracias.cho` |
+| Milagros | G | `canciones/milagros.cho` |
+| Mira | G | `canciones/mira.cho` |
+| Mira Nomás | D | `canciones/mira-nomas.cho` |
+| Mirada | C | `canciones/mirada.cho` |
+| Misael Jiménez | F | `canciones/misael-jimenez.cho` |
+| Motivo de mi cancion | E | `canciones/motivo-de-mi-cancion.cho` |
+| Muéstrame tu rostro | F# | `canciones/muestrame-tu-rostro.cho` |
+| Muévete | A | `canciones/muevete.cho` |
+| Mundo | C | `canciones/mundo.cho` |
+| Mundo Interior | C# | `canciones/mundo-interior.cho` |
+| Música del cielo | E | `canciones/musica-del-cielo.cho` |
+| Nacidos de Lo Alto | A | `canciones/nacidos-de-lo-alto.cho` |
+| Nació Jesús | C | `canciones/nacio-jesus.cho` |
+| Nada | C | `canciones/nada.cho` |
+| Nada Es Imposible | F# | `canciones/nada-es-imposible-generacion-12.cho` |
+| Nada Es Imposible | Bb | `canciones/nada-es-imposible.cho` |
+| Nada Mas | C | `canciones/nada-mas.cho` |
+| Nada Soy Sin Tí | G | `canciones/nada-soy-sin-ti.cho` |
+| Nadie Como Tú | G | `canciones/nadie-como-tu.cho` |
+| Nadie Más | E | `canciones/nadie-mas.cho` |
+| Ni ojo vió | G | `canciones/ni-ojo-vio.cho` |
+| No a Nosotros | A | `canciones/no-a-nosotros.cho` |
+| No Callaré | A | `canciones/no-callare.cho` |
+| No cambiaría | C | `canciones/no-cambiaria.cho` |
+| No Es Como Yo | E | `canciones/no-es-como-yo.cho` |
+| No Hay Argumento | D | `canciones/no-hay-argumento.cho` |
+| No Hay Distancia | Db | `canciones/no-hay-distancia.cho` |
+| No Hay Lugar Más Alto | B | `canciones/no-hay-lugar-mas-alto.cho` |
+| No Hay Lugar Mas Grande | A | `canciones/no-hay-lugar-mas-grande.cho` |
+| No Hay Nadie Como Tu | G | `canciones/no-hay-nadie-como-tu.cho` |
+| No Hay Nadie Como Tú | G | `canciones/no-hay-nadie-como-tu-generacion-12.cho` |
+| No Hay Otro Lugar | C | `canciones/no-hay-otro-lugar.cho` |
+| No Hay Paredes | F | `canciones/no-hay-paredes.cho` |
+| No me daba cuenta | Ab | `canciones/no-me-daba-cuenta.cho` |
+| No me iré | Bb | `canciones/no-me-ire.cho` |
+| No merecía tanto amor | E | `canciones/no-merecia-tanto-amor.cho` |
+| No Necesito Mucho | E | `canciones/no-necesito-mucho.cho` |
+| No Pararé | A | `canciones/no-parare.cho` |
+| No podria vivir | Bb | `canciones/no-podria-vivir.cho` |
+| No Puedo Adorar Sin Ti | Ab | `canciones/no-puedo-adorar-sin-ti.cho` |
+| No Sé | G# | `canciones/no-se.cho` |
+| No sé qué viste en mí | F | `canciones/no-se-que-viste-en-mi.cho` |
+| No Sé Qué Viste En Mí Estación I | F | `canciones/no-se-que-viste-en-mi-estacion-i.cho` |
+| No Soy Esclavo | C | `canciones/no-soy-esclavo.cho` |
+| No Soy Huérfano | E | `canciones/no-soy-huerfano.cho` |
+| Noche | D | `canciones/noche.cho` |
+| Noche de Paz | E | `canciones/noche-de-paz.cho` |
+| Noche De Paz | C | `canciones/noche-de-paz-generacion-12.cho` |
+| Nova Nação | C | `canciones/nova-nacao.cho` |
+| Nuestro Dios | G | `canciones/nuestro-dios-marco-barrientos.cho` |
+| Nuestro Dios | E | `canciones/nuestro-dios.cho` |
+| Nuestro Padre Eres Tú | D | `canciones/nuestro-padre-eres-tu.cho` |
+| Nuestro Salvador | A | `canciones/nuestro-salvador.cho` |
+| Nueva Nación | C | `canciones/nueva-nacion.cho` |
+| Nunca Me Avergonzaré | C# | `canciones/nunca-me-avergonzare.cho` |
+| Obra de Tu Amor | G | `canciones/obra-de-tu-amor.cho` |
+| Ocúpate Tú De Todo | C | `canciones/ocupate-tu-de-todo.cho` |
+| Olor a Tostadas | F# | `canciones/olor-a-tostadas.cho` |
+| Otra Vez | B | `canciones/otra-vez.cho` |
+| Pablo Y Silas | D | `canciones/pablo-y-silas.cho` |
+| Padre de Naciones | A | `canciones/padre-de-naciones.cho` |
+| Padre En Tí | F | `canciones/padre-en-ti.cho` |
+| Padre Mio | C | `canciones/padre-mio.cho` |
+| Padre Nuestro | G | `canciones/padre-nuestro-christine-d-clario.cho` |
+| Padre Nuestro | C | `canciones/padre-nuestro.cho` |
+| Pan de Vida | G | `canciones/pan-de-vida.cho` |
+| Papá | A | `canciones/papa.cho` |
+| Para Siempre | C | `canciones/para-siempre.cho` |
+| Paraíso | A | `canciones/paraiso.cho` |
+| Paraísos Sin Tu Rostro Estación Iii | D | `canciones/paraisos-sin-tu-rostro-estacion-iii.cho` |
+| Pasión de Dios | G | `canciones/pasion-de-dios.cho` |
+| Pausa En La Eternidad | A | `canciones/pausa-en-la-eternidad.cho` |
+| Pegado A Ti | F | `canciones/pegado-a-ti.cho` |
+| Pensaba En Ti | Eb | `canciones/pensaba-en-ti.cho` |
+| Perdonados | D | `canciones/perdonados.cho` |
+| Perfume a Tus Pies | E | `canciones/perfume-a-tus-pies-marcela-gandara.cho` |
+| Perfume a Tus Pies | E | `canciones/perfume-a-tus-pies.cho` |
+| Permaneceré En Ti | A | `canciones/permanecere-en-ti.cho` |
+| Poderoso | G | `canciones/poderoso.cho` |
+| Poderoso de Israel | C | `canciones/poderoso-de-israel.cho` |
+| Poderoso Dios | C | `canciones/poderoso-dios-marco-barrientos.cho` |
+| Poderoso Dios | C | `canciones/poderoso-dios.cho` |
+| Poema de salvación | D | `canciones/poema-de-salvacion.cho` |
+| Pon Un Fuego | D | `canciones/pon-un-fuego.cho` |
+| Por Amor | G | `canciones/por-amor.cho` |
+| Por la Fe (part. Barak, Kim Richards y Robert Green) | C | `canciones/por-la-fe-part-barak-kim-richards-y-robert-green.cho` |
+| Por Las Llagas de Jesús | A | `canciones/por-las-llagas-de-jesus.cho` |
+| Por Siempre | G | `canciones/por-siempre.cho` |
+| Por Su Sangre | E | `canciones/por-su-sangre.cho` |
+| Por Tanto Tiempo | D | `canciones/por-tanto-tiempo.cho` |
+| Porque para siempre | E | `canciones/porque-para-siempre-marcos-witt.cho` |
+| Porque Para Siempre | G | `canciones/porque-para-siempre.cho` |
+| Porque tu eres bueno | A | `canciones/porque-tu-eres-bueno.cho` |
+| Preciosa Sangre | D | `canciones/preciosa-sangre-generacion-12.cho` |
+| Preciosa Sangre | A | `canciones/preciosa-sangre.cho` |
+| Prefiero a Cristo | G | `canciones/prefiero-a-cristo.cho` |
+| Primer Amor | E | `canciones/primer-amor.cho` |
+| Proclamamos | A | `canciones/proclamamos.cho` |
+| Pródigo | G | `canciones/prodigo.cho` |
+| Proezas | A | `canciones/proezas.cho` |
+| Puestos los ojos en Jesús | F | `canciones/puestos-los-ojos-en-jesus.cho` |
+| Que Baje El Cielo | D | `canciones/que-baje-el-cielo.cho` |
+| Que Bien Se Está Cuando Se Está Bien | Db | `canciones/que-bien-se-esta-cuando-se-esta-bien.cho` |
+| Que brille Jesús | A | `canciones/que-brille-jesus.cho` |
+| Qué Dulce | A | `canciones/que-dulce.cho` |
+| Que Huyan Los Fantasmas | A | `canciones/que-huyan-los-fantasmas.cho` |
+| Que lindo es mi Cristo | F | `canciones/que-lindo-es-mi-cristo.cho` |
+| Que los cielos se abran hoy | D | `canciones/que-los-cielos-se-abran-hoy.cho` |
+| Que Milagro | D | `canciones/que-milagro.cho` |
+| Que Ruja El Leon | A | `canciones/que-ruja-el-leon.cho` |
+| Que Se Abra El Cielo (part. Marcos Brunet) | Bb | `canciones/que-se-abra-el-cielo-part-marcos-brunet.cho` |
+| Que Seas Mi Hogar | G | `canciones/que-seas-mi-hogar.cho` |
+| Que Seria De Mi | G | `canciones/que-seria-de-mi.cho` |
+| Que Tu Espíritu Descienda | C | `canciones/que-tu-espiritu-descienda.cho` |
+| Que Tu Glória | E | `canciones/que-tu-gloria.cho` |
+| Que Tu Gozo Venga | D | `canciones/que-tu-gozo-venga.cho` |
+| Que Tu Río Fluya | D | `canciones/que-tu-rio-fluya.cho` |
+| Que Vuelva Lo Santo Al Altar (Part. Montesanto) | Bb | `canciones/que-vuelva-lo-santo-al-altar-part-montesanto.cho` |
+| Quebrántame | A | `canciones/quebrantame.cho` |
+| Quién Como Tú | C | `canciones/quien-como-tu-generacion-12.cho` |
+| Quién como Tú? | G# | `canciones/quien-como-tu.cho` |
+| Quien Es Como el Padre | G | `canciones/quien-es-como-el-padre.cho` |
+| Quién es como tú? | A | `canciones/quien-es-como-tu.cho` |
+| Quién Más (part. Waleska Morales) | Ab | `canciones/quien-mas-part-waleska-morales.cho` |
+| Quiero Alabarte | B | `canciones/quiero-alabarte.cho` |
+| Quiero cantar una linda canción | E | `canciones/quiero-cantar-una-linda-cancion.cho` |
+| Quiero Conocer a Jesús (Yeshua) | G | `canciones/quiero-conocer-a-jesus-yeshua.cho` |
+| Quiero Conocer a Jesús (Yeshua) / Nuestro Dios (part. Sofía Mancipe) | G | `canciones/quiero-conocer-a-jesus-yeshua-nuestro-dios-part-sofia-mancipe.cho` |
+| Quiero enamorarme más de ti | C# | `canciones/quiero-enamorarme-mas-de-ti.cho` |
+| Quiero Entender | G | `canciones/quiero-entender.cho` |
+| Quiero Levantar Mis Manos | A | `canciones/quiero-levantar-mis-manos.cho` |
+| Quiero llenar tu trono de alabanzas | E | `canciones/quiero-llenar-tu-trono-de-alabanzas.cho` |
+| Quiero Más de Tí | D | `canciones/quiero-mas-de-ti.cho` |
+| Quiero Proclamar | D | `canciones/quiero-proclamar.cho` |
+| Quiero quedarme contigo | B | `canciones/quiero-quedarme-contigo.cho` |
+| Quizá | Bb | `canciones/quiza.cho` |
+| Rebosa Mi Corazón | D | `canciones/rebosa-mi-corazon.cho` |
+| Recibe toda la gloria | B | `canciones/recibe-toda-la-gloria.cho` |
+| Reconozco | D | `canciones/reconozco.cho` |
+| Regalo Celestial | A | `canciones/regalo-celestial.cho` |
+| Regocijate Oh Moradora de Sion | F | `canciones/regocijate-oh-moradora-de-sion.cho` |
+| Regresanos | A | `canciones/regresanos.cho` |
+| Reinas por la eternidad | G | `canciones/reinas-por-la-eternidad.cho` |
+| Remolineando | C | `canciones/remolineando.cho` |
+| Renuévame | D | `canciones/renuevame.cho` |
+| Renuevo Espiritual | A | `canciones/renuevo-espiritual.cho` |
+| Restauraras el Santo Lugar | E | `canciones/restauraras-el-santo-lugar.cho` |
+| Resucitó (Part. Josh Morales Y Miel San Marcos) | A | `canciones/resucito-part-josh-morales-y-miel-san-marcos.cho` |
+| Revelación | A | `canciones/revelacion.cho` |
+| Revelame Tu Majestad | A | `canciones/revelame-tu-majestad.cho` |
+| Rey | E | `canciones/rey.cho` |
+| Rey de gloria | D | `canciones/rey-de-gloria-christine-d-clario.cho` |
+| Rey de gloria | E | `canciones/rey-de-gloria.cho` |
+| Rey de Gloria | G | `canciones/rey-de-gloria-marcos-witt.cho` |
+| Rey de Gloria (Cuán Dulce Amor) (part. Becky Collazos) | Eb | `canciones/rey-de-gloria-cuan-dulce-amor-part-becky-collazos.cho` |
+| Rey de Reyes | D | `canciones/rey-de-reyes.cho` |
+| Rey Vencedor | D | `canciones/rey-vencedor.cho` |
+| Río | Eb | `canciones/rio.cho` |
+| Roca eterna | C | `canciones/roca-eterna.cho` |
+| Salmo 23 | A | `canciones/salmo-23.cho` |
+| Salmo 23 (part. Marco Barrientos) | C | `canciones/salmo-23-part-marco-barrientos.cho` |
+| Salmo 45 | B | `canciones/salmo-45.cho` |
+| Salmo 84 | F# | `canciones/salmo-84.cho` |
+| Sana Nuestra Tierra | G | `canciones/sana-nuestra-tierra.cho` |
+| Sananos | E | `canciones/sananos.cho` |
+| Sanas | C | `canciones/sanas.cho` |
+| Santo | C# | `canciones/santo-generacion-12.cho` |
+| Santo | G | `canciones/santo.cho` |
+| Santo (Tu Nombre Es) | G | `canciones/santo-tu-nombre-es.cho` |
+| Santo Es El Que Vive | Eb | `canciones/santo-es-el-que-vive.cho` |
+| Santo es el que Vive (Acústico) | Bb | `canciones/santo-es-el-que-vive-acustico.cho` |
+| Santo Espíritu | F# | `canciones/santo-espiritu.cho` |
+| Santo Espíritu Ven | F | `canciones/santo-espiritu-ven.cho` |
+| Santo Santo | D | `canciones/santo-santo.cho` |
+| Santo y Poderoso | A | `canciones/santo-y-poderoso.cho` |
+| Santo, Santo, Santo | D | `canciones/santo-santo-santo.cho` |
+| Se acaba todo | A | `canciones/se-acaba-todo.cho` |
+| Se Desbaratan Mis Suenos | Bb | `canciones/se-desbaratan-mis-suenos.cho` |
+| Se Oye En Las Naciones | G | `canciones/se-oye-en-las-naciones.cho` |
+| Se Oye Un Son En Alta Esfera | Ab | `canciones/se-oye-un-son-en-alta-esfera.cho` |
+| Se quedó conmigo | F | `canciones/se-quedo-conmigo.cho` |
+| Seamos Luz | F | `canciones/seamos-luz.cho` |
+| Seguirte | A | `canciones/seguirte.cho` |
+| Seguro Estoy | A | `canciones/seguro-estoy.cho` |
+| Sencillamente | A | `canciones/sencillamente-hakuna-group-music.cho` |
+| Sencillamente | F | `canciones/sencillamente.cho` |
+| Sendas Antiguas | E | `canciones/sendas-antiguas.cho` |
+| Sentado En Su Trono | G | `canciones/sentado-en-su-trono-jesus-adrian-romero.cho` |
+| Sentado En Su Trono | E | `canciones/sentado-en-su-trono.cho` |
+| Sera Llena La Tierra | A | `canciones/sera-llena-la-tierra.cho` |
+| Será Llena La Tierra | C | `canciones/sera-llena-la-tierra-marcos-witt.cho` |
+| Si Hubiera Estado Alli | G | `canciones/si-hubiera-estado-alli.cho` |
+| Si No Estás Tú | C | `canciones/si-no-estas-tu.cho` |
+| Si Puedes Creer | E | `canciones/si-puedes-creer.cho` |
+| Si sabes donde hallarlo | D | `canciones/si-sabes-donde-hallarlo.cho` |
+| Si Tú Estas Conmigo | D | `canciones/si-tu-estas-conmigo.cho` |
+| Si Tu Presencia Conmigo No Va (part. Marcos Yaroide) | C | `canciones/si-tu-presencia-conmigo-no-va-part-marcos-yaroide.cho` |
+| Siempre Estarás | D | `canciones/siempre-estaras.cho` |
+| Siempre Fiel | B | `canciones/siempre-fiel-marcela-gandara.cho` |
+| Siempre Fiel | A | `canciones/siempre-fiel.cho` |
+| Sigues siendo Dios | D | `canciones/sigues-siendo-dios.cho` |
+| Silencio Interno | Bb | `canciones/silencio-interno.cho` |
+| Simplemente Gracias | C | `canciones/simplemente-gracias.cho` |
+| Sin Reservas | F | `canciones/sin-reservas.cho` |
+| Sin ti no sé vivir | F# | `canciones/sin-ti-no-se-vivir.cho` |
+| Sobre Tu regazo | F# | `canciones/sobre-tu-regazo.cho` |
+| Sobrenatural | G | `canciones/sobrenatural.cho` |
+| Socorro | D | `canciones/socorro.cho` |
+| Sólo a tí | E | `canciones/solo-a-ti.cho` |
+| Sólo de Jesús la sangre | F | `canciones/solo-de-jesus-la-sangre.cho` |
+| Solo Dios | C | `canciones/solo-dios.cho` |
+| Solo El Eco | Bb | `canciones/solo-el-eco.cho` |
+| Solo En Tí | C | `canciones/solo-en-ti.cho` |
+| Sólo hay uno | A | `canciones/solo-hay-uno.cho` |
+| Sólo pienso en tí | Eb | `canciones/solo-pienso-en-ti.cho` |
+| Solo Por Tu Sangre | Bb | `canciones/solo-por-tu-sangre.cho` |
+| Sólo Tú | Bb | `canciones/solo-tu.cho` |
+| Solo Tú (part Lead) | G | `canciones/solo-tu-part-lead.cho` |
+| Sólo tu eres mi Dios | G | `canciones/solo-tu-eres-mi-dios.cho` |
+| Sólo Tú Señor Jesús | E | `canciones/solo-tu-senor-jesus.cho` |
+| Somos El Pueblo de Dios | G | `canciones/somos-el-pueblo-de-dios.cho` |
+| Somos Iglesia | Eb | `canciones/somos-iglesia.cho` |
+| Somos Libres | Bb | `canciones/somos-libres.cho` |
+| Somos Tu Iglesia | C | `canciones/somos-tu-iglesia.cho` |
+| Somos Uno | C | `canciones/somos-uno.cho` |
+| Son para ti | D | `canciones/son-para-ti.cho` |
+| Soplando Vida | F# | `canciones/soplando-vida.cho` |
+| Soy Feliz | C | `canciones/soy-feliz.cho` |
+| Soy libre de aflicción | D | `canciones/soy-libre-de-afliccion.cho` |
+| Soy Libre Estación Xv | G | `canciones/soy-libre-estacion-xv.cho` |
+| Soy Nueva Criatura | B | `canciones/soy-nueva-criatura.cho` |
+| Soy Nuevo | Eb | `canciones/soy-nuevo.cho` |
+| Soy Una Saeta | E | `canciones/soy-una-saeta.cho` |
+| Sublime Amor | G | `canciones/sublime-amor.cho` |
+| Sublime Poesia | Ab | `canciones/sublime-poesia.cho` |
+| Sucederá Yo Lo Creo | Ab | `canciones/sucedera-yo-lo-creo.cho` |
+| Suena El Arpa | Bb | `canciones/suena-el-arpa.cho` |
+| Sueños | D | `canciones/suenos.cho` |
+| Sumergeme | C | `canciones/sumergeme.cho` |
+| Sumergeme En Tu Gloria (feat. Marcos Yaroide) | D | `canciones/sumergeme-en-tu-gloria-feat-marcos-yaroide.cho` |
+| Supe Que Me Amabas | Bb | `canciones/supe-que-me-amabas.cho` |
+| Suspiro Hoy | C | `canciones/suspiro-hoy.cho` |
+| Tal Como Soy | G | `canciones/tal-como-soy.cho` |
+| Tan Sólo Una Gota | D | `canciones/tan-solo-una-gota.cho` |
+| TĂş eres todo / JesĂşs salva | G | `canciones/tas-eres-todo-jesass-salva.cho` |
+| Te Alabare Mi Buen Jesus | C | `canciones/te-alabare-mi-buen-jesus.cho` |
+| Te Alabo | E | `canciones/te-alabo.cho` |
+| Te Amo | F | `canciones/te-amo.cho` |
+| Te Anhelo | A | `canciones/te-anhelo.cho` |
+| Te Canta Mi Alma | A | `canciones/te-canta-mi-alma.cho` |
+| Te Dare Lo Mejor | Eb | `canciones/te-dare-lo-mejor.cho` |
+| Te dejo ganar | Ab | `canciones/te-dejo-ganar.cho` |
+| Te doy gloria | C | `canciones/te-doy-gloria-marco-barrientos.cho` |
+| Te Doy Gloria | C | `canciones/te-doy-gloria-generacion-12.cho` |
+| Te Doy Gloria | C | `canciones/te-doy-gloria.cho` |
+| Te Doy Mi Corazón | E | `canciones/te-doy-mi-corazon.cho` |
+| Te Entrego | F | `canciones/te-entrego.cho` |
+| Te exalta mi alma | B | `canciones/te-exalta-mi-alma.cho` |
+| Te Exaltamos | E | `canciones/te-exaltamos.cho` |
+| Te Exalto | G | `canciones/te-exalto.cho` |
+| Te invito a cantar | D | `canciones/te-invito-a-cantar.cho` |
+| Te Mire A Los Ojos | D | `canciones/te-mire-a-los-ojos.cho` |
+| Te Necesito Más Que Ayer | A | `canciones/te-necesito-mas-que-ayer.cho` |
+| Te proclamamos rey | E | `canciones/te-proclamamos-rey.cho` |
+| Te Puedo Ver | E | `canciones/te-puedo-ver.cho` |
+| Te quiero adorar | C# | `canciones/te-quiero-adorar.cho` |
+| Te Vengo a Bendecir | E | `canciones/te-vengo-a-bendecir.cho` |
+| Te vengo a decir | D | `canciones/te-vengo-a-decir.cho` |
+| Te Veo | G | `canciones/te-veo.cho` |
+| Temprano Yo Te Buscaré | G | `canciones/temprano-yo-te-buscare.cho` |
+| Tengo Hambre de Tí | A | `canciones/tengo-hambre-de-ti.cho` |
+| Tengo la palabra | D | `canciones/tengo-la-palabra.cho` |
+| Tengo la victoria | A | `canciones/tengo-la-victoria.cho` |
+| Tengo Sed | C | `canciones/tengo-sed.cho` |
+| Tiempo | A | `canciones/tiempo.cho` |
+| Tienen Tu Color | C | `canciones/tienen-tu-color.cho` |
+| Toda Gloria Y Majestad | F# | `canciones/toda-gloria-y-majestad.cho` |
+| Toda la noche sin parar | C | `canciones/toda-la-noche-sin-parar.cho` |
+| Toda La Tierra | D | `canciones/toda-la-tierra.cho` |
+| Todo | A | `canciones/todo.cho` |
+| Todo Aquel | F | `canciones/todo-aquel.cho` |
+| Todo El Mundo Cantará | A | `canciones/todo-el-mundo-cantara.cho` |
+| Todo Es Tuyo | A | `canciones/todo-es-tuyo.cho` |
+| Todo lo debo | C# | `canciones/todo-lo-debo.cho` |
+| Todo Lo Haces Nuevo | E | `canciones/todo-lo-haces-nuevo.cho` |
+| Todo Lo Has Cambiado | C | `canciones/todo-lo-has-cambiado.cho` |
+| Todo Lo Que Respira | G | `canciones/todo-lo-que-respira.cho` |
+| Todo Pierdo | D | `canciones/todo-pierdo.cho` |
+| Todo Poderoso | G | `canciones/todo-poderoso-miel-san-marcos.cho` |
+| Todo Poderoso | B | `canciones/todo-poderoso.cho` |
+| Todo va a estar bien | A | `canciones/todo-va-a-estar-bien.cho` |
+| Toma Toda Mi Vida | C | `canciones/toma-toda-mi-vida.cho` |
+| Tomad Comed | A | `canciones/tomad-comed.cho` |
+| Tomad, Comed | A | `canciones/tomad-comed-hakuna-group-music.cho` |
+| Trae El Cielo Aquí | D | `canciones/trae-el-cielo-aqui.cho` |
+| Trae Tu Fuego | E | `canciones/trae-tu-fuego.cho` |
+| Trae Tu Libertad | F# | `canciones/trae-tu-libertad.cho` |
+| Transparente | A | `canciones/transparente.cho` |
+| Trueno | Bb | `canciones/trueno.cho` |
+| Tu Amor | G | `canciones/tu-amor-christine-d-clario.cho` |
+| Tu Amor | G | `canciones/tu-amor.cho` |
+| Tu Amor Es La Llama | B | `canciones/tu-amor-es-la-llama.cho` |
+| Tu Amor Me Atrae | E | `canciones/tu-amor-me-atrae.cho` |
+| Tu Amor Me Conquisto | B | `canciones/tu-amor-me-conquisto.cho` |
+| Tu Amor No Tiene Fin | E | `canciones/tu-amor-no-tiene-fin.cho` |
+| Tu Amor No Tiene Fin (part. Redimi2) | E | `canciones/tu-amor-no-tiene-fin-part-redimi2.cho` |
+| Tu amor por mi | D | `canciones/tu-amor-por-mi.cho` |
+| Tu Amor Vence | C | `canciones/tu-amor-vence.cho` |
+| Tu Bandera | F# | `canciones/tu-bandera.cho` |
+| Tu Bendición | D | `canciones/tu-bendicion.cho` |
+| Tu Dulce Voz (Lázaro) | C | `canciones/tu-dulce-voz-lazaro.cho` |
+| Tu eres Dios | G | `canciones/tu-eres-dios.cho` |
+| Tu eres el gozo | D | `canciones/tu-eres-el-gozo.cho` |
+| Tu Eres Fiel | F# | `canciones/tu-eres-fiel.cho` |
+| Tu eres mi amor | F | `canciones/tu-eres-mi-amor.cho` |
+| Tu eres rey | C# | `canciones/tu-eres-rey.cho` |
+| Tu Eres Rey | G | `canciones/tu-eres-rey-danilo-montero.cho` |
+| Tu Estás Aqui | E | `canciones/tu-estas-aqui-marcela-gandara.cho` |
+| Tú Estas Aqui | E | `canciones/tu-estas-aqui.cho` |
+| Tu Fidelidad | D | `canciones/tu-fidelidad.cho` |
+| Tu Fuego | G | `canciones/tu-fuego.cho` |
+| Tu Gloria | A | `canciones/tu-gloria.cho` |
+| Tu Gracia | A | `canciones/tu-gracia.cho` |
+| Tu Habitación | A | `canciones/tu-habitacion.cho` |
+| Tu Habitas | E | `canciones/tu-habitas.cho` |
+| Tú Harás | F | `canciones/tu-haras.cho` |
+| Tu has sido fiel | C | `canciones/tu-has-sido-fiel.cho` |
+| Tu Hijo Soy | Bb | `canciones/tu-hijo-soy.cho` |
+| Tu luz brilla | G# | `canciones/tu-luz-brilla.cho` |
+| Tu Mano | G | `canciones/tu-mano.cho` |
+| Tu Mano / Haz Llover (Pot-Pourri) | E | `canciones/tu-mano-haz-llover-pot-pourri.cho` |
+| Tú Me Haces Tan Feliz | D | `canciones/tu-me-haces-tan-feliz.cho` |
+| Tu Mi Dios | E | `canciones/tu-mi-dios.cho` |
+| Tu Mirada | G | `canciones/tu-mirada.cho` |
+| Tu Misericordia | F | `canciones/tu-misericordia-marcos-witt.cho` |
+| Tu Misericordia | D | `canciones/tu-misericordia.cho` |
+| Tu Nombre | D | `canciones/tu-nombre.cho` |
+| Tu Nombre Es Cristo | D | `canciones/tu-nombre-es-cristo.cho` |
+| Tu Nombre Santo Es | D | `canciones/tu-nombre-santo-es.cho` |
+| Tu Nos Creaste | D | `canciones/tu-nos-creaste.cho` |
+| Tu Nos Salvarás | A | `canciones/tu-nos-salvaras.cho` |
+| Tu Palabra | Bb | `canciones/tu-palabra.cho` |
+| Tu Presencia Es El Cielo | C | `canciones/tu-presencia-es-el-cielo.cho` |
+| Tu Proposito | G | `canciones/tu-proposito.cho` |
+| Tu Reino Está Aquí | A | `canciones/tu-reino-esta-aqui.cho` |
+| tu y yo | G | `canciones/tu-y-yo.cho` |
+| Tu, Cordero De Dios | D | `canciones/tu-cordero-de-dios.cho` |
+| Tua Mão | G | `canciones/tua-mao.cho` |
+| Tus Caminos | Ab | `canciones/tus-caminos.cho` |
+| Tus Palabras | D | `canciones/tus-palabras.cho` |
+| Tus Pensamientos | D | `canciones/tus-pensamientos.cho` |
+| Tuya la gloria es | F | `canciones/tuya-la-gloria-es.cho` |
+| Tuyo Es El Reino / ¿Quién Podrá? | G | `canciones/tuyo-es-el-reino-quien-podra.cho` |
+| Tuyo Soy | Eb | `canciones/tuyo-soy.cho` |
+| Un Adorador | B | `canciones/un-adorador.cho` |
+| Un Destello de Tu Gloria | B | `canciones/un-destello-de-tu-gloria.cho` |
+| Un Dios Débil Estación Iv | A | `canciones/un-dios-debil-estacion-iv.cho` |
+| Un Encuentro Contigo | A | `canciones/un-encuentro-contigo.cho` |
+| Un Encuentro Glorioso | B | `canciones/un-encuentro-glorioso.cho` |
+| Un Hogar Sin Ti (Part. Emanuel Deliser) | F# | `canciones/un-hogar-sin-ti-part-emanuel-deliser.cho` |
+| Un Segundo | F | `canciones/un-segundo.cho` |
+| Un Viaje Largo | G | `canciones/un-viaje-largo.cho` |
+| Una Nueva Historia | F# | `canciones/una-nueva-historia.cho` |
+| Una Vez Más | D | `canciones/una-vez-mas.cho` |
+| Unidos | D | `canciones/unidos.cho` |
+| Unidos por su sangre | B | `canciones/unidos-por-su-sangre.cho` |
+| Unidos Somos Más Fuertes | Eb | `canciones/unidos-somos-mas-fuertes.cho` |
+| Usa mi vida | F# | `canciones/usa-mi-vida.cho` |
+| Usa Mi Vida | A | `canciones/usa-mi-vida-marcos-witt.cho` |
+| Valiente Y Esforzada | C | `canciones/valiente-y-esforzada.cho` |
+| Vamos a Cantar | E | `canciones/vamos-a-cantar.cho` |
+| Vasos de barro | F# | `canciones/vasos-de-barro.cho` |
+| Vem a Mim | D | `canciones/vem-a-mim.cho` |
+| Ven | Ab | `canciones/ven.cho` |
+| Ven a este lugar | D | `canciones/ven-a-este-lugar.cho` |
+| Ven Espíritu Ven | F | `canciones/ven-espiritu-ven.cho` |
+| Ven Llénanos | G# | `canciones/ven-llenanos.cho` |
+| Ven Señor Derrama Tu Gloria | Eb | `canciones/ven-senor-derrama-tu-gloria.cho` |
+| Ven Te Necesito | D | `canciones/ven-te-necesito.cho` |
+| Ven y deleitate | D | `canciones/ven-y-deleitate.cho` |
+| Ven Y Llename | G | `canciones/ven-y-llename.cho` |
+| Ven, Es Hora de Adorarle | E | `canciones/ven-es-hora-de-adorarle.cho` |
+| Venció | B | `canciones/vencio.cho` |
+| Venga Tu Reino | C | `canciones/venga-tu-reino.cho` |
+| Vengan, cantemos al Señor | F# | `canciones/vengan-cantemos-al-senor.cho` |
+| Vengo a Tí | E | `canciones/vengo-a-ti.cho` |
+| Vengo a Vender | F# | `canciones/vengo-a-vender.cho` |
+| Venid fieles todos | C | `canciones/venid-fieles-todos.cho` |
+| Verónica Estación Vi | F | `canciones/veronica-estacion-vi.cho` |
+| Victoria | C# | `canciones/victoria.cho` |
+| Victorias | E | `canciones/victorias.cho` |
+| Viene El Día (part. Paula Prieto) | A | `canciones/viene-el-dia-part-paula-prieto.cho` |
+| Viene Un Rey | Bb | `canciones/viene-un-rey.cho` |
+| Viene Ya | Bb | `canciones/viene-ya.cho` |
+| Viento Recio | B | `canciones/viento-recio.cho` |
+| Viento Y Fuego | A | `canciones/viento-y-fuego.cho` |
+| Vine a Adorarte | D | `canciones/vine-a-adorarte.cho` |
+| Vino Celestial | A | `canciones/vino-celestial.cho` |
+| Vivifica | A | `canciones/vivifica.cho` |
+| Viviré | B | `canciones/vivire.cho` |
+| Vivo Está | D | `canciones/vivo-esta.cho` |
+| Vivo para adorarte | D | `canciones/vivo-para-adorarte.cho` |
+| Vivo Porque me Amaste | G | `canciones/vivo-porque-me-amaste.cho` |
+| Vuelve A Llamar | G | `canciones/vuelve-a-llamar.cho` |
+| Vuelve a Llorar | G | `canciones/vuelve-a-llorar.cho` |
+| Vuelvo a Casa | B | `canciones/vuelvo-a-casa.cho` |
+| Vuelvo a ti | Ab | `canciones/vuelvo-a-ti-un-corazon.cho` |
+| Vuelvo a tí | Ab | `canciones/vuelvo-a-ti.cho` |
+| Y Te Caes Estación Vii | C# | `canciones/y-te-caes-estacion-vii.cho` |
+| Ya No Soy Esclavo | G | `canciones/ya-no-soy-esclavo.cho` |
+| Ya No Vivo Yo | A | `canciones/ya-no-vivo-yo.cho` |
+| Yahweh | C | `canciones/yahweh.cho` |
+| Yahweh Se Manifestara | E | `canciones/yahweh-se-manifestara.cho` |
+| Yeshua | A | `canciones/yeshua.cho` |
+| Yeshua Hamashiaj | Eb | `canciones/yeshua-hamashiaj.cho` |
+| Yo Confío | E | `canciones/yo-confio.cho` |
+| Yo Creo | A | `canciones/yo-creo-generacion-12.cho` |
+| Yo Creo | C | `canciones/yo-creo-miel-san-marcos.cho` |
+| Yo Creo | D | `canciones/yo-creo.cho` |
+| Yo Iré | F# | `canciones/yo-ire.cho` |
+| Yo me rindo a el | D | `canciones/yo-me-rindo-a-el.cho` |
+| Yo quiero mas | C | `canciones/yo-quiero-mas.cho` |
+| Yo sé quien soy yo | A | `canciones/yo-se-quien-soy-yo.cho` |
+| Yo Soy | E | `canciones/yo-soy.cho` |
+| Yo Soy El Que Soy (Yud Hei Vav Hei) Grupo Grace | D | `canciones/yo-soy-el-que-soy-yud-hei-vav-hei-grupo-grace.cho` |
+| Yo Soy La Ofrenda | G | `canciones/yo-soy-la-ofrenda.cho` |
+| Yo te Busco | D | `canciones/yo-te-busco.cho` |
+| Yo Venceré | C | `canciones/yo-vencere.cho` |
+| Yo Veré | E | `canciones/yo-vere.cho` |
+| You Reign | G | `canciones/you-reign.cho` |
 
 ## Importar desde la web
 

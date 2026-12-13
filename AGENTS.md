@@ -9,8 +9,9 @@ proyecto de app; es una colección de datos + herramientas de importación.
 - Node v24 (ESM, `import`/`await fetch`). **No Python** en este entorno.
 - Windows. No hay `package.json`, tests, linter ni CI.
 - Estructura:
-  - `canciones/{adoracion,alabanza,himnos}/*.cho` — archivos de canción.
+  - `canciones/*.cho` — archivos de canción (todos en la raíz, sin categorías).
   - `tools/fetch-cifraclub.mjs` — importa desde CifraClub (fuente actual).
+  - `tools/list-artist-songs.mjs` — lista el catálogo completo de un artista.
   - `tools/fetch-lacuerda.mjs` — importa desde lacuerda.net (fallback/legacy).
   - `tools/build-index.mjs` — imprime filas del índice (una por línea).
   - `tools/sync-index.mjs` — regenera la tabla de índice en `README.md`.
@@ -18,10 +19,12 @@ proyecto de app; es una colección de datos + herramientas de importación.
 
 ## Comandos
 - Importar una canción desde CifraClub:
-  `node tools/fetch-cifraclub.mjs <artist-slug> <song-slug> <categoria> [key] [tempo] [archivo]`
-  (ej: `node tools/fetch-cifraclub.mjs marco-barrientos ven-espiritu-ven adoracion`)
+  `node tools/fetch-cifraclub.mjs <artist-slug> <song-slug> [key] [tempo] [archivo]`
+  (ej: `node tools/fetch-cifraclub.mjs marco-barrientos ven-espiritu-ven`)
   - `[archivo]` permite forzar el slug del archivo (útil cuando dos canciones
     de distinto artista comparten título).
+- Listar todo el catálogo de un artista:
+  `node tools/list-artist-songs.mjs <artist-slug> [más-slugs...]`
 - Importar desde lacuerda.net (legacy, ya no se usa):
   `node tools/fetch-lacuerda.mjs <artist-slug> <song-slug> <categoria> [key] [bpm]`
 - Regenerar el índice del README: `node tools/sync-index.mjs`
@@ -30,8 +33,8 @@ proyecto de app; es una colección de datos + herramientas de importación.
 ## Convenciones
 - Formato `.cho`: directivas `{title}`, `{artist}`, `{key}`, `{tempo}` (si se
   encuentra), `{time: 4/4}`; acordes inline como `[Chord]`.
-- Nombres de archivo: slug del título (`minúsculas, guiones`). Categorías:
-  `adoracion`, `alabanza`, `himnos`.
+- Nombres de archivo: slug del título (`minúsculas, guiones`). Todos los `.cho`
+  viven directamente en `canciones/` (sin subcarpetas de categoría).
 - Las peticiones HTTP a CifraClub/lacuerda requieren `User-Agent` de navegador
   (sin él devuelven 403).
 
@@ -52,6 +55,7 @@ proyecto de app; es una colección de datos + herramientas de importación.
   `/letra/` con `{comment: Sin acordes disponibles en CifraClub}`.
 - Los títulos duplicados entre artistas requieren el argumento `[archivo]` para
   no sobrescribirse.
+- Al terminar cada importacion has un git push con las nuevas canciones.
 
 ## Verificación
 - Tras tocar el importador, re-importa al menos una canción y revisa el `.cho`.
