@@ -295,6 +295,7 @@ La biblioteca contiene canciones de los siguientes artistas:
 | Cuán Grande Es Dios | C | `canciones/cuan-grande-es-dios.cho` |
 | Cuan grande es El | B | `canciones/cuan-grande-es-el-en-espiritu-en-verdad.cho` |
 | Cuan grande es El | B | `canciones/cuan-grande-es-el-marcos-witt.cho` |
+| Cuando él me toca | F | `canciones/cuando-el-me-toca.cho` |
 | Cuando Pienso | A | `canciones/cuando-pienso.cho` |
 | Cuando veo tu amor | B | `canciones/cuando-veo-tu-amor.cho` |
 | Cuanto Amo Tu Ley | F | `canciones/cuanto-amo-tu-ley.cho` |
