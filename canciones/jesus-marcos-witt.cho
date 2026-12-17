@@ -3,8 +3,11 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [Bb] -  -[Eb]  -  [F]-  -[Gm][Eb][F]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Bb]    -[Eb]     [F]    -[Gm][Eb][F]
 Jesús,         Jesús
 [Bb]    -[Eb]     [F]    -[Gm]     [Eb](Fina[F]l: )[Bb]
@@ -21,3 +24,4 @@ PUENTE: F - Gm - Eb
 [F]Tú eres quien sana t[Gm]oda enfermedad
 [Eb]Tú eres quien vence a la oscuridad
 [F]No hay nada que se co[Gm]mpare a ti, [Eb]Jesús
+{end_of_chorus}

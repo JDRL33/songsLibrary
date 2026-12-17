@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D/F#] [G] [A] [D]
 [D/F#]Puedo oír tu [G]dulce voz lla[A]mándo[D]me
 [D/F#]Al desierto [G]tú me guías [A]yo i[D]ré
@@ -35,3 +35,4 @@ Y si mi fe se [G]va eres mi espe[D]ranza
 Y cuando ru[G]ja el mar tu eres mi an[D]cla
 Cuando ru[G]ge el mar tu eres mi an[D]cla
 ( [Bm]    [A] )[Em]
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G] My World was shaking,[Em]  my heart was b[C]roken
 [G] My Hope was fading, [Em]  the walls were clo[C]sing in
 [Am] But now im singing,[C]  Look how he lifted me
@@ -28,7 +29,9 @@ Look how he li[D]fted me
 Em / C / G  Em / C / G  x4
 Sing: Oh's
 (x2)
-{comment: Bridge}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [C] When nothing else could help
 Your l[G]ove came down, Your l[D]ove came down
 [C] When nothing else could help
@@ -40,3 +43,4 @@ Your l[G]ove came down, and li[D]fted me
 [Em]His grace and me[C]rcy is [G]my testim[D]ony
 [Em]For every vi[C]ctor[G]y, I've got a s[C]ong to sing
 Look how he li[D]fted me
+{end_of_bridge}

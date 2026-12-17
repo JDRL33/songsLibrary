@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [G] [D]
 Hear the [G]Word, roaring as t[D]hunder
 With a ne[G]w, future to [D]tell
@@ -31,3 +31,4 @@ Every[G]thing, that You have [Bm]spoken
 Will come to [G]pass, let it be [D]done!
 We rec[G]eive Your r[D]ain[Bm][A]
 We rec[G]eive Your r[D]ain[Bm][A]
+{end_of_verse}

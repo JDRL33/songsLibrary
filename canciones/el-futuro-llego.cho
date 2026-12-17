@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb/D] [Eb] [Bb] [F]
 [Bb/D]     Vol[Eb]ví a empezar,  me[Bb] sa[F]lvaste
 [Bb/D]     Reg[Eb]rese a tu amor,  yo[Bb] me[F] rindo
@@ -27,5 +27,8 @@ Y [Bb/D]nunca desi[Eb]stirás
 Vamos [Bb]a gri[F]tar el futuro empezó
 [Bb/D]Voy a bai[Eb]lar, voy a cantar
 [Bb]Y en tu [F]casa todos bailamos
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Cm] [Gm]
+{end_of_verse}

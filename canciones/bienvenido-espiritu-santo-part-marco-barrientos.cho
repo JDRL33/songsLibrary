@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F] [Am] [C] [F]
 Parte 1 de 3
 Espíritu S[C]anto bienvenido a [F]este lugar
@@ -22,7 +22,9 @@ Bienven[C]ido espíritu de Dios
 Damos Gl[Am]oria solo a ti Señor
 Bienven[G]ido espíritu de Dios
 Hoy rend[Dm]imos coronas a t[G]us pies
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [C/E] [F] [G] [Am]
 (Guitar[C/E]ra 1)[F][G][Am][G]
 Parte 1 de 2
@@ -38,6 +40,9 @@ Bienven[F]ido espíritu de Dios
 D[Em]amos Gl[Am]oria solo a t[C]i Señor
 Bienven[G]ido espíritu de Dios
 Hoy rend[Dm]imos coronas a t[G]us pies
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C] [F] [Am] [C] [F]
 Parte 1 de 3
+{end_of_verse}

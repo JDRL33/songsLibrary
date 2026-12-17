@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#] [D#m9] [B2] [C#4]
 [F#]   Me he vuelto dependiente de tu [D#m9]corazón
 Y de tu amistad
@@ -17,3 +17,4 @@ De ti depende mi[F#] vida
 Mi sueños y mi a[D#m9]legría
 Como la ll[E9]uvia necesita nubes
 [D]Como el rió del [C#4]mar
+{end_of_verse}

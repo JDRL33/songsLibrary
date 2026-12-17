@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [F] [Am]
 [G] [F] [G] [Am]
 Te [Am]necesito [G]más que ay[F]er[G]
@@ -12,3 +12,4 @@ Te [Am]necesito [G]más que ay[F]er[G]
 [F]No quiero e[Am]star j[G]amás
 [F]Mi alma te [F]anh-[G]ela [C]más[C][A]
 Te necesito [F/]más[D]   [F]que[G]  a[Am]yer
+{end_of_verse}

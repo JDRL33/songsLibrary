@@ -3,14 +3,16 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#] [G] [E]
 [D]Yo quiero se[A]r un altar,[E] Dios
 [D]Encien[A]de mi cor[E]azón
 [D]  Sin ti nunca [A]podré vivir[E]
 Sopla en [D]mi
 Quiero[A] ser un al[E]tar, Dios
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [F#] [G] [E]
 [F#] [G] [E]
 [D]Yo quiero se[A]r un altar,[E] Dios
@@ -83,3 +85,4 @@ T[F#/A#]u voz en e[G/B]l desierto [E]puedo oír
 T[F#/A#]u voz en e[G/B]l desierto [E]puedo oír
 ¿Po[F#/A#]drán estos[G/B] huesos [E]hoy revivir?
 T[F#/A#]u voz en e[G/B]l desierto [E]puedo oír
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Cm][G#][D#][Bb]
 [Cm]Ooh[G#]    [D#]ooh [Bb]oh
 [Cm]Me has per[G#]donad[D#]o, me resc[Bb]ataste
@@ -14,7 +15,9 @@ Intro:[Cm][G#][D#][Bb]
 [Cm]Me diste [G#]gozo y[D#] aleg[Bb]ria
 [Cm]No call[G#]are, [D#]celebr[Bb]are
 [Cm]Agrade[G#]cido[D#], canto[Bb] esta ca[Cm]ncion.
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Cm]Agrad[G#]ecido[D#] por[Bb] tu gran[Cm] amor
 [Cm]Agrad[G#]ecido[D#] por[Bb] tu sal[Cm]vacion
 [Cm]Agrad[G#]ecido[D#] por[Bb] tu lib[Cm]ertad
@@ -24,3 +27,4 @@ Intro:[Cm][G#][D#][Bb]
 [Cm]Me diste [G#]gozo y[D#] aleg[Bb]ria
 [Cm]No call[G#]are, [D#]celebr[Bb]are
 [Cm]Agradec[G#]ido,[D#] canto [Bb]esta can[Cm]cion.
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: C#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [E] [Am7] [E]
 [Am] [E] [Am7] [E]
 La[Am] Fila más imp[E]ortante d[Am7]e mi vida[E]
@@ -64,3 +64,4 @@ A quien todo el cielo [F]alab[C]a, [G]  A quien todo el cielo [F]ala[C]ba[G]
 A quien todo el cielo [F]alab[C]a, [G]  A quien todo el cielo [F]ala[C]ba[G]
 A quien todo el cielo [F]alab[C]a, [G]   A quien todo el cielo [F]ala[C]ba[G]
 A quien todo el cielo [F]alab[C]a[G]
+{end_of_verse}

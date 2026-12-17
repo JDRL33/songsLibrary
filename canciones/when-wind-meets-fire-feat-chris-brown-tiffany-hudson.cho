@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#] [G] [E]
 [F#] [G] [E]
 [D/A]Lord, let my [A]life be an [E/B]altar
@@ -11,7 +11,9 @@
 [D/A]'Cause I can’t breathe[A] until You bre[E/B]athe
 So breathe on m[D/A]e
 Let my l[A]ife be an [E/B]altar
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [F#] [G] [E]
 [F#] [G] [E]
 [D/A]Lord, let my [A]life be an [E/B]altar
@@ -73,7 +75,9 @@ Whatever You touch will [D]live[A][E]
 [D/A]'Cause I can’t breathe[A] until You bre[E/B]athe
 So breathe on m[D/A]e[A][E/B]
 Breathe on me[F#][G][E]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [F#] [G] [E]
 You a[F#]sk can these b[G]ones live [E]again
 And [F#]then I hear Your v[G]oice answer wit[E]h wind
@@ -83,3 +87,4 @@ You a[F#]sk can these b[G]ones live [E]again
 And [F#]then I hear Your v[G]oice answer wi[E]th wind
 You a[F#]sk can these b[G]ones live [E]again
 And [F#]then I hear Your v[G]oice answer wi[E]th wind
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Verso 1}
+{start_of_verse: Verso 1}
 Seja Cr[C]ist[G]o
 [Em]O primeiro em mi[D]m
 Seja Cr[C]ist[G]o
@@ -13,7 +13,9 @@ Refrão:
 Por [G]Ti eu v[D]ive[C]rei (x2)
 Eu a[G]nseio por [D/F#]Ti com to[Em]do o meu s[C]er
 E que s[G]eja, s[D]eja Cr[C]isto
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 Seja Cr[C]ist[G]o
 Des[Em]de o sol nasce[D]r
 Seja Cr[C]ist[G]o
@@ -26,3 +28,4 @@ E se pelo[D] fogo e chamas eu [Em]estiver cercado
 De um nom[D]e eu lembrarei
 E eu [Em]O proclamarei
 E que s[G]eja, s[D]eja Cr[C]isto (x3)
+{end_of_verse}

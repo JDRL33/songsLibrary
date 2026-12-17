@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Verso 1}
+{start_of_verse: Verso 1}
 Qu[F]iero llevarte a todo lugar con[Bb]migo
 qu[F]iero que entre la gente seas cono[Bb]cido
 yo de[Gm] ti no me averguenzo, eres mi D[C]ios
@@ -11,7 +11,9 @@ qu[F]iero llevar tu voz por todo ca[Bb]mino
 [F]y de tu amor hablar con descono[Bb]cidos
 al lug[Am]ar donde trabajo, a la es[Gm]cuela y donde viajo
 te quiero lle[C]var
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Fuera del t[Bb]emplo y la religion
 por todo p[Dm]ueblo y toda region
 entre las g[Gm]entes que vagan hoy
@@ -20,7 +22,9 @@ entre pl[Bb]azas de mi ciudad
 en donde hay t[Dm]anta necesidad
 por todas p[Gm]artes te llevare
 pues no hay pa[C]redes que te puedan escond[Bb]er
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 Qu[F]iero que en todas partes estes con[Bb]migo
 [F]en mis conversaciones con mis ami[Bb]gos
 quiero q[Gm]ue tu seas el centro de atenc[C]ion
@@ -28,6 +32,9 @@ qu[F]iero que seas el p[Gm7]unto de [F/A]refe-r[Bb]encia[Bbsus][Bb]
 [F]y caminar consc[Gm7]iente de [F/A]tu pres[Bb]encia[Gm]
 al hac[Am]er un comentario, en mis p[Gm]laticas a diario
 tu d[Bb]ebes est[Csus]ar[C]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 Mi amigo si[Bb]empre tu seras, conmigo si[Dm]empre tu estaras
 conmigo y[Gm]o te llevare a cualq[F/A]uier a lu[Bb]gar
+{end_of_verse}

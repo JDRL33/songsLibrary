@@ -3,11 +3,14 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G]Hoy entre tanta g[Em]ente paso un accid[C]ente[Am]
 Y nadie acud[D]ió[Dsus]     [D]  y un niño mur[C]ió (y un niño mur[G]ió)[Am]
 [Bm]Hemos llegado al extremo de ignorar la p[D]ena[Dsus][D][Bm]
 [C]De otras personas que sufren pues no son aj[Em]enas[D][Dadd2][D]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Es tiempo de am[G]ar ([C]am[G]ar)
 Es tiempo de am[G]ar ([C]am[G]ar)
 El mundo esta en c[Em]aos
@@ -20,3 +23,4 @@ Y nadie le abr[D]ió[Dsus]    y el hombre mur[C]ió (y el hombre mur[G]ió)[Am]
 [C]De otras personas que sufren pues no son a[Em]jena[D]s[Dadd2][D]
 [Em]Hemos tratado otras cosas que no han funcio[Bm]nado
 [Em]Es necesario que amemos y nos demos la [Bm]mano
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [B] [F#] [G#m]
 [E] [B] [F#] [G#m]
 Eres [E]Tú
@@ -35,3 +35,4 @@ Mi escond[B]ite tú me rod[F#]eas
 Con canci[G#m]ones de libert[E]ad
 Puedo est[B]ar siempre en tu c[F#]asa
 Contempl[G#m]ando tu santid[E]ad
+{end_of_verse}

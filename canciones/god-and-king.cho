@@ -3,8 +3,11 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [A]   [E/A]     [A] (2[E/A]x)
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [A]All creatures of our God and [E/A]King
 [A]Lift  up your voice to Him and si[E/A]ng
 Oh, p[D/A]raise [A]Him, Oh, [D/A]praise [A]Him
@@ -18,7 +21,9 @@ Every c[D]rown thrown [A]down in [F#m]offeri[E]ng
 Every k[D]nee shall [A]bow and [F#m]voice procl[E]aim
 D            E    (Para a Intro)
 You are God, You are King
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [A]All hail the Savi[F#m]or of the [E]world,
 [A]Honor and powe[F#m]r are His a[E]lone
 D      A        D      A        F#m  E        F#m E/G# (Para o Refrão)
@@ -33,3 +38,4 @@ Oh, [D]praise [A]Him, oh, [F#m]praise [E]Him,
 Oh, [D]praise [A]Him, oh, [F#m]praise [E]Him,
 Oh, [D]praise [A]Him, oh, [F#m]praise [E]Him,
 Minist.: A      E/A     A       E/A
+{end_of_verse}

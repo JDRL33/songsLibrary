@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Ab] [Cm] [Bb] [Gm]
 [Ab]  No tengo nada para d[Cm]ar[Bb]
 [Ab]  Solo un deseo de ador[Cm]ar[Bb]
@@ -18,5 +18,8 @@ Y[Ab] quita lo que quieras [Fm]quitar
 [Cm]Todo lo que impida nuestra i[Bb]ntimidad
 D[Ab]ame lo que me[Fm] quieras dar
 Y [Cm]cuando me pidas te lo d[Bb]evolveré
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Ab] [Cm]
+{end_of_verse}

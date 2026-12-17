@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [D] [G] [D] [Em] [D]
 [Em]   Que tu reino [D]se esta[G]blesca en mi
 [D]   Que en mi vida res[Em]pland[D]escas tu
@@ -21,3 +21,4 @@ Res[G/B]tauranos
 Tu [Em]rostro haz res[C]plandecer
 Intro-> VERSO 2-> CORO -> G  O
 Solo: G C G/B Em C x2
+{end_of_verse}

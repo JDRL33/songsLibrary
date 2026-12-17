@@ -3,14 +3,18 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO (12 COMPASES) C-F C-F-Dm
 ESTROF
 [C]A tus pies Señor yo quiero es[F]tar, yo quiero e[Dm]star
 [C]Háblame de ti de tu verd[F]ad me das libert[Dm]ad
 PD-C ORO
 [Am]Haz todo lo [G]que te[C]ngas que hacer en m[F]i t[Dm]ransforma mi se[G]r
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]Te daré lo mejor eres mi salvado[F]r, Rey de mi vida
 [Am]Yo estaré a tus pi[G]es siempre te serv[C]iré todos mis d[F]ías
 BRIDGE
 [Am]Quien como [G]tu, m[C]i Señor mi salvad[F]or
+{end_of_chorus}

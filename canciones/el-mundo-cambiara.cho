@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: Am  C  G  F  (2 VECES)
 ESTROF  I
 [Am]Solo tu mi se[C]ñor,    Me escogiste por [G]amor
@@ -14,10 +15,14 @@ ESTROF  II
 Y tu sueño vivir[Fmaj7]á en mí
 [Am]Abraza E  cora[C]zón,  Quitas todo mi tem[G]or
 Tu pasión siempre esta[Fmaj7]rá en mí
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [Dm]Y todo mi ser entreg[Am]aré
 Y toda mi vida canta[G]ré[G7]
-{comment: CORO}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 [C]Oh Oh, Oh O[G/B]h Puedo ver puedo cr[Am]eer
 Que tu sueño se haga [F]realidad
 [C]Oh Oh, Oh O[Bb]h este mundo cambia[Am]ra
@@ -31,3 +36,4 @@ ME DISCULPAN B  A  LETRA TIENE ALGUNOS ERROD S, ES QUE
 NO SE ESCUCHA BIEN DE LOS VIDEOS QUE GRABARON.........
 ESPERO QUE LES GUSTE Y LES AYUDE...
 NO SE OLVIDEN DE ESCRIBIR POR CUALQUIER DUDA O COB TA...
+{end_of_chorus}

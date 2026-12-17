@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bmaj7] -  -  -[F#/A#][Bmaj7][D#m9]
 Por a[Bmaj7]mor dejaste el cielo al venir
 y en la cr[F#/A#]uz fuiste azotado
@@ -15,7 +15,9 @@ pero estabas decidido a terminar
 no hubo [G#m7]plan de contigencia[F#/A#]
 no mediste consecuencias
 pe[C#sus]nsado en m[C#]i[C#sus][C#sus/A#]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Bmaj7]                              [C#sus]        -[C#][F#/A#]
 Solo pienso en ti te has convertido en mi obsesión
 S[Bmaj7]olo pienso en ti, eres mi [C#sus]graved[C#]ad mi [D#m7]sol[C#sus]
@@ -31,7 +33,9 @@ porque ya no pienso más en volver
 sin un [G#m7]plan de contigencia[F#/A#]
 sin med[B]ir las consecuencias
 sin[C#sus] un plan "[C#]B".[C#sus][C#sus/A#]
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [Bmaj7]                              [C#sus]        -[C#][F#/A#]
 Solo pienso en ti te has convertido en mi obsesión
 S[Bmaj7]olo pienso en ti, eres mi [C#sus]graved[C#]ad mi [D#m7]sol[C#sus]
@@ -108,3 +112,4 @@ eb-| |-|-|-◙-|-|-|
 [Db-]| |-|-|-◙-|-|-|
 [Ab-]|X|-|-|-|-|-|
 [Eb-]|X|-|-|-|-|-|
+{end_of_chorus}

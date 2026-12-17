@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F] [C] [F]
 [C] [F] [C] [F]
 [C]Precious com[G]passion [C]that pours
@@ -41,3 +41,4 @@ In his n[F]ame a new c[Am]reation
 [G]But [F]Jesus is stronger
 [C]Our shame was great
 [G]But [F]Jesus you're greater
+{end_of_verse}

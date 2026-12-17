@@ -15,6 +15,10 @@ proyecto de app; es una colección de datos + herramientas de importación.
   - `tools/fetch-lacuerda.mjs` — importa desde lacuerda.net (fallback/legacy).
   - `tools/build-index.mjs` — imprime filas del índice (una por línea).
   - `tools/sync-index.mjs` — regenera la tabla de índice en `README.md`.
+  - `tools/sections.mjs` — convierte marcadores de sección en bloques ChordPro.
+  - `tools/apply-structure.mjs` — aplica `sections.mjs` a todas las canciones.
+  - `tools/space-sections.mjs` — deja una línea en blanco entre secciones
+    (para que Zamar separe las estrofas).
 - `README.md` documenta el formato ChordPro.
 
 ## Comandos
@@ -27,6 +31,7 @@ proyecto de app; es una colección de datos + herramientas de importación.
   `node tools/list-artist-songs.mjs <artist-slug> [más-slugs...]`
 - Importar desde lacuerda.net (legacy, ya no se usa):
   `node tools/fetch-lacuerda.mjs <artist-slug> <song-slug> <categoria> [key] [bpm]`
+- Separar secciones con línea en blanco: `node tools/space-sections.mjs`
 - Regenerar el índice del README: `node tools/sync-index.mjs`
 - Verificación rápida: `find canciones -name "*.cho" | wc -l`
 
@@ -48,7 +53,10 @@ proyecto de app; es una colección de datos + herramientas de importación.
   apilado al inicio de la línea. Los `div` con `class="tabs"` son tablaturas y
   se ignoran.
 - No confundir los marcadores de sección (`[Intro]`, `[Estribillo]`,
-  `[Primera Parte]`) con acordes: el importador los pasa a `{comment: ...}`.
+  `[Primera Parte]`) con acordes: el importador los convierte en bloques
+  ChordPro (`{start_of_chorus: Coro}` ... `{end_of_chorus}`,
+  `{start_of_verse: Verso 1}` ... `{end_of_verse}`, `{start_of_bridge: Puente}`
+  ... `{end_of_bridge}`) mediante `tools/sections.mjs`.
 - `{tempo}` casi nunca está en la página; solo se escribe si aparece.
 - Algunas canciones solo publican tablatura en la página principal: el importador
   reintenta con `/simplificada/` y, si tampoco hay cifra, guarda la letra de

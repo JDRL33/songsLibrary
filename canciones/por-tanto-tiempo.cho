@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [A]
 [Bm]Aaah[G]hh a[D]aahh[G]h aa[A]ahh[D]h
 [D]Por tanto tiempo Te buscaba
@@ -39,5 +39,8 @@ Y mi corazón que anh[A]elaba ese mo[D]mento
 [D]Lo decía el viento, también el silencio
 Y mi corazón que anh[A]elaba ese mo[D]mento
 Aa[Bm]ahh[G]h a[D]aah[G]hh a[A]aah[D]hh
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [D]
+{end_of_verse}

@@ -3,9 +3,11 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 D  Em7  A/C#  (2 veces)
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [D]  Me quier[Em7]o acercar a t[A/C#]u lado esta[D]r
 Que el cielo se[Em7]a real y la mu[A/C#]erte nega[Bm7]r
 Quiero oír las [Em7]voces de án[A/C#]geles ho[D]y. Cantando u[Em7]nidos[A/C#]
@@ -13,7 +15,9 @@ Quiero oír las [Em7]voces de án[A/C#]geles ho[D]y. Cantando u[Em7]nidos[A/C#]
 Alelu-ya...Santo, Santo, Poderoso, Gran Yo Soy
 [Bm7]                [G2]          [D]          /[Asus][A]
 Al que es digno, incomparable, Poderoso, Gran Yo Soy
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 Me quiero acercar a tu lado estar
 Al mundo amar y lo oscuro odiar
 El valle de huesos ver revivir
@@ -31,3 +35,4 @@ Al que es digno, incomparable. Poderoso, Gran Yo Soy
 Gran Yo Soy, Gran Yo Soy, Gran Yo Soy
 [Bm]                       [G]          [D]  [A]/
 Gran Yo Soy, Gran Yo Soy, Gran Yo Soy
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Fm7] [Eb/G] [Ab]
 [Fm7] [Eb4]
 [Fm7]En la [Eb/G]cruz mur[Ab]ió
@@ -56,3 +56,4 @@ En la[Db9] cruz lo [Eb4]    der[Fm7]rotó
 [Db9]Cristo me ha s[Ab/C]anado
 La [Eb4]victoria [Fm7]Él ganó
 La [Eb4]victoria [Ab]El gano
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Cm7]Cuando el mar me d[F]ice, te hundirá[Cm7]s
 Me das tierra [F]firme y puedo cru[Cm7]zar
 Cuando el monte [F]dice: «No pasa[Cm7]rás»
@@ -22,8 +23,11 @@ Tú eres mi [F]Dios, en ti puedo con[Eb]fiar
 [D]Ohh, [C#]ohh, [Cm]ohh
 [Eb]Ohh, [D]ohh[C#]
 [G#]Eres la fuerza que mueve mi [Bb]vida
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [Am]Mi      [G]vida has cam[Dm]biado, sal[F]vado [Am]hoy
 [Am]Yo      [G]vivo por tu [Dm]gran [C/E]  a-mor[F], por tu gra[Dm]n   a[C/E]-mor[F]
 ¡A D[C]ios sea la g[F]loria y la [Am]hooooo[G]oonra,  [F]hoy
 Y para si[G]empre!
+{end_of_bridge}

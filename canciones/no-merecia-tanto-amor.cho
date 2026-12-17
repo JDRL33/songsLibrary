@@ -3,13 +3,16 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G] En tu [D/F#]gran am[Em]or, to[Am]maste[Am/G] mi lug[D]ar
 [G] Llevando[D/F#] sobre[Em] ti, mi[Am] culp[Am/G]abilida[D]d
 [Bm] No lo puedo im[C]aginar
 [Bm] Como fuiste a [Esus]soportar
 [Am] El dolor de [G/B]tus heridas
 [C] Pues me amaste s[D]in medida
-{comment: coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Déjame [Cm]hoy bes[G]ar
 Las h[Am/F#]eridas de tus[B#79] manos y tus p[Em]ies
 Las her[C]idas que pe[G/B]cando p[Am]rovoq[D]ué
@@ -19,3 +22,4 @@ Por hab[C]erlas lacer[G/B]ado en [Am]mi mald[D]ad
 No mer[Am]ecí[G/B]a tan[D]to am[G]or
 ACORDES:
 [E] [A] [D] [G] [B] [E]
+{end_of_chorus}

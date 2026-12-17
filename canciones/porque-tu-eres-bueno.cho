@@ -3,9 +3,12 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Porque...   bueno...            porque siempre...             tu miseri
 -[D][A7]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 Porque Tú ere[D]s bu[D7]eno
 Porque para [G]siempre[A7]
 Tu mise[Gbm]ricordia es[Bm]
@@ -27,3 +30,4 @@ Me sos[A]tienes por tu[B7] gran fi[E]del[Dbm]idad
 Y cada mañ[A]ana al desperta[B7]r
 Sé que e[Abm]n Ti puedo confi[Dbm]ar
 Me sos[A]tienes por tu[B7] gran fi[E]delidad
+{end_of_verse}

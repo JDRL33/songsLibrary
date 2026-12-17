@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [A] [G] [A]
 Se escucha un sonid[Bm]o,  el rugido del L[D]eón
 Levant[Em]ando a sus hijos, d[D]espertando a esta naci[A]ón
@@ -57,3 +57,4 @@ Hemos nacido de n[Bm]uevo, bautizados en f[G]uego
 A una s[D]ola voz, canta [F#m]la creación
 Hemos nacido de n[Bm]uevo, bautizados en f[G]uego
 Bautiz[G]ados en fuego
+{end_of_verse}

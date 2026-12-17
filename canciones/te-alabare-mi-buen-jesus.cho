@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [B] [C#m7] [A]
 [E] [B9] [C#m/G#] [A9]
 E[E9]res tú la únic[B]a razón de mi
@@ -19,3 +19,4 @@ T[F#]e alaba[C#m]ré, t[D#m]e glorific[B]aré
 [F#]Te alab[C#m]aré m[D#m]i buen Jes[B]ús
 [E]En todo t[A]iempo te alaba[E2]ré[B]
 [E]En todo t[A]iempo te adora[B9]ré
+{end_of_verse}

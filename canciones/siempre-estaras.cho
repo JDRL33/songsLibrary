@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: [D] , [A], ,[Bm][G]
 [D] , [A], ,[Bm][G]
 Mi coraz[D]ón está completo cont[A]igo le has d[G]ado a mi vida sentido
@@ -30,7 +31,9 @@ Siempre siempr[D]e estarás[A]   de la mano tu me [Bm]llevaras[A][G]
 Siempre siempr[D]e estarás tu fav[A]or me cubrir[Bm]ás[A][G]
 Siempre siempr[D]e estarás[A]   de la mano siempre [Bm]me llevaras
 [G]No me dejaras con[A]migo tu estarás.[Bm]
-{comment: PUENTE}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Si estás conmigo yo no de[A]bo temerle a nada[G]
 Pues mi refugio esta en tu amor en tu morada
 Bm                    A  (un solo rasgeo)
@@ -50,3 +53,4 @@ Mi coraz[D]ón está completo cont[A]igo le has d[G]ado a mi vida sentido.
 Espero este bien o por lo menos que les sirva de base,
 si alguien tiene algun aport espero lo hagan saber vale? (:
 Cd.Obregon,Sonora
+{end_of_bridge}

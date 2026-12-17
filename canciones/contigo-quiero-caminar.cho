@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm] [F] [C] [Gm]
 [Dm]Contigo quiero cami[F]nar y de tu mano siempre a[C]ndar
 No separarme ni un ins[Gm]tante de tu lado
@@ -21,3 +21,4 @@ Dejando lo que me impe[Dm]día   estar contigo cada [Bb]día
 Anhelo estar en el c[Gm]alor de tu regazo
 [Dm]Que tus palabras y tu vo[F]z sean mi compás mi direcci[C]ón
 Y ser oveja que al a[Gm]ndar siga tus pasos
+{end_of_verse}

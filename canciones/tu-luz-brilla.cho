@@ -3,20 +3,28 @@
 {key: G#}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: G#m  B  Ebm7  C#m sus4
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 No hay neces[G#m]idad de sol pues tu estas
 E       (C#m - segunda vez en el verso)
 No hay necesidad cuando tu luz brilla
 No habr[G#m]a mas oscuridad no habra temor
 No hay necesidad de nada mas
 Pues tu e[E]stas  Je    -    s[F#]us         Je   -     su[E]s
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [B]Resplandece c[F#]on tu Gloria D[G#m]ios
 Con tu ro[E]stro alumbr[B]anos
 Con tu f[C#m]uego de a[G#m]mor
 [E]Ilumina mi ci[G#m]udad
 x2
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [E] Resplandece e[F#]n mi con tu [G#m]luz[Ebm7]
 [E]Para ilu[F#]minar mi ciu[G#m]dad
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [Bb] [C] [F]
 [F]Gracias por la [Bb]cruz oh Di[C]os[F]
 El precio que pa[Bb]gast[C]e por m[F]í
@@ -24,3 +24,4 @@ En [F]la cruz mur[Bb]ió[C]
 Digno es el S[Gm]eñor[F][Bb]
 Digno es el Señ[Gm]or[F][C]
 [Gm] Digno es el S[F]eñor[C][Gm]
+{end_of_verse}

@@ -3,8 +3,11 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Em  D  C  B
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [Em]Estoy aquí, desesperado por t[D]i[D9]
 Con un corazó[C]n sedient[C9]o, que espera b[B]eber
 De ti
@@ -18,3 +21,4 @@ De ti
 [Em]Ven, ven, ven espíritu santo
 [D]Ven, ven, ven espíritu santo
 [C]Ven, ven, ven llena este luga[B]r
+{end_of_verse}

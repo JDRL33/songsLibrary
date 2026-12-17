@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [C4] [C]
 Cuan herm[C]oso eres, J[G]esús
 Son tus pal[Am7(9)]abras, es tu am[F]or
@@ -49,7 +49,9 @@ Con [F9]una corona de esp[G]inos
 Te hic[Am7]iste rey por si[C]empre
 Con [F9]una corona de esp[G]inos
 Te hic[Am7]iste rey por si[C]empre
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [C] [G/B] [Am7] [G] [F]
 [C] [G/B] [Am7] [G] [F]
 Te doy gl[C]oria, gloria
@@ -60,3 +62,4 @@ Te doy gl[C]oria, gloria
 Te doy gl[G]oria, gloria
 Te doy gl[Am7]oria, gloria
 A ti, Jes[F]ús[C]
+{end_of_verse}

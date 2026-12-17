@@ -3,6 +3,7 @@
 {key: F#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Estrofa
 [F#m]Sal de tu[E] tienda oh hijo m[D]ío
 Te mostrare las estrellas del [F#m]cielo
@@ -12,8 +13,11 @@ Será q[E]ue puedes con[D]tar?
 [F#m]Será qu[E]e puedes imag[D]inar?
 Todo aquello que soñé para ti, h[F#m]ijo mio
 Lo que mis manos [E/C#]hicieron por ti hijo mío te be[D]ndeciré
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Una nueva [A/C#]historia comien[D]za en m[E]i
 Es un nue[A/C#]vo tiempo p[D]ara m[E]i
 Todo aquello que perdí un[A/C#]a vez
 [D]Oiré de tu voz, te[E] bende[D]ciré[F#m]
+{end_of_chorus}

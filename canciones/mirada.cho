@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F]
 Mirada [C]creadora, creando; [F]la del s[C]alvador, salvando[G]
 [C]Mirada de la c[Am]omunión, am[C]ando[G]
@@ -28,3 +28,4 @@ Enséñame, ¡oh trinidad!, pues es la más bella y preciada
 Enséñame, ¡oh trinidad!, cómo es tu libre mirada
 Enséñame, ¡oh trinidad!, pues es la más bella y preciada
 La más pura de amor, la más pura de amor
+{end_of_verse}

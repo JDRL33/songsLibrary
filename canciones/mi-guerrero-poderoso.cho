@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A]NOS LAMA STE DE A  OSCURIDAD
 Y [E]SOMOS[F#m] LIBD [D]S NO HAY CONDENAC[A]ION
 [A]NIGUN ARMA FORJADA PODRA CONTRA [E]TU [F#m]PAAB RA
@@ -12,7 +13,9 @@ Intro:[A][E][F#m][D]
 JUNTOS [E]DECA[F#m] RAMOS [D]TU NOMBD  SANTO [A]ES
 [A]TU D INO SE ESTABLECERA
 FIRMES [E]ESTA[F#m]DM OS [D]NO TEME[A]D
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [A]E  GUERD RO [E]PODEROSO
 [F#m]COMO FUEGO [D]QUE CONSUME
 [A]A  VICTORIA [E]TUYA ES
@@ -27,8 +30,11 @@ Intro:[A][E][F#m][D]
 [A]TU D INO SE ESTABLECERA
 [E]FIR[F#m]MES E[D]STADM OS NO TEMED
 Coro(x2)
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [D]CANTAMOS [A]QUE TU [E]NOMBD  [F#m]VENCE
 [D]NADIE ES COMO [A]TU NADIE TE [E]HACE [F#m]FD NTE
 [D]QUIEN SE OPOND[A]RA B  TU [E]NOS DE[F#m]FIENDES
 [D]NADIE ES MAS [A]PODEROSO N[E]ADIE ES MAS [F#m]PODEROSO
+{end_of_bridge}

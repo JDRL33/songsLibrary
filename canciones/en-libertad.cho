@@ -3,74 +3,104 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Eres herm[E]oso y radi[B]ante
 Y me [C#m]haces más como T[A]ú
 Mi amado s[E]alvador que d[B]escendió
 Muri[C#m]ó para que viva y[A]o
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 Que asombr[E]oso y glori[B]oso
 Me haces [C#m]amar más como T[A]ú
 Mi amado s[E]alvador que d[B]escendió
 Muri[C#m]ó para que viva y[A]o
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Y can[C#m]taré nueva canci[B]ón
 Yo can[C#m]taré nueva canci[A]ón
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Amo e[E]n libert[B]ad
 Cant[C#m]o en libert[A]ad
 Amo en[E] libert[B]ad
 Pues me amaste a [C#m]mí[A]
-{comment: Verso 3}
+{end_of_chorus}
+
+{start_of_verse: Verso 3}
 [E]    Tu amor por [B]mí Señor
 Me enseña[C#m] a dar amor
 Cada día m[A]ás
 [E]     Y me cargas [B]en tu paz
 Cantando la his[C#m]toria de lib[A]ertad
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Y can[C#m]taré nueva canci[B]ón
 Yo can[C#m]taré nueva canci[A]ón
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Amo e[E]n libert[B]ad
 Cant[C#m]o en libert[A]ad
 Amo en[E] libert[B]ad
 Pues me amaste a [C#m]mí[A]
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Amo e[E]n libert[B]ad
 Cant[C#m]o en libert[A]ad
 Amo en[E] libert[B]ad
 Pues me amaste a [C#m]mí[A]
-{comment: Verso 4}
+{end_of_chorus}
+
+{start_of_verse: Verso 4}
 [E]No puedo explicar c[B]omo por tu gran bondad.
 [C#m]Me cambiaste y diste lib[A]ertad
 [E]No hay otro amor igual [B]que el que Tú me das
 [C#m]Y tu amor viertes en m[A]í
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 hasta desbord[C#m]arse[B]
 Lo viertes [C#m]en mí[A]
 hasta desbord[C#m]arse[B]
 Lo viertes [C#m]en mí[A]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Amo e[E]n libert[B]ad
 Cant[C#m]o en libert[A]ad
 Amo en[E] libert[B]ad
 Pues me amaste a [C#m]mí[A]
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Amo e[E]n libert[B]ad
 Cant[C#m]o en libert[A]ad
 Amo en[E] libert[B]ad
 Pues me amaste a [C#m]mí[A]
-{comment: Pre-Coro}
+{end_of_chorus}
+
+{start_of_verse: Pre-Coro}
 [C#m]Llévame al lugar en donde tu ll[B]ama quemará
 Y tu [C#m]rostro se verá y seré m[A]ás como Tú
 [C#m]Llévame al lugar en donde tu ll[B]ama quemará
 Y tu [C#m]rostro se verá y seré m[A]ás como Tú
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Amo e[E]n libert[B]ad
 Cant[C#m]o en libert[A]ad
 Amo en[E] libert[B]ad
 Pues me amaste a [C#m]mí[A]
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Amo e[E]n libert[B]ad
 Cant[C#m]o en libert[A]ad
 Amo en[E] libert[B]ad
 Pues me amaste a [C#m]mí[A][E]
+{end_of_chorus}

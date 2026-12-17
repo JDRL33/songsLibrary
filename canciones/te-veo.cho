@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Estribillo 1
 [G]Te veo en los mom[C]entos de dolor
 te veo en la noc[G]he
@@ -12,7 +13,9 @@ te veo en la l[G]uz
 Te veo en mis su[G]eños
 Veo tu m[Em]ano guián[C]dome
 siempre estas [G]Tú
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]/Siento tu abr[C]azo tu expresión
 eres tan f[G]iel y no hay ra[D]zón
 que me haga d[Em]udar de tu cora[C]zón.
@@ -29,7 +32,9 @@ Cubriéndo[G]me
 Te veo en mis [G]planes
 Veo tu m[Em]ano guián[C]dome
 siempre eres f[G]iel.
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 /[G]/Siento tu abr[C]azo tu expresión
 eres tan f[G]iel y no hay ra[D]zón
 que me haga d[Em]udar de tu cora[C]zón.
@@ -37,5 +42,8 @@ que me haga d[Em]udar de tu cora[C]zón.
 Siento tu am[G]or y puedo o[D]ír
 Tus palab[Em]ras y tu v[C]oz
 siempre eres fi[G]el.
-{comment: Final}
+{end_of_chorus}
+
+{start_of_verse: Final}
 [C]/Siempre eres f[G]iel/
+{end_of_verse}

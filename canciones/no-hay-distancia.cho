@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#] [F#] [C#] [F#]
 [C#]A veces siento estar tan lejos
 Y la distan[G#]cia esta ah solo una oraci[C#]ón
@@ -42,3 +42,4 @@ El abr[G#]azo que me da la p[C#]az
 [G#]Ooooh Oo[A#m]ooh
 [F#]Ooooh Oo[G#]ooh
 [C#]Ooooh
+{end_of_verse}

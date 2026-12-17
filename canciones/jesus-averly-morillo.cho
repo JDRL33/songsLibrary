@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [A#] [F] [Gm] [A#]
 ¿Qui[F]én puede sanar[C] el corazó[Dm]n?
 ¿Qui[A#]én responde[F]rá cada oració[Gm]n?[F][C]
@@ -32,7 +32,9 @@ J[F]esús
 No hay nadie como tú[C]
 La tierra se estremec[Dm]e al mencio[F]nar
 Tu nomb[A#]re sin igual
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Pode[F]roso eres tú
 Tu gloria es por la[Am] eternidad
 Digno de adora[Gm]r
@@ -50,3 +52,4 @@ No hay nadie como tú[C]
 La tierra se estreme[Dm]ce al menci[F]onar
 Tu nom[A#]bre sin igual
 J[F]esús
+{end_of_bridge}

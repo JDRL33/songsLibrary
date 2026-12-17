@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [D]Tu has sido [G]bueno Di[D]os
 [Bm]Tú has sido b[G]ueno Dio[A]s
 [Bm]Un tesoro [A]viste [G]en mi coraz[Em7]ón
@@ -29,7 +30,9 @@ Del b[G]arro me sac[Em7]ó
 [G]Me asombro[A] cuando pienso que m[D]e [A]sa[Bm]lva[D]ste
 [G]Cada aliento [A]yo te alabar[D]e
 D  Bm  A  G  Em7
-{comment: Interlude}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [D]Oh cuan grande el amor del Padre
 [D]Oh cuan grande el hijo de Dios
 [D]Oh cuan grande el poder de Cristo
@@ -65,3 +68,4 @@ D  Bm  A  G  Em7
 [Bm]Tu mano me alcanz[A]o
 Del b[G]arro me sac[Em7]ó
 [D]Amo como me a[G]mas d[D]ios
+{end_of_verse}

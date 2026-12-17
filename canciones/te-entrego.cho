@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Fadd9] [Eb] [Bb] [Db] [Eb]
 [Fadd9] [Eb] [Bb] [Bbm7]
 Una [Fadd9]nota de amor hoy in[Em7]tenta atrapar
@@ -52,3 +52,4 @@ Mi templo sin [C]gente y [D]toda una inten[Gadd9]ción
 Oh mi Ma[C]estro crea[Cm]dor, mi Se[Gadd9]ñor
 ( [Gadd9]       [F]  )[C][Eb][F]
 ( [Gadd9]       [F]  )[C][Cm7][Gadd9]
+{end_of_verse}

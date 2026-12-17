@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm] [Bb7M] [Dm] [Bb9]
 [Dm]Deus de Jacó
 [Bb7M]O Grande Eu sou
@@ -80,6 +80,9 @@ Conven
 [Gm4]Montanha, se a[F6]baixe
 [Bb]Oh vale, se e[C4]rga
 [Gm4]Montanha, se [F6]abaixe
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bb] [C4/E] [Gm4] [F6]
 [Bb] [C4] [Gm4]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [E] [D] [F#m] [E] [A]
 Al es[A]tar en la presencia
 De tu [C#m]divinidad
@@ -35,3 +35,4 @@ Te a[E]dora, oh, Dios
 Y siempre q[A]uiero estar
 P[C#m]ara adorar y c[Dm]ontemplar tu santidad
 Te ad[A]oro a ti, Señ[E]or, te a[D]dor[Dm]o a t[A]i
+{end_of_verse}

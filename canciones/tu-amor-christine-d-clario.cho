@@ -3,16 +3,22 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G]    [Bm]     [C]    [G]  [Bm]  /[C][D][Em][D][C][G][Bm][C]
 Ohhh  Ohhh / canta  el   verso
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 [G]Cae la lluvia, tu voz se es[Bm]cucha, en[C] cada gota me acuerdo de t[D]i[Em]
 [Em]En el silencio, se esc[D]ucha tu viento, m[C]e acaricia, me lleva a t[Bm]i[C]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]Tu a[D/F#]mor, t[C]u amor
 [G]nada me s[D/F#]epara de tu amo[C]r   X2
-{comment: Puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 ♫   ♪
 Interlude: E B C (G F# D)
 patron basico del arpegio,
@@ -25,12 +31,17 @@ pero entiendo que lo demas esta ok.
 [Em]En  [Bm]el sil[C]enci[G]o[D/F#][D]
 Em   Bm       C - C para entrar al coro nuevamente
 te  oigo hablar
-{comment: CORO}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 [G]Tu a[D/F#]mor, t[C]u amor
 G        D/F#           C     Em F# G G / progresion para ir al final
 nada me separa de tu amor
-{comment: Final}
+{end_of_chorus}
+
+{start_of_verse: Final}
 [G]Tu a[D/F#]mor, t[C]u amor
 N[G]ada me sepa[D/F#]ra de ti
 Na[C]da me sepa[Bm]ra de ti
 N[Em]ada me sep[D]ara, d[C]e tu a[C]mor
+{end_of_verse}

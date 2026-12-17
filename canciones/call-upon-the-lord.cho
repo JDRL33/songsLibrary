@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C/G]
 [C/G]We need no other hiding place
 [Am7]Our hope is safe within Your name
@@ -34,3 +34,4 @@ Above [F5]every oth[C/G]er
 Of Je[G4]sus name[G2]
 [C]All hail the [F5]power
 Of Je[G4]sus name[G2]
+{end_of_verse}

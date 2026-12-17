@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [D] [D/B] [A]
 Antes del u[G]niverso eras t[D]u
 Y con tu v[Bm]oz creaste la [A]luz
@@ -24,7 +24,9 @@ Nuestro r[Bm]escate con sangre p[A]ago
 Vida e[G]terna nos rega[D]lo
 Incompa[Bm]rable eres [A]tu
 (    )[G][D][D/B][A/C#][D]
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 Aleee[G]eluuuuy[D]a
 Alel[D/B]uuuu-u[A/C#]uuuuya[D]
 Alelu[G]uuuuuuy[D]a
@@ -39,3 +41,4 @@ E[Bm]loha,[A/C#] dios e[D]terno
 [Bm]       [A/C#] (      [D]  )[A][G]
 El shadai, dios suficiente
 T[Bm]u nombre[A/C#] santo e[D]s
+{end_of_verse}

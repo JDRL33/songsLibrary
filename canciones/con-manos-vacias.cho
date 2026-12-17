@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm7] [F/C] [Bbsus] [C7]
 [Dm7] [F/C] [Bbsus] [C7]
 [F9]Con manos vacías vengo[Bb6/9] a Ti,     no[C7(11)] tengo nada qu[Db°]e darte[Dm7]
@@ -15,3 +15,4 @@
 [Bb9]   Y si mi[C]s manos hoy vacías est[Dm7]án
 [Gm7]  Puedes ll[Dm7]enarl[A4]as [Dm7]con tu g[C]ran pode[Bb9]r y amor
 [C9]Usa mis manos S[Dm7]eñor[F/C]
+{end_of_verse}

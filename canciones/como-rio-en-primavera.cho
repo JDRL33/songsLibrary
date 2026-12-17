@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F7M] [Am] [G]
 Ca[F7M]llada esta mi alma pa[Am7]ra conocert[G]e
 Tranq[F7M]uila esta mi mente p[Am7]ara escucha[C7M]rte habl[F9]ar
@@ -23,6 +23,9 @@ Fluye en [C]mí en silencio esta mi [Em]alma
 Sáciame con tu pa[Am7]labra y renue[G4]va todo [F]en mí
 [Dm7]Oh  jesús mi gran amor
 Mi canci[F]ón mi lema f[G4]luy[G]e en [F7M]mí
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F7M] [Am] [G]
 [F7M] [Am] [G]
+{end_of_verse}

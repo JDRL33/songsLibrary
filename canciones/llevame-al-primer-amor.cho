@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m] [B] [A]
 Si [C#m]algún día lle[B]gué a pensar[A]
 Que sin [C#m]ti yo podría[B] estar[A]
@@ -19,3 +19,4 @@ Po[A]rque...[F#m] Yo lo amo demas[B]iado
 [F#m]Llevame al primer am[A]or
 Donde todo c[C#m]omenzó
 Donde estamos tu y[B] yo
+{end_of_verse}

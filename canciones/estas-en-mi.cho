@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: (solo notas para arpegio)
 [A#] -  -[A#]  -  [B]-  -[F#]  -[F#][A#][F#]
 [A#] -  -[A#]  -[B][F#]
@@ -15,16 +16,22 @@ La cru[E]z volvió a unir
 puedo di[E]sfrutar de ti[B]
 PD-C ORO:
 Por amo[E]r, fue t[G#m]odo por amoo[F#]ooor
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Est[B]ás en mi y yo en ti[E]
 Completa estoy
 De gl[G#m]oria en gloria me transf[E]ormas
 Av[B]ivate en mi espíritu S[E]anto
 Y reina en [G#m]mí, reina en mi[E]
-{comment: INTERLUDIO}
+{end_of_chorus}
+
+{start_of_verse: Interludio}
 [G#m] -  - [E] -[B][F#]
 ESTROF
-{comment: CORO}
-{comment: PUENTE}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 /Tu [G#m]reino estableciend[E]ose
 Tu r[B]eino invade es[F#]te lugar/x4
+{end_of_bridge}

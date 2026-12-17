@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Am][F][C][Em]
 [Am]La atmósfera está [F]cambiando aquí
 [C]Algo se mueve, a[Em]lgo se mueve
@@ -13,7 +14,9 @@ Siento Ángeles, que se unen a adorar
 Al Rey de [C]reyes[G]
 [Am]Veo ángeles, que se [F]unen adorar
 Al gran yo [C]soy[G]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F]No parare, [C]no parare
 [Am]Hasta que pueda verte
 [G]Quiero ver tú gloria
@@ -22,3 +25,4 @@ Intermedio
 [G]Yo quiero más
 [Am]De tu fuego
 [Em]En mi altar
+{end_of_chorus}

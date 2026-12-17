@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: 2 VECES
 [D]Yo creo en el poder de Dios
 [G]Yo creo en su resurrección[G][D/F#]
@@ -34,7 +35,9 @@ Y CHEKEN EL TIEMPO PARA QUE LES SALGA..))
 y empieza el coro en D
 (( va un requinto que la vd SE oye muy al fondo..
 asi que eso queda asu consideracion)) escuchenlo
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [D]Cantamos, alabamos,   [G] danzamos, exaltamos,
 Em        G  (B LENCIO)        D
 gritamos todos al señor
@@ -42,3 +45,4 @@ gritamos todos al señor
 Em        G(B LENCIO)          D
 gritamos todos al señor
 riff: 4 veces
+{end_of_chorus}

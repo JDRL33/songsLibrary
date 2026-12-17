@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 [E] tu meconoces[C#m] bien [A] todo sabes de [B]mi
 [E]  todo al mi [C#m]al-redor,    [A] refleja tu am[B]or
 [C#m]   solo una cosa te p[G#m]ido
@@ -24,3 +24,4 @@ y siempre v[B]ictorias con[E]tare.........
 [A]  y por siempre viajar[B] de tu lado.........
 G  O:
 min. 2:20
+{end_of_verse}

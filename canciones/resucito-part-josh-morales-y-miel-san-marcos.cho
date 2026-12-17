@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Dm] [F] [C]
 [C]Herido fue por mi dolor
 [Dm]Mis culpas todas el pagó
@@ -81,3 +81,4 @@ Con gloria y pod[F]er, Él vivo está
 Resucit[Am]ó[G]
 Con gloria y pod[F]er, Él vivo está[Dm]
 Resucitó[C]
+{end_of_verse}

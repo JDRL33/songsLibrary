@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [A/C#] [D] [G]
 [D]Hoy me acerc[A/C#]o
 Te siento y no p[Bm]uedo resist[G]ir
@@ -54,5 +54,8 @@ Es en tu a[D]brazo mi Jes[Bm]ús
 Que rec[G]uerdo aquella c[Gm]ruz
 Donde tu f[D]uiste a mor[Bm]ir
 Con b[G]razos abi[A/C#]ertos para mí
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bm] [A/C#] [D] [G]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [D] [C#m] [B]
 [A] [G#m] [F#m] [B]
 Q[E]uiero entreg[A]arte mis su[B]eños
@@ -21,3 +21,4 @@ Haz de   mí  un odre nuevo
 [A]Cámbiame re[G#m7]nuéva[C#m]me
 [F#m]Enam[E/G#]órame[A],       e[F#m]namó[G#m]rame[A]
 [F#m]Enamo[E]ram[A]e de t[B]i seño[E]r
+{end_of_verse}

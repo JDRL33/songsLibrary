@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [D]
 [A]Por encontrarme en el desierto
 [D]Por revivirme y darme aliento
@@ -30,3 +30,4 @@ C[D]aigo rendido a [A]tus pies
 [D]Caigo rendido a [A]tus pies
 ( [A]   [D])
 ( [A] )
+{end_of_verse}

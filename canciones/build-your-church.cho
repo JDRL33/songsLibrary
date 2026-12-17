@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [F#m] [D]
 [A] [F#m] [D]
 On Christ a[A]lone
@@ -89,3 +89,4 @@ When we [E]bind and loose
 We pro[F#m]claim [E]Your [D]truth
 And in [A]Jesus' name
 We [F#m]will not[E] fail
+{end_of_verse}

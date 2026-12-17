@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [A] [Em7] [G]
 [D] [A] [G]
 Tú [D]eres la l[A]uz
@@ -63,5 +63,8 @@ Vine a dec[D/F#]ir que eres mi Di[G]os
 Sólo tú eres gr[D]ande
 Sólo tú eres d[A]igno
 Eres asombr[D/F#]oso para m[G]í
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G] [D]
+{end_of_verse}

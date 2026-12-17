@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A]
 | [F]   [G]  |[Am][F]
 Llegó el tiempo, llegó la hora
@@ -20,3 +20,4 @@ A G F C G A  x 3
 [A]SU[G]BI[F]DA[C] Y[G] C[Dm]AMB[E]IO A Cm
 [G/A] [F/G] [Bb11] [Gm7] [Fm7(C-Bb-G-Eb-F-G-C)]
 ([C-D-Eb][D-Bb][G-G-Bb-G-C]
+{end_of_verse}

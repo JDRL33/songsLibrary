@@ -3,13 +3,17 @@
 {key: G#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [E]Exam[F#]ína[G#m]me, n[E]ada pu[F#]edo escon[G#m]der
 [E]Te entrego[F#] mi mente, [G#m]prueba Dios mi corazón,[E] puri[F#]fícame Se[G#m]ñor
 [E]Tu co[F#]noces mi inter[G#m]ior, [E]mis pensam[F#]ientos hoy te d[G#m]oy
 [E]Te entrego [F#]mi mente, [G#m]prueba Dios mi corazón, [E]puri[F#]fícame Señ[G#m]or
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [B]Ahora c[E]anto de tu gran amor, [B]ahora c[E]anto tengo tu perdón
 [G#m]Tu sang[F#/A#]re lavo t[E]odo mi interior, [G#m]tu luz[F#/A#] me alcanz[E]o y me transformo
 BRIDGE
 Purif[E]íca[F#]me l[D#m]impiamente Señ[G#m]or
 [E]Purifíca[F#]me Se[G#m]ñor
+{end_of_chorus}

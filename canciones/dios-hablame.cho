@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [F#m] [D] [F#m] [D] [F#m] [E]
 Si [A]notas que aprendí andar s[E]olo
 Si n[F#m]otas que aprendí a vivir sin [D]ti
@@ -38,3 +38,4 @@ Háblame que es por mi b[Eb]ien
 Háblame y hazme sa[Gm]ber que yo estoy m[F]al
 Hábl[Bb]ame por favor corrí[Gm]geme y aunque duela hazme vo[Eb]lver
 Al camino donde un[Gm] día c[F]amine D[Bb]ios hablame
+{end_of_verse}

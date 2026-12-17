@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [E] [B] [E]
 [B]  Quien rompe el poder del pecado
 [E]  Su amor es fuerte y poderoso
@@ -42,5 +42,8 @@ Gracia sublime [B]es, perfecto es tu am[E]or
 Tomaste mi lug[G#m]ar cargaste tu mi cr[F#]uz
 Tu vida diste ah[B]í y ahora libre s[E]oy
 [G#m]    Jesús te adoro [F#]   por lo que hiciste en m[B]í
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E] [B] [E] [B]
+{end_of_verse}

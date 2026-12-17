@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro 2x: [G]  [D]  [Em]()[C][D]
 O[G]tra vez[D]
 Se ha pe[Am]rdido tu hered[Em]ad
@@ -36,9 +37,12 @@ Que en cautivero vuelve a estar
 [Em]Haznos vo[Bm]lver de nuevo a c[D]asa[A]
 [Am]Y en tu prese[C]ncia descan[G]sar
 PONTE:  A Em D A  (X2)
-{comment: FINAL}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F#m]Vuelve a llo[D]rar sobre ese mo[A]nte
 [F#m]Donde subis[D]te un día a hab[A]lar
 [F#m]Somos ov[D]ejas extrav[A]iadas
 F#m     D          A (deixa soar)
 Que necesitan su pastor
+{end_of_verse}

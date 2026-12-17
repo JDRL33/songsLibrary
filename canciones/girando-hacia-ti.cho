@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[D][G][D][G]
 Son para [D]ti, mi respiración, mi voz
 Son para [A]ti, mis a[Bm]nhelos y mi amor
@@ -27,6 +28,9 @@ Cada m[Em]eta que consiga
 Son [D/F#]para t[G]i
 Interlúdio:[Bm][G][G]
 (Refrão)[Bm][G][Bm][G]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 Quier[C]o ser como un planeta
 Girando hacia[D] ti
+{end_of_verse}

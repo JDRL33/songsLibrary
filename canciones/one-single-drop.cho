@@ -3,8 +3,11 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Am][E][F][C][Dm][E][Am][E]
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [Am]One[E] s[F]in[C]gle drop of blood is more than enough
 [Dm]To [E]cl[Am]ean[E]se my soul with Your love
 [Am]A l[E]it[F]tl[C]e bit of grace can somehow erase
@@ -14,7 +17,9 @@ Refrão:
 [F]Ev[G]er[E/G#]ythin[Am]g I have is for You
 [G/B]And [C]I'[G]m [Am]cal[E]ling to You to guide me through
 [F]Lo[G]rd[E/G#], I g[Am]ive my life to You
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [Am]One[E] s[F]in[C]gle touch of love from the Father a- bove
 [Dm]Exc[E]ee[Am]ds [E]my ev- ery need
 [Am]A m[E]er[F]ci[C]ful em- brace is all that it takes
@@ -34,3 +39,4 @@ Refrão:[Am][E][F][C][Dm][E][Am]
 [F]Lo[G]rd[E/G#], I g[Am]ive[Am/G] my life to You
 [F]Lo[G]rd[Am], I give my life to You
 [F]Lo[G]rd[Am], I give my life to You, I give my life to You
+{end_of_verse}

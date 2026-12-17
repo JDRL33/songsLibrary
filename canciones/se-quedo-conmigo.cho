@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO:[G#][D#][Fm][C#]
 ESTROF  1
 Se qued[G#]ó conmigo en el fra[D#]caso
@@ -19,7 +20,9 @@ Y sigue aqu[Fm]í
 Porque [C]dijo que estaría conmigo hasta[G#] el final
 Porque pr[A#]ometió la obra termi[C#]nar
 Él sigue aq[D#]uí
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G#]No me deja[D#]rá cuando en mi fe se meta el [Fm]Sol
 Cuando trop[C#]iece y piense que no hay soluc[G#]ión
 Él me guia[D#]rá con la paciencia de su a[Fm]mor
@@ -40,17 +43,24 @@ Y sigue aqu[Fm]í
 Porque [C]dijo que estaría conmigo hasta[G#] el final
 Porque pr[A#]ometió la obra termi[C#]nar
 Él sigue aq[D#]uí
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [G#]No me deja[D#]rá cuando en mi fe se meta el [Fm]Sol
 Cuando trop[C#]iece y piense que no hay soluc[G#]ión
 Él me guia[D#]rá con la paciencia de su a[Fm]mor
 [C#]Él sigue aq[D#]uí
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [A#m]Aunque a veces dudo y ret[Fm]rocedo
 [A#m]Aunque a veces pienso que [Fm]no puedo
 [D#]Él sigue aq[G#]uí,[D#] Él sigue aq[Fm]uí[Cm][C#][D#]
-{comment: CORO}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 [G#]No me deja[D#]rá cuando en mi fe se meta el [Fm]Sol
 Cuando trop[C#]iece y piense que no hay soluci[G#]ón
 Él me guia[D#]rá con la paciencia de su a[Fm]mor
 [C#]Él sigue aq[D#]uí[G#]
+{end_of_chorus}

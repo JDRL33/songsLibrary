@@ -3,12 +3,15 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Estrofa
 [A]Estoy aquí cerca de ti
 [D]encuentro Dios que eres mi razón
 [A]y tu pasión y tu corazón
 [D]tu voz señor, despierta lo que yo soy   X2
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Q[A]uiero amarte Jesús, daré toda mi v[D]ida
 mi canc[Bm]ión y adoraci[A]ón
 daré todo por ti por sentir tu abr[D]azo
@@ -19,3 +22,4 @@ tocar para el señor... que lo que dice esta
 letra sea lo que existe en nuestro corazón."
 A mis amigos Carlos José, Edwin y William...
 por esos toques para el Señor.
+{end_of_chorus}

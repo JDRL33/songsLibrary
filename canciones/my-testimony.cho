@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [C9] [G] [C9]
 [G]I saw satan fall like [C9]lightning
 [G]I saw darkness run for [C9]cover
@@ -54,3 +54,4 @@ I’m [C]justified[D11]
 This [C9]is my testi[G11]mony
 [G]Oh oh oh oooh[Em7]
 Oh oh [C]ôh  ôh oooh[G]
+{end_of_verse}

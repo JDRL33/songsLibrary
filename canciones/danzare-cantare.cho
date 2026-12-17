@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [F#] -  -[C#]   -  [D#m]-  -  [B]-  -[F#][C#m][E][B]
 ESTRIBILLO
 [F#m]¿A donde iré sin ti Señor?[E]
@@ -10,7 +11,9 @@ Si s[Dmaj7]olo Tu Jesús tienes palabras de vida[E]
 Si  subi[F#m]era al monte más alto
 O baja[E]ra hasta el fondo del mar
 [Dmaj7]¿Quien me dará quien me mostrara tal amor?[E]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F#]Danzare, canta[C#]re derramare m[D#m]i corazón dela[B]nte de [F#]ti
 Es el rí[C#m]o de tu amor[E][B]
 [F#]Danzare, cant[C#]are derramare [D#m]mi corazón del[B]ante de [F#]ti
@@ -24,3 +27,4 @@ Si  subi[F#m]era al monte mas alto
 Tantos años [D#m]yo  perdí s[D#maj7]in el     [D#m7] amor que no pude ver[G#m]
 Hasta que [G#m7]encontré aquí la presencia de Di[G#m7/F#]os
 Aquí en el r[C#]ío
+{end_of_chorus}

@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Por las llagas de Je[A]sús
 mis dolencias El ll[D]evo
 f[Bm]ue la sangre que el vert[E]ió
@@ -11,7 +12,9 @@ Con la sangre de Je[A]sús
 mi conciencia el[D] limpio
 [Bm]fue la gracia de la [E]cruz
 que mi libertad c[A]ompro[A7]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [A7]Por los siglos de los si[D]glos
 al[E] cordero alaba[A]re
 c[F#m]on todos los red[Bm]imidos
@@ -28,7 +31,9 @@ Con la sangre de Je[A]sús
 mi conciencia el limpi[D]o[A]
 [Bm]  fue la gracia de la cr[E]uz
 que mi libertad com[A]pro[A7]
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [A7]Por los siglos de los si[D]glos
 al[E] cordero alaba[A]re
 c[F#m]on todos los red[Bm]imidos
@@ -42,3 +47,4 @@ a[E] Jesucristo yo v[A]eré.[F#m][Bm]
 a[E] Jesucristo yo v[A]eré.
 solo final
 ( [A]    [F#m]       [Bm] )[E]
+{end_of_chorus}

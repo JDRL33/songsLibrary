@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb] [F] [C] [Bb] [F] [C]
 Existe um r[F]ei em nosso [Bb]mei[F]o
 Que os cor[Bb]ações re[Dm7]ceban-[C]no
@@ -73,3 +73,4 @@ T[Dm7]odos é J[Bb]esus pra s[C]empre o
 Reu dos [Dm7]reis
 É Je[Bb]sus pra s[C]empre o
 Rei dos [F]reis
+{end_of_verse}

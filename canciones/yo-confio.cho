@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: intro}
+{start_of_verse: Intro}
 [C#m] [B] [G#m] [F#m]
 [C#m] [B] [G#m] [F#m]
 [A]He aprendido a verte
@@ -38,3 +38,4 @@ Je[C#m]sús, je[G#m]sús
 N[F#m]ombre sobre t[B]odo nomb[E]re
 ( [C#m]     [B]  )[G#m][F#m]
 ( [C#m]     [B]  )[G#m][F#m]
+{end_of_verse}

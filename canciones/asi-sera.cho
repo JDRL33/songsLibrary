@@ -3,13 +3,18 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO:  [G]  [D] /[G]/
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 Hay una prom[G]esa mayor que mis frac[D]asos
 Hay un sus[G]urro que calla mi t[D]emor
 Todo lo [G/B]imperfecto en[A/C#] mi es [D]un milagro en proc[G]eso
 M[D/F#]ilagros h[G]ay en proc[A]eso
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Por tus ll[G]agas sano soy
 Con un t[D]oque lleno estoy
 Lo has d[G]icho y yo [Bm]se que as[A]í ser[D]á
@@ -17,16 +22,24 @@ En torm[G]enta eres paz
 Y tu amo[D]r no me soltará
 Lo has d[G]icho y yo [Bm]se que as[A]í ser[D]á
 INTRO:[G][D]
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 En cada et[G]apa no cambia tu pal[D]abra
 En cada mom[G]ento tu obras por m[D]í bien
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Cristo Je[G]sús no fallar[A]ás
 Tu r[D]eino es para si[G]empre
 Tu r[D]eino es p[G]ara si[A]empre
-{comment: Coro}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 Intro Puente:   G A Bm A
-{comment: Puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 T[G]u voluntad en los cielos
 E[A]scrita est[Bm]á, Padre hecha ser[A]á
 T[G]uyo es el reino por siempre
@@ -34,5 +47,8 @@ T[A]u volunt[Bm]ad, h[A]echa será x3
 Outro:  G A Bm D
 [G] [A] [Bm] [A]
 Coro.[G][D/F#][A]
-{comment: Outro}
+{end_of_bridge}
+
+{start_of_verse: Final}
 Lo has d[G]icho y yo [Bm]se que as[A]í ser[D]á
+{end_of_verse}

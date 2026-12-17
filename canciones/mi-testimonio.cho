@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G]  Vi caer al enem[C]igo
 [G] Vi a la oscuridad huy[C]endo
 [Em]  Pero el milagro qu[C]e yo no comprendo
@@ -37,5 +38,8 @@ Lo creeré
 [G]  Por medio de la cr[Em]uz, me jus[C]tificó
 [G]  Este es mi testim[Em]onio
 Este[C] es mi testimonio
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G] [Em] [C]
+{end_of_verse}

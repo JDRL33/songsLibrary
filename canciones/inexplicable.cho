@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Sé que no pod[E]ría yo cargar aquella cruz
 Ca[C#m]rgar tanto dolor como Jesús
 Desprec[A]iado y humillado fue Cristo condenado
@@ -27,7 +28,9 @@ Inexplic[E]able, su amor no lo m[C#m]erezco
 Tantas ca[A]ídas y aún me amas tal como s[E]oy[B]
 Inexplic[E]able, su amor no lo m[C#m]erezco
 Tantas ca[A]ídas y aún me amas tal como s[E]oy[B]
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [F#m] [C#m] [A] [B]
 [F#m] [C#m] [A] [B]
 Inexplic[F#m]able mostraste tu a[C#m]mor
@@ -40,3 +43,4 @@ Inexplic[E]able, su amor no lo m[C#m]erezco
 Tantas ca[A]ídas y aún me amas tal como s[E]oy[B]
 Inexplic[E]able, su amor no lo m[C#m]erezco
 Tantas ca[A]ídas y aún me amas tal como s[E]oy[B]
+{end_of_verse}

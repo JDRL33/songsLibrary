@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am]
 Alzar[Am7]é mis ojos a los m[Em7]ontes
 ¿De d[E7]ónde vendrá mi soc[F7M]orro?
@@ -17,7 +17,9 @@ El que gu[G]arda mi alma
 De d[E]ía y de noche
 Desde ahora y para siempre
 ¡Amén!
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Am]
 Haré as[Am7]í, como Dav[C]id
 Me reir[Dm]é del gigante que v[E7]enga contra mí
@@ -45,7 +47,9 @@ Cuando lev[Dm]anto mis manos
 Él g[E7]ana mis batallas
 Y c[F]omo David escribi[E7]ó este Salmo
 Ah[F]ora lo tomo y lo vu[E7]elvo mi c[F]ant[E]o
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [Am] [F7M/A] [Am]
 [Am] [F7M/A] [Am]
 [Am] [F7M/A] [Am]
@@ -88,3 +92,4 @@ Ah[F]ora lo tomo y lo vu[E7]elvo mi canto
 Y c[F]omo David escribi[E7]ó este Salmo
 Ah[F]ora lo tomo y lo vu[E7]elvo mi c[F]ant[E]o
 ¡Am[Am]én!
+{end_of_verse}

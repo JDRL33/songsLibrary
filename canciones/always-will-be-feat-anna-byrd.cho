@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A2] [C#m7] [B11] [E/G#]
 [A2]You are the One
 Creation obe[C#m7]ys when You spe[B4]ak
@@ -27,16 +27,21 @@ You always will be
 Seated on the t[C#m7]hrone
 Jesus be glorified[A2]
 Forever lifted high
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A2] [B4] [C#m7]
 [A2]You are the One
 The Lion who roa[C#m7]red from the gr[B4]ave
 The stone rolled away
 [E/G#]You overca[A2]me
 You’re worthy of a[C#m7]ll praise[B4]
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [E] [B4] [C#m7] [A2]
 [E]All the glory is Yours
 [B4]All the glory is Yours
 [C#m7]Now and forever more
 All the g[A2]lory is Yours
+{end_of_bridge}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A7M] [F#m7] [E] [B]
 [A7M]   Era una llama extinta
 [F#m7]   Dando vueltas sin fin
@@ -67,3 +67,4 @@ Mi paraíso er[A7M]es[F#m7]
 Mi paraíso er[E]es[B]
 Mi paraíso er[A7M]es[F#m7]
 Mi paraíso eres t[E]ú[B]
+{end_of_verse}

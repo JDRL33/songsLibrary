@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G] [Em] [Am]
 [F] [Em] [F] [G]
 [C] [G] [Em] [Am]
@@ -33,3 +33,4 @@ S[F]aber que mi co[Em]rona  [F]es estar junto a[G] Ti
 T[C]ocar tu manto Se[G/B]ñor
 L[E7/G#]avar los pies de mi D[Am]ios[Gm7]
 S[F]aber que mi co[Em]ron[Am]a   [Dm7]es est[G]ar junto a [C]Ti
+{end_of_verse}

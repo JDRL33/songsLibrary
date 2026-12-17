@@ -12,6 +12,7 @@
  */
 import fs from "fs";
 import path from "path";
+import { structureLines } from "./sections.mjs";
 
 const [, , artist, song, keyArg, tempoArg, fileSlugArg] = process.argv;
 if (!artist || !song) {
@@ -279,6 +280,7 @@ if (!hasMusic(bodyLines)) {
 }
 
 bodyLines = cleanupLines(bodyLines);
+bodyLines = structureLines(bodyLines);
 
 // --- Write file ---------------------------------------------------------------
 const header = [

@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G] [C/A]
 [F] [C/E] [F]
 [C]Me goza[G]re en mi Se[C/A]ñor con toda el a[G7(4/9)]lma
@@ -20,5 +20,8 @@ Tu [C]eres el [G]centro [Am7]de mi adoraci[F]ón
 Solo en [C]ti vencer[G]é, la mon[Dm]taña subir[F]é
 Solo en [C]ti danzar[G]e, con tu[Dm] gozo vivi[F]ré
 Je[C]sús[G],  Je[Am]sús,[F]  Je[C]sús[G], Je[Am]sús[F]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C/E] [F] [C/A] [G/B] [C]
+{end_of_verse}

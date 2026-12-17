@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb] [F] [Gm] [F]
 [Eb] [F] [Gm] [Bb]
 Y[Eb]o, quiero v[Bb]er, Tu l[Gm]uz brillando en mi
@@ -36,3 +36,4 @@ B[Gm]arro quiero s[F]er, en Tus manos
 De gl[Eb]oria en gl[Bb]oria, Te v[Gm]eo Di[F]os
 De gl[Eb]oria en gl[Bb]oria
 Tr[Gm]ansformado s[F]oy por Tu Espíritu
+{end_of_verse}

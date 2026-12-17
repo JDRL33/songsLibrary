@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A]Extraviado,[D]   [A] me encontras[D]te[A]
 ciego estaba,[D]   [A]    y ahora puedo [G6/A]ver
 por tu canción yo cantar[D]e[E/D][D][E/D]
@@ -10,7 +11,9 @@ uuoo[A]o quebrantado,[D]   [A]    me sanaste[D][A]
 muerto estaba[D]   [A]      y ahora vivo en [Em7]ti
 tu identidad has puesto en m[D]i[E/D][D]
 yo[Bm7] se, yo s[Esus4]e[E]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 A             E (o tambn Eomit3)
 yo se quien soy yo
 Yo [C#m7]se quien soy y[D]o
@@ -37,3 +40,4 @@ Dsus/A   (50-44-32-23-10 la sexta no se toca)
 E/D      (40-34-25-14 sexta y quinta no se tocan)
 Dsus2    (40-32-23-10 sexta y quinta no se tocan)
 Dmaj7    (40-32-22-12 sexta y quinta no se tocan)
+{end_of_chorus}

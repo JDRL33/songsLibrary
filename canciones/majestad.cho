@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C]Majesta[G]d, [Am]Majesta[F]d, Tu [C]gracia redimió lo que f[G]ui
 Me lle[Am]naste de tu [G]paz y am[F]or
 [C]Majest[G]ad, [Am]Majesta[F]d, Por[C] siempre cantaré y esta[G]ré
@@ -11,11 +12,16 @@ Ador[Am]ándote en [G]tu majesta[F]d
 Cub[C]ierto por tu p[F]az y am[G]or[E]
 [Am]Aquí[G] es[F]toy [C]al saber que soy pecad[F]or
 Me [C]lavas con tu [F]sangre Je[G]sús[E]
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [Am]Enco[G]ntré[C] la gracia del a[Am]mor [G]en t[C]i
 Me diste vida [D]hoy por tu redenci[F]ón
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]Majesta[G]d, [Am]Majesta[F]d, Tu [C]gracia redimió lo que f[G]ui
 Me lle[Am]naste de tu [G]paz y am[F]or
 [C]Majest[G]ad, [Am]Majesta[F]d, Por[C] siempre cantaré y esta[G]ré
 Ador[Am]ándote en [G]tu majesta[F]d
+{end_of_chorus}

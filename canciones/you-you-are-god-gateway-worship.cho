@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C] [G] [Am] [F]
 [C]Here I am, I've come to find You
 [F]Here I am, to see Your gra[C]ce[G]
@@ -14,7 +15,9 @@ You are [F]all I'm living f[C]or
 You are [G]King of everyt[Am]hing
 I want my l[F]ife to praise Y[C]ou
 (x2)
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 [C] [G] [Am] [F]
 [C]Here I am, I've come to thank You
 [F]Here I am, a life You've ch[C]anged[G]
@@ -22,7 +25,9 @@ Be[Am]cause You gave Your l[G]ife for me,
 You c[F]rucified Your [G]son for me
 Now [Am]how can I do a[G]nything but p[Bb]raise, I pr[F]aise.
 (x2)
-{comment: Chorus}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]You, You are [G]God,   You are L[Am]ord
 You are [F]all I'm living f[C]or
 You are [G]King of everyt[Am]hing
@@ -35,3 +40,4 @@ You are [A]King of ever[Bm]ything
 I want my [G]life to praise Y[D]ou
 I[Bm] want my l[G]ife to praise Y[D]ou (2x)[A]
 [D]  [A]  [Bm](2x[G])
+{end_of_chorus}

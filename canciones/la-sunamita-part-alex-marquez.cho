@@ -3,7 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Ab] [Db] [Cm] [Db]
 [Ab]   Viniste a mi c[Db]asa
 Me visit[Cm]aste
@@ -93,7 +93,9 @@ No importa todo lo que cueste
 [Eb]   Tu presencia vale mucho más
 [Fm]   Solo quiero estar contigo
 [Cm]Una y otra, y otra, y otra v[Db]ez
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Eb] [Fm] [Cm]
 [Db] [Eb] [Fm] [Cm]
 [Db] [Eb] [Fm] [Cm]
@@ -103,3 +105,4 @@ No importa todo lo que cueste
 [Db] [Eb] [Fm] [Cm]
 [Db] [Eb] [Fm] [Cm]
 [Db] [Eb] [Fm] [Cm] [Db]
+{end_of_verse}

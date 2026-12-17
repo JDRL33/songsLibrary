@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D#m]
 [D#m]Mueve el esta[C#]nque en mi s[F#]er
 [D#m]Uneme a tu R[C#]ío Dame v[F#]ida
@@ -23,3 +23,4 @@ Con fuer[B]za me buscas par[C#]a abrazarme
 Me env[D#m]uelves en tu a[F#]mor[A#]
 Derrama tu Gl[B]oria, Derrama tu Glo[C#]ria
 Derrama tu G[D#m]loria, Derrama tu[F#] Gl[A#]oria
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D#m] [C#] [B]
 [D#m]   Aun antes de[C#] hablar tu ca[B]ntabas sobre mi
 [D#m]   Eres tan [C#]bueno [B]para mí.
@@ -21,3 +21,4 @@ Cua[D#m]n inmenso, i[C#]nterminable[B], Incontro[F#]lable amor de Dios.
 Montañas [B]que no subirá[F#]s, persiguiéndome.
 [D#m]   No hay muro q[C#]ue no romperás,
 Mentira q[B]ue no deshará[F#]s, persiguiéndome
+{end_of_verse}

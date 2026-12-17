@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: [D] -  [F#m]-  -  [A] -  [E]- [D] -[F#m][A][E]
 Entra t[F#m]ú donde sol[D]o tu luz puede entrar
 [E]          [C#m]             -  [F#m]-  -[D][A][E]
@@ -11,7 +12,9 @@ Entra tú[F#m] a los abi[D]smos de mi soledad
 [E]            [C#m]                -[F#m][D]
 A las calles secretas de mi intimidad
 [E]Y que tu presencia inunde todo mi ser[Bm/D]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Que [F#m]huyan los f[A]antasmas, que [E]reine en mí [Bm]la calma
 Que [F#m]corra en mí t[A]u amor como un río[E]
 Que [F#m]llegue a lo[A]s rincones prof[E]undos de [Bm]mi alma
@@ -26,3 +29,4 @@ Los mom[E]entos oscu[C#m]ros de privacidad[D]
 [E]Y que tu presencia inunde todo mi ser[Bm/D]
 Final: [D] -  [F#m]-  -[A][E]
 [D] -  [F#m]-  -  [A]-[E][D]
+{end_of_chorus}

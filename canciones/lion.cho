@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm7] [Bb7M] [Dm7] [Bb7M(9)]
 [Dm7]God of Jacob
 [Bb7M]Great I Am
@@ -95,6 +95,9 @@ Let the Lion roar
 [G4]O mo[F6]untain be made low
 [Bb7M]O vall[C4]ey be raised up
 [G4]O mo[F6]untain be made low
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bb7M] [C4/E] [G4]
 [F6] [Bb7M] [C4] [G4]
+{end_of_verse}

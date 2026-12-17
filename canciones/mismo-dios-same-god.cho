@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Db] [Gb/Db] [Db]
 [Db] [Gb/Db] [Db]
 [Db]Hoy clamo al Dios d[Gb/Db]e Jaco[Db]b
@@ -74,3 +74,4 @@ Te nec[Db/F]esito [Gb]hoy[Ab]
 [Db]Río de Dios ven llé[Gb/Bb]name o[Db/Ab]tra vez[Gb][Db/F][Db]
 Llé[Gb/Bb]name o[Db/Ab]tra vez[Gb][Db/F][Db]
 Llé[Gb/Bb]name o[Db/Ab]tra vez[Gb][Db]
+{end_of_verse}

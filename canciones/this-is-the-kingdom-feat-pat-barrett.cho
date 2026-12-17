@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am7] [D9] [G/B] [C9]
 [Am7]Blessed are the poor in s[D9]pirit
 For t[G/B]heirs is the Kingdom of H[C9]eaven
@@ -101,5 +101,8 @@ And all will be added
 And all will be added
 And [C9]all will be added
 And all will be added
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G] [D4] [Em7] [C9]
+{end_of_verse}

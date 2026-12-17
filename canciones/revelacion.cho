@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [Bm7] [D2] [A2]
 [E] [Bm7] [D2] [A2]
 [E]  Digno es el[Bm7]   cordero san[A/C#]to
@@ -41,5 +41,8 @@
 [D2]   Quien fue, quien es y quien v[A2]endrá
 [E]  La creación hoy canta[Bm7]   y damos gloria a[A/C#] él
 [D2]  Tu eres digno por [A2]siempre y siempre
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E]
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C]Venid fiel[G/B]es todos
 [Am7]A belén march[G4]emos
 De [Am7]gozo triun[G]fan[C/E]tes
@@ -20,7 +21,9 @@ Ven[C]id y [G/B]ado -[Am7] re -[G] mos
 Ve[C/E]nid y [F] ado -[C/G] re - [G]mos
 V[F/A]enid [G]  y[D/F#]   F -[F] G#[C/E] - A# - mos
 A Cr[F]isto E[G]l Señ[Am7]or
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 B[C]aja[F]da[F][Am7][C][F][F]
 [C] [G] [Am7] [C/E] [F] [Am7] [G]
 Que su[F]ene[G]n los c[C/E]ie - [Am7]- los
@@ -38,3 +41,4 @@ Salida
 [C]   [G/B]     [Am7] (2x)[Am7][G]
 Fin
 [C]
+{end_of_verse}

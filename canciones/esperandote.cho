@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [Bm7] [A] [Em7]
 Si la f[D]e mueve montañas, [Bm7]dejalas mov[A]er
 Ve[D]nimos a esperarte [Bm7]en este lug[A]ar[G7][G]
@@ -17,3 +17,4 @@ Cantamos [Bm7]alelu[A]ya[Bm7][A][G]
 ( [D]   [Bm7]  )[A]
 Tus prom[D]esas son reales, y [Bm7]tu fidelida[A]d
 Es [D]un clamor genuino, se[Bm7]ñor por tu pres[A]encia[G7][G]
+{end_of_verse}

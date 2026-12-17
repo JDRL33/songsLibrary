@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [D] [Bm] [C]
 [C] [D] [Bm] [C]
 [C]Tú sanas los cor[D]azones[Bm] dest[C]rozados
@@ -33,3 +33,4 @@ Te cantar[G]é mientras yo viva
 Te cantaré[G] mientras yo viva[C]
 T[C]ú sanas los co[D]razones[Bm] dest[C]rozados
 Y[C] vendas sus [D]herida[Bm]s con tu[Em]s manos
+{end_of_verse}

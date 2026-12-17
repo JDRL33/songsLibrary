@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [F] [C] [G]
 [Am] [G] [F] [C] [G]
 El [Am]cielo y la tierra cre[G]ó
@@ -40,7 +40,9 @@ Toda [F]gloria a Jesús nuestro [C]Dio[G]s
 [F]Los redimidos can[C]tam[G]os
 [Am]  Ale[G]luya
 [F]Desde la tierra ado[C]ram[G]os
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [F] [G] [Am] [G]
 [C] [Am] [G] [Em]
 Eres el [F]cielo [G]en la [Am]tierra
@@ -51,7 +53,9 @@ Eres el [F]cielo [G]en la [Am]tierra
 [G]Trae Tu [C]reino Emanu[G]el[Em]
 Tuya es la [F]gloria [G]para [Am]siempre
 [G]Rey [C]eterno Emanu[G]el[Em]
-{comment: Solo}
+{end_of_bridge}
+
+{start_of_verse: Solo}
 [F] [G] [Am] [G]
 [C] [G] [Em]
 El [Am]cielo a la tierra ba[G]jó
@@ -62,3 +66,4 @@ El [Am]cielo a la tierra ven[G]drá
 Y la [C]historia completa se[F]rá
 Pero [Am]al esperar, [G]podemos cantar
 El [F]cielo en la tierra aquí es[C]tá
+{end_of_verse}

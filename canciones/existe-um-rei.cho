@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#] [B] [F#] [G#m] [F#]
 Existe [F#]um Rei vivo[C#/F#] entre nós
 Que os [B]cora[D#m]ções O rec[C#]ebam
@@ -37,3 +37,4 @@ San[B]to, San[D#m]to Tu És[C#] eterno
 Teu é o [B]nome que re[C#]ina sobr[D#m]e todos
 Jesu[B]s Cristo, [C#]Rei sobre[D#m] todo rei
 Jesus[B] Cristo, [C#]Rei sobre[D#m] todo rei
+{end_of_verse}

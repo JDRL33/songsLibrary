@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Verso 1}
+{start_of_verse: Verso 1}
 A[F]ll our fathers saw
 I[C]n the days of old
 W[Am7]ould you do it again
@@ -23,7 +23,9 @@ I[F]n our souls
 K[C]ings and kingdoms falling
 H[Gsus]ear your people calling
 King of Kings we [Am7]need a mirac[F]le
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 T[F]here's a time to sow
 A[C]nd a time to reap
 W[Am7]ould you do it again
@@ -47,3 +49,4 @@ A[Am7]nd His fire is falling as we[F] sing
 T[Am7]he Savior is for us
 A[C]nd [F]His love is victorious
 A[Am7]nd revival is [Gsus]rising in His[F] name
+{end_of_verse}

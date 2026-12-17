@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [F#m] [E] [A/C#]
 [D] [F#m] [E]
 The wind i[D]s watching
@@ -52,3 +52,4 @@ You are[D]
 [A]What a mighty God[F#m]
 [E]What a mighty G[A/C#]od
 You are[D]
+{end_of_verse}

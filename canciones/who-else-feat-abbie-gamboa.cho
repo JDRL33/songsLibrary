@@ -3,7 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G]
 I am an [G]instrument
 Of exal[D]tation
@@ -106,3 +106,4 @@ Who else is wort[Am]hy?
 There is n[Em]o one, only You, J[C]esus
 There is n[Em]o one, only You, J[C]esus
 There is n[Em]o one, only You, J[C]esus
+{end_of_verse}

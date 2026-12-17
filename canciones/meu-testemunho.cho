@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [F#] [E] [B]
 [B] Vi cair o ini[E]migo
 [B] Na escuridão se esconde[E]r
@@ -19,7 +19,9 @@ E [G#m]eu pra se[F#]mpre louvar[E]ei
 [B] Por Jesus meu se[G#m]nhor eu j[E]usto sou
 [B] Esse é meu teste[G#m]munho
 Esse é m[E]eu teste[B]munho
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [B] [G#m] [E]
 [B] [G#m] [E] [B]
 Os teus filhos reu[B]nidos
@@ -32,7 +34,9 @@ O p[G#m]lano de D[E]eus se cumpr[B]irá
 [B] Por Jesus meu se[G#m]nhor eu j[E]usto sou
 [B] Esse é meu teste[G#m]munho
 Esse é m[E]eu teste[B]munho
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [B] [G#m] [F#] [E]
 [B] [G#m] [F#] [E]
 [B]Se vivo estou não termin[E]ou
@@ -43,3 +47,4 @@ Esse é m[E]eu teste[B]munho
 [B] O melhor está por vi[E], Eu creio sim eder
 [B] Se vivo estou não termi[E]nou
 [B] O melhor está por vi[E], Eu creio sim avir
+{end_of_verse}

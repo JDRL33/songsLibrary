@@ -3,11 +3,14 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Cm]Grande y poderoso e[Bb]res Tú[Fm] mi [Cm]Dios[Bb][Fm]
 [Cm]Fuerte y poderoso [Bb]eres T[Fm]ú m[Cm]i Rey[Bb][Fm]
 [Cm]Grande y poderoso e[Bb]res Tú[Fm] mi [Cm]Dios[Bb][Fm]
 [Cm]Fuerte y poderoso [Bb]eres T[Fm]ú m[Cm]i Rey[Bb][Fm]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Derra[Cm]ma de Tu fuego, sobrenatur[Eb]al[F]
 Derra[Cm]ma de Tu gloria, sobre est[Eb]e lugar[F]
 Derra[Cm]ma de Tu fuego, sobrenatur[Eb]al[F]
@@ -16,5 +19,8 @@ Anhelam[Cm]os más de Ti Señor[Bb][Fm]
 Anhelam[Cm]os más de Tu amor[Bb][Fm]
 Derrama de Tu fuego hoy,[Cm] Señor[Bb][Fm]
 Interludio: (Cm Bb G#)4
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Final: ([Cm]  )[Bb]4[G#]
+{end_of_chorus}

@@ -3,8 +3,11 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Cadd9][Dsus][G5]
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 [Cadd9]The storm rises fr[Dsus]om the d[G]eep
 And rages aroun[Cadd9]d me
 But I wi[Dsus]ll remembe[G]r
@@ -18,7 +21,9 @@ Refrão:
 [Cadd9] It is finished
 [Em7] My fear is silenced i[Cadd9]n your love
 My hope is end[G]less
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 Your voice that calmed the violent sea
 Speaks courage over me
 So I will remember
@@ -33,3 +38,4 @@ Ponte:
 [E7]You spea[Cadd9]k and strongholds surrender
 [G]Your n[Dsus]ame overcomes the enemy
 [E7]In y[Cadd9]ou we are more tha[G]n conq[Dsus]uerors
+{end_of_verse}

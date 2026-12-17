@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [D#m7] [C#]
 Camin[B]ando, yo est[D#m7]aba
 En la oscurid[C#]ad
@@ -46,3 +46,4 @@ Y me encontró tu luz
 Soy n[C#]uevo, soy nuevo
 [B]Oh, oh, oh
 [D#m7]Oh, oh, [C#]oh
+{end_of_verse}

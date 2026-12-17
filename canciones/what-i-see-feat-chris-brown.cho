@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C]
 [C]Do you see what I see?
 Do you see what I see?
@@ -67,3 +67,4 @@ We are risen with Him
 [F]Flung wide open
 [C]He is risen
 [G]We are risen with Him
+{end_of_verse}

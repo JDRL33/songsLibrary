@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb] [Bb] [F] [Gm]
 [Eb]Poderoso, [Bb]invencible, [F]admirable
 [Gm]Grande y fuerte
@@ -17,3 +17,4 @@ Tu Eres [Eb]Increible, inve[Bb]ncible
 Mi [F]Dios solo Tu, solo T[Gm7]u
 Tu Eres [Eb]Increible, inve[Bb]ncible
 Mi [F]Dios solo Tu, solo T[Gm7]u
+{end_of_verse}

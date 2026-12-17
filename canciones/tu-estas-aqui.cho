@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [C#m] [A] [B]
 Aunque mis [E]ojos
 No te puedan ve[C#m]r, te puedo senti[A]r
@@ -39,3 +39,4 @@ Mi co[C#m]razón, puede [A]mirar tu hermosura
 [C#m]Tú estás aquí, [B]Tú estás aquí
 [C#m]Tú estás aquí, [B]Tú estás aquí
 [C#m]Tú estás aquí, [B]Tú estás aquí
+{end_of_verse}

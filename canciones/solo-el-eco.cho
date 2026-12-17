@@ -3,6 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[D][Am7(add4)][Cmaj7][G]
 [D]Solo queda el eco solo quedan [Am7(add4)]sombras nada más
 De [Cmaj7]lo que fue de [G]lo que vi
@@ -10,7 +11,9 @@ De [Cmaj7]lo que fue de [G]lo que vi
 Y el [Cmaj7]sentimiento que v[G]olverás
 [Em]Pero no me alcanza no me [B]sacia no
 No me con[C]formo nada más con añ[A]orar
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 V[C2]uelve[D2] a [G]mí vuelve a mi casa mi jard[D]ín
 Vuelve a llenar mi cora[Am7(add4)]zón
 Con tu fragancia con tu[Cmaj7] amor
@@ -24,7 +27,9 @@ De [Cmaj7]lo que fue de [G]lo que vi.
 Y el [Cmaj7]sentimiento que v[G]olverás
 [Em]Pero no me alcanza no me [B]sacia no
 No me con[C]formo nada más con añ[A]orar
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [C2]Vuelve[D2] a [G]mí vuelve a mi casa mi jard[D]ín
 Vuelve a llenar mi cora[Am7(add4)]zón
 Con tu fragancia con tu[Cmaj7] amor
@@ -34,3 +39,4 @@ Y no te apartes mi [Cmaj7]señor
 ( [D]   [Am7(add4)]    )[Cmaj7][G]
 [D]No me alcanza el aire no me sacia el [Am7(add4)]eco nada mas
 A [C2]mi jardín   [Am7]      vuelve a[G] venir
+{end_of_chorus}

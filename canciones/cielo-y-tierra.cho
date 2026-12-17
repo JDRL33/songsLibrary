@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 Algo nuevo está por comenzar
 [Db]Cielo y t[Ab]ierra te [Eb]adorar[Fm7]án
 [Db]Tu reino y gl[Ab]oria se establ[Eb]ecer[Fm7]án
@@ -13,3 +13,4 @@ Cantando S[Db]ant[Ab]o, Bueno, Inco[Eb]mparable D[Fm7]ios
 Cantando S[Db]ant[Ab]o, Bueno, Inco[Eb]mparable D[Fm7]ios
 (Después del coro se repite todo otra vez)
 Puente:    Db   Ab    Eb   Fm7    x2
+{end_of_verse}

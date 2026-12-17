@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C#m] [A] [E]
 [C#m]Un camino[A] abriste en [E]el mar
 [C#m]Te doy gracia[A]s ale[E]luya
@@ -40,7 +41,9 @@ S[E]iempre Dios
 H[E]as estado a mi favor
 Ag[B]rade[A]cido estoy
 Ag[B]rade[A]cido estoy
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 P[A]uen[B]te[G#m][C#m][B]
 [A]Yooooooo[B]oo mis manos[G#m] levantaré
 Me das aliento ot[C#m]ra vez otra [B]vez
@@ -74,3 +77,4 @@ M[E]e da igual
 L[E]o que opinan los demás
 Ag[B]rade[A]cido estoy
 Ag[B]rade[A]cido estoy
+{end_of_verse}

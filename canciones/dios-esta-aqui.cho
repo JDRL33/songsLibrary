@@ -3,8 +3,11 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 D  F#m  E  D
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 D  F#m  E  D
 Mi amado desc[D]endió
 Se qu[A]edó conmigo para si[E]empre
@@ -18,3 +21,4 @@ Dios está[Bm] aquí[C/E]
 Su dul[D]ce prese[A]ncia está aq[E]uí
 Mi salv[Bm]ador, [A/C#]mi gran A[D]mor
 Mi pad[A]re, mi único R[E]ey
+{end_of_verse}

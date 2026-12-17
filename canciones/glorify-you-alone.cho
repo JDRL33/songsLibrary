@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[C][Am7][Em][Fmaj7]
 Verse 1 (2x):
 [C]Who is this ki[G/B]ng of gl[Am7]ory,   beautiful an[Fmaj7]d matchless one
@@ -21,6 +22,9 @@ Verse 3:
 [C]You are the king t[G/B]hat ga[Am7]ve us   life with ev[Fmaj7]ery drop of blood
 [Am]Jesus th[G/B]e lamb of g[F]od   sav[G]ior and king
 Chorus 2
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 [C]tag[Am7][Em][Fmaj7]
 [C]I worship you[Am]       i worship you[Em]           i worshi[Fmaj7]p you
+{end_of_verse}

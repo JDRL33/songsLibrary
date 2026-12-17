@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb] [Eb] [Bb/D] [F4] [F]
 [Gm] [Eb]
 [Bb/D] [F] [Bb]
@@ -37,7 +37,9 @@ Y t[F]e dé p[Bb]az[Eb]
 [Gm]Amén[Eb], amén[Bb], amén[F]
 [Gm]Amén[Eb], amén[Bb], amén[F]
 [Gm]Amén[Eb], amén[Bb], amén[F]
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Gm7] [Eb] [Bb] [F]
 Que te c[Gm7]ubra, con Su gracia
 Hasta m[Eb]il generaciones
@@ -83,3 +85,4 @@ En tu ll[Bb]anto, y alegría
 Él te [Gm]ama, Él te ama
 Él te [Eb]ama, Él te ama
 Él te [Bb]ama, Él te ama[F][Eb]
+{end_of_verse}

@@ -3,8 +3,11 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 , ,  (×[C]3) [D], ,[Em] , ,[Em][D][C][D][Em]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [Em]Has [D]camb[C]iado mi lam[D]ento en b[Em]aile
 [Em]Me c[D]eñis[C]te to[D]do de ale[Em]gria (×2)
 [D]Por [G]tanto a ti can[D]taré
@@ -38,3 +41,4 @@ Gloria [C]mia, gloria [B]mia
 [Em]Tu e[D]res [C]Dios d[D]el Uni[Em]verso, Se[B]ñor de la crea[Em]ción
 [Em]Eres [D]mi [C]Dios d[D]el Uni[Em]verso, Se[B]ñor de la crea[Em]ción
 [Em]A - d[D]o - [Em]nai
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [Em] [C]
 [D] [Em] [F]
 [G]  Oh ve[D]n y adoré[Em]mosl[C]e
@@ -39,5 +39,8 @@ Su amo[C]r nos dio
 Levá[G]ntate su luz llego
 Levá[Bm]ntate su luz llegó aqu[C]í
 El llegó a[D]quí
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [D] [Em] [C]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A7M] [C#m7] [E] [B]
 [A7M]   No lo comprendo
 Que [C#m7]aún alguien como y[E]o[B]
@@ -60,3 +60,4 @@ M[B]ás de ti, más de ti
 M[B]ás de ti, más de ti
 [A7M]   Qui[C#m7]ero más de t[E]i
 M[B]ás de ti, más de ti
+{end_of_verse}

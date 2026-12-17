@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [A7] [D] [E4] [E]
 Más el D[A]ios de toda gr[F#m]acia
 Que nos llam[D]ó a su gloria[E4] etern[E]a
@@ -41,3 +41,4 @@ Por los s[Eb7]iglos de los [Cm7]siglo[Eb]s!
 [Bb]¡Amén! (¡A[Bb7]mén!)
 ¡Am[Eb]én! (¡Amén!)
 [F4]¡Amén [F]y a[Bb]mén!
+{end_of_verse}

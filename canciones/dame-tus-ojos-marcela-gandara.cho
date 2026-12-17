@@ -3,6 +3,7 @@
 {key: Db}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C]Dame tus ojos quiero v[F]er
 Dame tus palabras, quiero h[C]ablar
 Dame tu [F]parecer
@@ -26,7 +27,9 @@ Dame tu cora[F]zón
 Dame lo que n[C]ece[F]sito
 Para ser como [G]tu[F][G]
 (2x)
-{comment: Estribillo}
+{end_of_verse}
+
+{start_of_chorus: Estribillo}
 [C]  Dame tu [F]voz, dame tu ali[C]ento
 Toma mi t[G]iempo es para [Am]ti
 Dame el c[F]amino que debo segui[C]r
@@ -35,3 +38,4 @@ Tus pensam[G]ientos, tu sent[Am]ir
 Dame tu [F]vida para [G]vivir
 [C]Dame tus ojos quiero v[F]er
 [Am]Dame tu parec[F]er
+{end_of_chorus}

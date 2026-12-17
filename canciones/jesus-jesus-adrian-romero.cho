@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm] [Eb7M] [Fm9] [G7(4)] [G]
 Cuando brilla el [Cm]sol cuando sopla el v[Eb7M]iento
 Quiero es[Fm9]tar presente Quiero darte mi aten[G7(4)]ción[G]
@@ -34,3 +34,4 @@ Se repite el coro un semitono más arriba
 ( [Dbm]   )[E7M]
 [F#m9]Eres todo para mi Je[Ab7(4)]sús[Ab5+]
 Mi comple[Dbm]mento
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Key: E
 I’m s[E/G#]haking off the heav[A]iness
 I’m d[E]ancing out of my regrets
@@ -33,7 +34,9 @@ Now the sinner can sing
 [E] My debt is[A/E] paid and my record is clean
 [E] I couldn’t do [A/E]it so You did it for me
 2X
-{comment: Bridge 2}
+{end_of_verse}
+
+{start_of_bridge: Puente 2}
 [B/D#]      Y[E]ou took the cr[A]oss and
 You broke Your body
 [B/D#]      Y[E]ou shed Your [A]blood
@@ -43,7 +46,9 @@ And my record is clean
 [B/D#]      I c[E]ouldn’t do it[A]
 So You did it for me
 4X
-{comment: Tag}
+{end_of_bridge}
+
+{start_of_verse: Tag}
 [B/D#]      I c[E]ouldn’t do it[A]
 So You did it for me
 Where are those chains that once held me
@@ -62,3 +67,4 @@ I’m n[A/C#]ever going back to[E] the way I was
 I’m n[A/C#]ever going back to[E] the way I was
 [E] Look at wh[B/D#]at the Lord has done
 I’m n[B/D#]ever going[E] back to[A] the way I was
+{end_of_verse}

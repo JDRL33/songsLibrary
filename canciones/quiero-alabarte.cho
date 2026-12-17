@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: B/F#/G#m/E X4 Veces
 [B]tu me rode[F#]as con cán[G#m]ticos de li[E]bertad.
 [B]y me has da[F#]do un nue[G#m]vo y limpio c[E]orazón
@@ -15,7 +16,9 @@ tu voz me guía quiero cantar todos mis días
 [C#m]creíste en [F#]mí, me esco[B]giste y te ex[E]altaré
 [C#m]y seré fiel[F#] al llamado[B] yo te servir[E]é
 
-{comment: coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [B]quiero alab[F#]arte hay algo e[G#m]n mi
 [E] [B]
 corazón que te anhela cada instante
@@ -30,3 +33,4 @@ Bridge: B F# G#m E
 Estrofa3
 [B][F#][G#m][E]
 yo quiero más, yo quiero más, yo quiero más de ti señor. x 4
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [A/C#] [D] [E]
 [A] [A/C#] [D] [E] [A]
 Desde el pr[A/C#]incipi[D]o
@@ -25,7 +25,9 @@ Lejos de tu c[F#m7]asa
 Yo me fu[D2]i
 Y c[A/C#]on un b[Bm7(11)]eso y con amor
 Me regal[E4]aste tu perdón, [E]  estoy aqu[A]í
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [A/C#] [D] [E]
 [A] [A/C#] [D]
 [E] [A]
@@ -65,3 +67,4 @@ M[D2]i dulce S[F#m]eñor[E]
 [D2]   Y estoy aqu[A/C#]í,  am[D2]ado en mi coraz[E]ón
 [D2]   Estoy aqu[A/C#]í[D2][E][D2]
 Estoy aqu[A]í
+{end_of_verse}

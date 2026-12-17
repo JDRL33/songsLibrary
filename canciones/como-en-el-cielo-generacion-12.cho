@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 [D]
 [G]   La atmósfera, cambiand[D]o está
 [G]   Tu Espíritu est[D]á aquí
@@ -13,7 +13,9 @@
 Tu amor me envu[A]elve
 [G]   He venido por ti, a tus brazos [A]de a[Bm]mor
 Tu amor me envu[A]elve
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 G - A - Bm - A   terminamos con D
 [G]Que tu poder desc[Bm]ienda h[A]oy
 [Bm]Venga tu r[F#m]eino
@@ -21,7 +23,9 @@ G - A - Bm - A   terminamos con D
 [Bm]Como en el c[A]ielo
 [G]   Que tu poder descienda[A] hoy
 [Bm]   Venga tu r[A]eino
-{comment: Instrumental}
+{end_of_bridge}
+
+{start_of_verse: Instrumental}
 [G] -[Em]
 Bm - A  x 4
 [G] -  [Bm]-[D]
@@ -31,3 +35,4 @@ Bm - A  x 4
 [G]   [Bm]Tu Espíritu est[D]á aquí
 Terminación
 [G] -[D]
+{end_of_verse}

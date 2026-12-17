@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [D] [C]
 [G]Aquí est[D]oy [C]ante tu trono
 [G]Aquí e[D]stoy[C] traigo mi corazón
@@ -30,3 +30,4 @@ Ante tu a[C]ltar estoy
 Toma [Em]mi dolor
 Rest[G]áurame
 Dios ven y a[D]brázame
+{end_of_verse}

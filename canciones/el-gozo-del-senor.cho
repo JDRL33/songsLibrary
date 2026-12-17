@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am7] [G] [D/F#] [E7(9+)] [D7]
 [Am7] [G] [D/F#] [E7(9+)] [D7]
 [Am7] [G] [D/F#] [E7(9+)] [D7]
@@ -25,3 +25,4 @@ Pu[F7M/A]edo aplaudir p[E7/G#]uedo brincar
 Pued[C/G]o sentir su g[D7/F#]ran bondad
 Es un[F7M] gozo que no al[Dm7]canzo a exp[E7(4)]licar[E7(9+)]
 Es el gozo del Se[Am7]ñor
+{end_of_verse}

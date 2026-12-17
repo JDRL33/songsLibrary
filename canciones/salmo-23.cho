@@ -3,23 +3,31 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Tengo t[C]odo, eres todo lo que nece[F]sito
 Tú me l[C]levas al lugar donde encontré des[F]canso
 [G]Renuevas mis fuerzas, tú[Am] guías mis pa[F]sos
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Tu am[Am]or inagotable [F]es
 Tu bondad me per[C]sigue, te pers[Em7]igo
 En tu[Am] mesa me diste un lug[F]ar
 Me recibes en c[C]asa para s[Em7]iempre
 [E]    ( [C] )[F]
-{comment: VERSO 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 En tus [C]brazos cada miedo y temor se apag[F]an
 Tú me [C]enseñas a confiar cuando mi fe [F]desmaya
 [G]Renuevas mis fuerzas, [Am]tú guías mis [F]pasos
 CORO  (Am  F  C  Em7)
 MYM  (F  G  Am  C/E)
-{comment: PUENTE}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Aunque [F]pase por el [G]valle de las [Am]sombra y muerte[C/E]
 Ya no t[F]emo, yo con[G]fío, Tú es[Am]tás conmigo[C/E]
 Y si c[F]aigo o me pi[G]erdo, vienes[Am] a buscarme[C/E]
 No me ol[F]vidas y me enc[G]uentras Y nun[Am]ca te rindes[C/E]
+{end_of_bridge}

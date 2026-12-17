@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [C] [G] [C]
 [G]  Se abati[C]do e ferido está[G]s
 E can[C]sado de cargas l[Em7]evar
@@ -51,3 +51,4 @@ Todo pecado l[C]impará
 ( [G]   [Am7]    )[Em7][C]
 ( [G]   [Am7]    )[Em7][C]
 ( [G] )
+{end_of_verse}

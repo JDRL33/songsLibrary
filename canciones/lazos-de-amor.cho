@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [Bm] [G] [Em]
 [D]Envuelto[Bm] en lazos de [G]amor[Em]
 [D]Me encuentro[Bm] con mi re[G]dentor
@@ -21,5 +21,8 @@ Encon[G]tré la Cruz y la [A]sanidad
 Me sal[Bm]vaste Dios, nunca [D]me abandonarás
 Espero en [G]Ti,[A] tócame [Bm]Dios[D]
 Consola[G]dor,[A] dame tu a[Bm]mor[D]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G]
+{end_of_verse}

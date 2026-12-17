@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [D] [A] [D]
 [G]  Todo gobie[D]rno de la cre[A]ación[D]
 [G]     Se postra[D]rá sólo ante el Gr[A]an Yo S[Bm7]oy
@@ -34,3 +34,4 @@ Que los s[G]antos [D]se le[Bm7]vante[A]n
 Que el redim[G]ido ah[D]ora [Bm7]cante[A]
 Nuestro Di[G]os es fiel
 Nunca, [Bm7]nunca c[A]ambiar[G]á
+{end_of_verse}

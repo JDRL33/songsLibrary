@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb] [Ab] [Bb] [Cm] [Gm]
 T[Ab]ú que guardas [Bb]mi caminar
 Go[Cm]biernas sobre el vie[Gm]nto y el mar
@@ -43,3 +43,4 @@ que quieran destruir
 [Cm]   Más grand[Gm]e que el gran Yo soy
 [Ab]   No hay ren[Bb]cor, ni acusación
 [Cm]   Más grand[Gm]e que  el gr[Ab]an Yo soy
+{end_of_verse}

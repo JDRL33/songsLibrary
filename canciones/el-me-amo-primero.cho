@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D#] [A#] [A#4] [A#] [D#]
 Cuando [A#]esuché de Ti[D#]
 Por primera [A#]vez[Gm]
@@ -64,5 +64,8 @@ De los cuales yo soy el pri[A#]mero
 Él me amó pri[A#]mero
 Él me amó pri[D#]mero
 Él me amó[A#] primero
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [A#] [A#4] [A#]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#m] [A] [Bm] [D] [F#m] [A] [E]
 [F#m]Abro el corazon y las ven[D9]tanas
 Cuando empiesa la ma[Bm]ñana, por si quieres hoy v[E]enir
@@ -17,3 +17,4 @@ Por que te esp[A9]era vuelve a veni[E]r
 Como lluvia que ta[D9]rdo y al des[Bm]ierto vida di[E]o
 [A9]Desciende sobre mi como la [Em7]brisa
 Que destile sobre [Bm]mi, tu po[A9]der en mi has flu[D9]ir
+{end_of_verse}

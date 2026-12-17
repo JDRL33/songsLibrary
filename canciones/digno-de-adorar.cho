@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G2] [A]
 [G2] [A4]
 [G2]Ángeles y [A4]santos
@@ -27,7 +27,9 @@ Eres digno de adorar
 Todo [D/F#]viene de [G]ti
 Y todo es [Bm]para [A4]ti
 [A]Tú mereces g[D/F#]loria
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [F#m] [Bm7] [G] [D/F#]
 [A/C#] [Em7] [G]
 [D/F#]Día y noche se oirá nues[F#m]tra adoración
@@ -57,7 +59,9 @@ Tu eres [Bm7]digno, digno, digno de ado[A/E]rar
 Tu me ro[D/F#]deas con canticos de [A/C#]libertad
 Tu eres digno, eres digno, eres d[G]igno
 Con canticos de [A/C#]libertad[D]
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [D] [D4] [D]
 [A] [A4] [A]
 [G] [A4] [A] [D]
@@ -68,3 +72,4 @@ Eres digno de ador[A]ar[A4][A]
 Todo [D/F#]viene de [G]ti
 Y todo es [Bm]para [A]ti
 Tú mereces [D/F#]gloria
+{end_of_verse}

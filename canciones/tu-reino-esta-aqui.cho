@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [D] [C#]
 [A]Díganlo los redimidos
 [A]Díganlo los escogidos
@@ -42,7 +42,9 @@ Nos santificó[E]
 Nos ha hecho suyos[D]
 Y cantaremos
 Tu reino está aquí[A]
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [A]Puedo sentirlo, tiembla [D]la ti[A]erra
 [A]Cuando se une toda tu igl[D]esia[A]
 [A]Puedo sentirlo, tiembla [D]la ti[A]erra
@@ -54,7 +56,9 @@ Declaramos que [D]tú [A]eres Rey[F#m]
 Díganl[E]o los redimidos[D]
 Díganlo los escogidos[F#m]
 Díganl[E]o los redimidos[D]
-{comment: Interludio}
+{end_of_bridge}
+
+{start_of_verse: Interludio}
 [A] [D] [A] [D] [F#m] [E] [A]
 [A]Haremos, haremos[D] historia[A]
 Y anunciaremo[F#m]s la luz [E]admirable[A]
@@ -65,3 +69,4 @@ Nos santificó[E]
 Nos ha hecho suyos [D]Y cantaremos
 Tu reino está aquí[A]
 Para más tutoriales visita nuestro canal de YouTube de AlabaPiano
+{end_of_verse}

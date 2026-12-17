@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [B] -  [E]-  -[G#m][F#]
 [B]Viniste a mi[E] escuche tu voz
 [G#m]todo lo he dej[F#]ado solo por ti
@@ -10,7 +11,9 @@
 [G#m]eres el cami[F#]no que quiero seguir
 [B]derramaste tu s[E]angre
 [G#m]sufriste por m[F#]i
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [B]En la Cruz[E] te encontré
 [G#m]no puedo evitar[F#] llorar a tus pies
 [B]sálvame[E] limpiame
@@ -24,3 +27,4 @@
 Coro x 2
 [B]Un encuentro glori[E]oso quiero tener
 [G#m]un encuentro cont[F#]igo Jesús       x 6
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [C] [G]
 Lla[Em]mado esc[C]ogido po[G]r Ti
 Mar[Em]cado yo vi[C]vo para[G] Ti
@@ -21,5 +21,8 @@ Ya no hay tri[Em]steza
 Ya no hay ver[C]güenza
 Todo lo haces [G]nuevo
 ( [Em]    [C] )[G]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G]
+{end_of_verse}

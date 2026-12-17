@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [Bm] [F#m] [D]
 [A]Siendo peca[Bm]dor El me leva[F#m]nto
 Lavo mis pi[D]es[A]
@@ -19,5 +19,8 @@ Santo D[F#m]ios oh[E] oh
 Eres [D]Santo, eres Santo[A] Dios
 Santo [F#m]Dios oh[E] oh
 Eres [D]Santo eres Santo [A]Dios
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bm] [D] [F#m] [E]
+{end_of_verse}

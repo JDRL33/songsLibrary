@@ -3,12 +3,15 @@
 {key: Ab}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Ab] -  -[Gb]  -[Db][Ab]
 Quisiera deci[Ab]rte y describirt[Gb]e
 No puedo contenerme[Db], te tengo que conta[Ab]r
 Pero no existen color[Ab]es para demostrart[Gb]e
 No tengo palabras[Db] para lo que encontré[Ab]
-{comment: Pre coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Es[Ab] bello y maravilloso, po[Gb]deroso y glorioso
 [Ab]Santo y piadoso y f[Gb]iel
 Ya te digo quién es
@@ -23,7 +26,9 @@ No lo dirán las p[Ab]iedras, yo voy a canta[Gb]rlo
 Pero no tengo las n[Db]otas para armoniza[Ab]r
 Con el coro del ci[Ab]elo, por todos los sigl[Gb]os
 Una sinfon[Db]ía eterna y angelical[Ab]
-{comment: Pre coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Es[Ab] bello y maravilloso, po[Gb]deroso y glorioso
 [Ab]Santo y piadoso y f[Gb]iel
 Ya te digo quién es
@@ -59,7 +64,9 @@ Tú tienes que adorarle[Ab]
 T[Gb]odo lo merece[Db]
 Ya te digo quién [Dbm]es
 Es mi Rey[Ab]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 Ya te digo quién [Gb]es, es mi Rey[Db]
 Ya te digo quién es, es mi Rey[Ab]
 Ya te digo quién [Gb]es, es mi Rey[Db]
@@ -68,3 +75,4 @@ Ya te digo quién [Gb]es, es mi Rey[Db/F]
 Ya te digo quién es, es mi Rey[Ab]
 Ya te digo quién [Gb]es, es mi Rey[Db/F]
 Ya te digo quién[Dbm] es, es mi Rey[Ab/C]
+{end_of_verse}

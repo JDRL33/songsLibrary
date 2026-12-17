@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:   [C] -  [Am]-  - [F] [G]
 Tempra[C]nito en la mañana
 Al desper[Am]tar el sol naciente
@@ -16,7 +17,9 @@ Las peq[Em]ueñas [Am]cosas
 Y [Dm]maravil[G]losas
 Son la m[Em]uestra de tu a[A7]mor
 Provo[Dm]cando este cla[G]mor
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 G[C]racias, simple[G/B]mente [Am]gracias
 Y por s[G]iempre [F]gracias[G]  mi Señor y D[G7]IOS
 G[C]racias, eterna[G/B]mente [Am]gracias
@@ -35,7 +38,9 @@ Las peq[Em]ueñas [Am]cosas
 Y [Dm]maravil[G]losas
 Son la m[Em]uestra de tu a[A7]mor
 Provo[Dm]cando este cla[G]mor
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 G[C]racias, simple[G/B]mente [Am]gracias
 Y por si[G]empre g[F]racias[Em]  mi Señor y D[G]IOS
 G[C]racias, eterna[G/B]mente [Am]gracias
@@ -46,3 +51,4 @@ Gra[C]cias, simplemente [Am]gracias
 Te daré las g[F]racias
 Solam[G]ente y para siempre a [Am]Ti[Dm][F][Em]
 Solam[G]ente y para siempre a [F]Ti[Em][D#][G][G7][C]
+{end_of_chorus}

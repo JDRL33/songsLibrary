@@ -3,11 +3,13 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D]
 [D]  ¿De dónde viene mi socorro?
 Mi ayuda viene de Ti
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [G] [D] [A] [Bm]
 [G]  El cielo cuenta de tus [D]obras
 [A]                      [Bm](    [Bm])[A]
@@ -21,7 +23,9 @@ Te ver[A]é radiante como el s[Bm]ol
 Seguir[G]é el brillo de tu gr[D]acia
 Porque s[A]é que Tú sigues siendo D[Bm]ios
 Tú sigu[A]es siendo Dios
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [G] [D] [A] [Bm]
 [G]  Si cuidas de todas las [D]aves
 [A]  Sé que me cuidas a m[Bm]í
@@ -54,8 +58,11 @@ Te ver[A]é obrando a mi fav[Bm]or
 Segu[A]iré[G] tomado de tu ma[D]no
 Porque s[A]é que tú sigues siendo D[Bm]ios
 Tú sigues siendo Dios
-{comment: Riff}
+{end_of_verse}
+
+{start_of_verse: Riff}
 [A]
 Tú sigues siendo Dios
 S[A]i me encu[G]entro perdido
 Sé d[Gm]onde te puedo encontr[D]ar
+{end_of_verse}

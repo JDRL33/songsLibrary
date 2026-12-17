@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C]
 Aqu[C]el que nos llamó a [G4]ser
 Sus manos y Sus p[F]ies
@@ -45,3 +45,4 @@ Eh Del Señor Je[Am]sús
 [C]Ooohh.   Uooooh.  Uooooh
 Yo lleva[Dm7]ré tu luz
 Yo ll[F7(4)]evaré tu l[G]uz
+{end_of_verse}

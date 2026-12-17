@@ -3,33 +3,38 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Asus2], , ,[E][Bsus2][F#m7]
-{comment: VERSO 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [Asus2]Desde el c[E]ielo.[Bsus2]..   hasta una [F#m7]cruz
 [Asus2]De tu t[E]rono..[Bsus2].   a mi cora[F#m7]zón
-{comment: VERSO 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [Asus2]Siendo c[E]iego.[Bsus2]..   yo vi tu [F#m7]luz
 [Asus2]Soy esc[E]lavo..[Bsus2].   y tú mi Se[F#m7]ñor
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Asus2]Eterno [C#m7]amor, te[Bsus2] entre[F#m7]gaste
 [Asus2]Me rindo [E]hoy pa[Bsus2]ra ador[F#m7]arte
 G  O MUBCA L (Asus2, C#m7, Bsus2, F#m7) x2
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [Asus2]Eterno Amor, E[E]terno amor
 te[Bsus2] entrega[F#m7]ste
 Me [Asus2]rindo hoy, me [E]rindo hoy
 pa[Bsus2]ra adorar[F#m7]te
 El orden de toda la cancion segun el CD es lo siguiente:
-{comment: Intro}
-{comment: Verso 1}
-{comment: Verso 2}
-{comment: Coro}
-{comment: Intro}
-{comment: Verso 1}
-{comment: Verso 2}
+{end_of_bridge}
+
+{start_of_verse: Verso 2}
 Coro (2 veces)
 Solo musical
 Puente (2 veces) el puente se puede hacer cuantas veces
 que el lider sienta hacerlo
 Coro (2 veces)
+{end_of_verse}

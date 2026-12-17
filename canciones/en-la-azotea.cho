@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Gm] [A#] [F] [D7]
 [Gm]Quiero gri[A#]tarlo en la azot[F]ea
 Por todas p[Cm]artes en donde s[Gm]ea
@@ -31,3 +31,4 @@ Escucha escuchal[Gm]ooo[A#]ooo[C]o...  que tu eres t[D#]odo para mi
 [Gm]Ooo[A#]ooo[F]oo  que tu eres t[D#]odo para mi
 V[Gm]ida mi g[A#]ozo mi debocion
 Y que a mi vida da col[D]or[D#]
+{end_of_verse}

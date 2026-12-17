@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm]
 La [Bm]unica razon de mi [G6]adoracion
 [D2]Eres tu mi Jesú[A9]s
@@ -19,7 +19,10 @@ Eres [Bm9]todo poder[G]oso eres
 Grande y majestuoso
 Eres [Bm]fuerte inve[G]nsible
 Y no h[D]ay nadie co[A]mo tu
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bm] [G] [D] [A9]
 [Bm/A] [G6] [D2] [D4] [A9] [A2]
 [B5] [Bm] [G] [D11/F#] [A]
+{end_of_verse}

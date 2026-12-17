@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [F] [G]
 [Am]Sé que tú de[G]seas más d[Am]e mí, sé que cl[G]amas por m[Dm]í
 Esperando est[G]oy por Tu pod[Dm]er, vien[F]to de Dios, [Em]sopla en mí[Am]
@@ -13,3 +13,4 @@ Bau[Am]tízame con Tu f[G]uego, baut[Dm]ízame con Tu fueg[Am]o
 [C]Y mis días [Dm]viviré por ti[F], Espíri[G]tu Santo[Am]
 Bau[Am]tízame con Tu f[G]uego, baut[Dm]ízame con Tu fueg[Am]o
 [C]Santo, santo, S[Em]anto Espírit[Am]u
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Gm]  Me salvas[D#]te, me di[A#]ste vida
 [Gm]  Mi tristez[D#]a en ti es a[A#]legria
 [Gm]  Tu sanas[D#]te todas m[A#]is heridas
@@ -27,7 +28,9 @@ De[Gm] ti procla[D#]maremos[F], Que tu eres
 Se -[Gm] ñor oooo[D#]oooh [A#]ooooooh
 Q[Dm]ue tu eres
 Se -[Gm] ñor oooo[D#]oooh [Dm]ooooooh
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Gm] [D#] [F]
 Te d[Cm]amos glo[A#/D]ria, A ti te[D#] adoraremos
 De[Gm] ti procla[D#]maremos[F], Que tu eres  . . . Señor
@@ -41,3 +44,4 @@ Se -[Gm] ñor oooo[D#]oooh [A#]ooooooh
 Q[Dm]ue tu eres
 Se -[Gm] ñor oooo[D#]oooh [A#]ooooooh
 ¡Eres DI[Gm]GNO SEÑOR Ohh ohhh!
+{end_of_verse}

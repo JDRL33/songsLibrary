@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[F][C][Dm][Bb]
 H[F]asta acabar mi viaje y llegar a[C]lla
 H[Dm]asta ser revestido de inmorta[Bb]lidad
@@ -31,6 +32,9 @@ Solo a [Bb]ti mi buen señor
 Voy a [F]adorate hasta mirarte
 Y quedar[C]me siempre junto a ti mi dios
 S[Dm]eñor jesus eres [Bb]tu mi adoracion
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 H[F]asta acabar mi viaje y llegar a[C]lla
 H[Dm]asta ser revist[C]ido de inmortal[Bb]idad.
+{end_of_verse}

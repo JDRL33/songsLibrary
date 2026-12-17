@@ -3,11 +3,14 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [F]Tu rostro b[C]uscamos, es[Dm]cúchanos S[Bb]eñor
 [F]Nos humill[C]amos, pe[Dm]rdónanos oh Di[Bb]os
 [F]Restaura e[C]sta nación y qu[Dm]ita la opre[Bb]sión
 [F]En ti Dios co[C]nfiamos, en [Dm]libertad cant[Bb]amos
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F]Con nuestras voces y coraz[C]ones
 a t[Dm]i clamamos, a ti clama[Bb]mos
 [F]Somos tu ejército, som[C]os tu pueblo
@@ -17,3 +20,4 @@ a t[Dm]i clamamos, a ti clama[Bb]mos
 [Dm]preparanos para c[Bb]onquistar
 Bridge
 [Dm]Manda tu llu[Bb]via, manda tu[F] lluvia, manda tu lluvi[C]a
+{end_of_chorus}

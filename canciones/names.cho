@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb4] [Eb4]
 [Ab/C] [Cm] [Ab] [Ab]
 You are the m[Eb4]edicine
@@ -45,3 +45,4 @@ Imm[Cm]anuel, God with us
 You’re [Ab]here with me
 Wo[Eb]nderful Counselor
 The g[Bb]overnment is resting on Your sh[Cm]oulders[Ab]
+{end_of_verse}

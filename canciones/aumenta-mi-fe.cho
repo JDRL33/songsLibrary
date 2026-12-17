@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[F][Cm][Bb][Gm7]
 1
 [F]Abriste el m[C]ar,    [Gm7]      al cojo hiciste and[C]ar
@@ -12,7 +13,9 @@ Eres mi salvaci[C]on
 [F]Detuviste el s[C]ol,    [Gm7]      del cielo fuego ba[C]jo
 [F]Eres mi libertad[Am]or,eres Dios eres cre[Gm7]ador
 Eres mi sanad[C]or
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Aumenta mi f[F]e, hazla crec[C]er quiero to[Gm7]car
 tu gloria y  pod[C]er
 Acercam[F]e te quiero v[C]er
@@ -22,7 +25,9 @@ Aumenta MI [F]fe....[C].   Aumenta MI [Gm7]fe.....[Bb]
 [F]Abriste el m[C]ar,   [Gm7]       al cojo hiciste and[C]ar
 [F]Eres la resurecc[Am]ion eres vida ,eres per[Gm7]don
 Eres mi salvaci[C]on
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Aumenta mi [F]fe, hazla crec[C]er quiero to[Gm7]car
 tu gloria y  pod[C]er
 Acerca[F]me te quiero v[C]er
@@ -37,3 +42,4 @@ Acercam[G]e te quiero v[D]er
 y en tus bra[C]zos me quiero escon[D]der
 Aumenta MI [G]fe....[D].   Aumenta MI [Am]fe.....[D]
 Aumenta MI f[G]e....[D].   Aumenta MI[Am] fe..[G/B]...[C]
+{end_of_chorus}

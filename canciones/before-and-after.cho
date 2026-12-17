@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Ab] [Eb] [Cm]
 [Ab]  I’m a picture of Your faithfulness[Eb][Cm]
 [Ab]  I’m a miracle in process[Eb][Cm]
@@ -59,3 +59,4 @@ And the last word is[Bb] love[Cm]
 [Ab]  I barely [Eb]recognise my[Bb]-self[Cm]
 [Ab]  I barely [Eb]recognise my[Bb]-self[Cm]
 [Ab]  I barely [Eb]recognise my[Bb]-self[Cm]
+{end_of_verse}

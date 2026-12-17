@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [E] [F#m] [D]
 [A] [E/G#] [F#m] [D]
 [A]  Por un momento en Tu pres[C#m7]encia, [F#m]ah
@@ -49,5 +49,8 @@ Tengo hambre de T[A]i, [C#7]oh
 Hambre de T[F#m]i, Señor[D]
 Tengo hambre de T[A]i, [C#7]oh
 Hambre de T[F#m]i, Señor[D]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E] [D] [E] [A]
+{end_of_verse}

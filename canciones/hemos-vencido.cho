@@ -3,11 +3,14 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C]Al [D]verte en la cr[Em]uz,Tu[C] cue[D]rpo lla[Em]gado
 [C]Fuiste i[D]nmolado, ll[Em]evaste el dol[C]or
 [C]Y hoy[D] me arrepient[Em]o,m[C]is c[D]argas te ent[Em]rego
 [C]Sin ti[D] mi vida se a[Em]caba, perdóname Di[C]os
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]Hemos vencido[D/F#] por la sa[Em]ngre de el co[C]rdero
 [G]Hemos vencido[D/F#] por el pod[Em]er de tu pal[C]abra
 Estrofa II
@@ -17,3 +20,4 @@ Estrofa II
 [C]Venga tu re[D]ino a nosotros hagase[Em] tu volunta[C]d
 Bridge
 [Am]Eres Santo, Eres D[E]igno, Te ado[D]ramos, Te ad[D]oramos
+{end_of_chorus}

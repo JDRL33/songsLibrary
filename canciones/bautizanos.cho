@@ -3,18 +3,23 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Am][C]
 [Am]Esperamos hoy tu promesa Dio[C]s
 Santifícanos trae restaurac[Am]ión,
 Ven y úngenos con tu aceite [C]Dios Oh oh oh oh
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Oh ven bautiza[Dm]rnos con tu espíritu[Am] Ven y sácano[F]s,
 [C]Oh ven bautizar[Dm]nos con tu espíritu [Am]ven y sácano[F]s con tu presenci[C]a.
 Intermedio: Am F
 [Am]Esperamos hoy tu promesa Di[C]os
 Santifícanos trae restauraci[Am]ón,
 Ven y úngenos con tu aceite D[C]ios Oh oh oh oh
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Oh ven bautízan[Dm]os con tu espíri[Am]tu Ven y sácian[F]os,
 [C]Oh ven bautízan[Dm]os con tu espíri[Am]tu ven y sácian[F]os con tu presenci[C]a.
 Danos de tu fue[Dm]go Danos de tu fueg[Am]o
@@ -22,3 +27,4 @@ Danos de tu fue[F]go Señor queremos m[C]ás.
 Coro: C Dm Am F  C
 Tu presencia fluye en[C] nuestro interior, [Dm]derrama de tu aceite [Am]hoy
 [F]Sobre nuestras vidas, sobre nuestras casas,Sobre la familia Oh oh oh oh
+{end_of_chorus}

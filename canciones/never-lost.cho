@@ -3,6 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [B]Miracles when You move
 [Gb/A#]Such an easy thing for You to do
 [G#m]  Your hand is mo[E]ving right now
@@ -57,5 +58,8 @@ And[Dm] I know , [C/E]I know
 [F]You never [G]will
 And[Dm] I know , [C/E]I know
 [F]You never [G]will
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Fm] [Eb/G] [Ab] [Bb] [Eb]
+{end_of_verse}

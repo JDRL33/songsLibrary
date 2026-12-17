@@ -3,12 +3,15 @@
 {key: Ab}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C#] [G#/C] [Fm] [G#] [Cm]
 [C#]Dios estoy aquí pa[G#/C]ra decir
 Que todo lo [Fm]que yo soy pertenece [G#]a Ti[Cm]
 [C#]Me entrego, mi cora[G#/C]zón te doy
 Vivo pa[Fm]ra adorar, te doy mi [G#]canción[Cm]
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [C#]Hoy me rindo ante tu al[Fm]tar
 Quiero hacer tu volun[G#]tad
 Y por siempre procla[D#]mar
@@ -25,7 +28,9 @@ Y en tus brazos [D#]descansar
 En Ti es[Fm]peraré, rendido [G#]estoy[Cm]
 [C#]Quiero oír el sonido [G#/C]de tu voz
 Diciendo [Fm]hijo mío, yo te es[G#]cogí[Cm]
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [C#]Hoy me rindo ante tu al[Fm]tar
 Quiero hacer tu volun[G#]tad
 Y por siempre procla[D#]mar
@@ -37,7 +42,9 @@ Y en tus brazos [Cm]descansar
 E[Fm]n Ti voy a espe[C#]rar
 Voy a con[G#]fiar
 Y en tus brazos [D#]descansar
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [C#]Aleluya, [G#/C]aleluya
 [Fm]Aleluya al [G#]Rey, al [Cm]Rey
 Tus ca[Fm]minos [C#]son, más [G#]altos[Cm]
@@ -49,3 +56,4 @@ E[Fm]n Ti voy a espe[C#]rar
 Voy a con[G#]fiar
 Y en tus brazos [D#]descansar
 [C#]
+{end_of_bridge}

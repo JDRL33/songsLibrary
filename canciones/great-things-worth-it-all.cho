@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G]Thank You for the [D/F#]wilderness
 [Em7]Where I learnt to thirst for Your [Cadd9]presence
 [G]If I'd never known that [D/F#]place
@@ -22,7 +23,9 @@ You have done great [G]things
 [Em7]If You never showed me my [Cadd9]weakness
 [Am7]And it's [Em]worth it [D/F#]all just to [G]know you m[Cadd9]ore
 (x2)
-{comment: Chorus}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]You've done great things
 [Em7]Jesus, Your love never fails me
 [Cadd9]My soul will sing
@@ -31,3 +34,4 @@ You have done great [G]things
 And my [Cadd9]soul will sing, You have [D/F#]done great things
 [Em]I am weak, you are strong, You will [D/F#]always be my hope
 And my [Cadd9]soul will sing, You have [D/F#]done great things
+{end_of_chorus}

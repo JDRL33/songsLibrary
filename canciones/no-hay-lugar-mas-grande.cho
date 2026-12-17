@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [C/E] [G/D] [C]
 [G] [C/E] [G/D] [C]
 A tus pi[G]es arde mi coraz[D/F#]ón
@@ -44,3 +44,4 @@ No hay lugar más [C9]alto, más gr[D11]ande
 Que estar a tus pi[Em7]es[G/B]
 No hay lugar más [C9]alto, más gr[D11]ande
 Que estar a tus pi[Em7]es, que estar a tus pi[G]es[C9]
+{end_of_verse}

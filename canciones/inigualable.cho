@@ -3,6 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 En [Eb]mi interior
 El Señor ha puesto u[Cm]na canción
 En la oscuridad perd[Ab]urará
@@ -11,12 +12,16 @@ En [Eb]mi interior
 Hay un tesoro de inme[Cm]nso valor
 Se que nunca desvan[Ab]ecerá
 La pre[Cm]sencia de mi D[Bb]ios
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Ab]Oh majestu[Eb]oso D[Bb]ios
 [Ab]Juntos e[Eb]xaltam[Cm]os tu nom[Bb]bre
 [Ab]Inigua[Eb]lable D[Bb]ios
 [Ab]Gloria y ho[Eb]nor a [Cm]ti por siem[Bb]pre
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 Rev[Eb]elarás
 El misterio de tu[Cm] majestad
 En tu trono perman[Ab]ecerá
@@ -25,7 +30,9 @@ Er[Eb]es mi Dios
 Redentor de toda[Cm] mi maldad
 Reinas por toda et[Ab]ernidad
 Glo[Cm]rioso eres [Bb]tú
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Ab]Oh majestu[Eb]oso D[Bb]ios
 [Ab]Juntos e[Eb]xaltam[Cm]os tu nom[Bb]bre
 [Ab]Inigua[Eb]lable D[Bb]ios
@@ -43,3 +50,4 @@ Coro (x2):
 [Ab]Gloria y ho[Eb]nor a [Cm]ti por siem[Bb]pre
 TAG:
 [Ab]Gloria y hon[Eb]or a [Cm]ti por siem[Bb]pre
+{end_of_chorus}

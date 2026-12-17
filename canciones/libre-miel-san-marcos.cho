@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [F] [C]
 [Am]Donde el Es[F]píritu de Dios es[C]tá
 Hay liber[Am]tad, p[F]uedo ado[C]rar
@@ -21,3 +21,4 @@ Se [Am]rompen c[F]adenas
 [C]No soy esc[G]lavo mas
 [Am]En Cristo s[F]oy libre
 [C]No hay más con[G]denación
+{end_of_verse}

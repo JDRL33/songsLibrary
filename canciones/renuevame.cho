@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [Bm] [G9]
 [Em7] [D7M/F#] [G] [A]
 Renu[D]evam[G9]e,  [A]  Señor Jes[D]ús
@@ -34,3 +34,4 @@ Dentro de m[Bm7]i coraz[Bm7/A]ón
 [G]  Neces[A7]ita mas de T[D]i[Bm6]
 [Em]   Neces[A4]ita m[A]as d[D]e Ti[Bm6]
 [Em]   Neces[A7]ita mas [D]  de T[G/D]i[D][A][D]
+{end_of_verse}

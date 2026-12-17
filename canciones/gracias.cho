@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb] [F/A] [Cm] [Eb]
 [Am] [Dm] [F/A]
 Me has tom[Gm]ado en tus brazos
@@ -38,10 +38,13 @@ Gr[C]aci[G/B]as (te digo gracias)
 Gr[Dm]acias, Señ[Am]or[G/B]
 Gr[C]acias, mi Señ[G]or
 J[Am]esús[G/B]
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [G] [Dm] [Am] [G/B]
 [C] [G] [F] [Am] [G/B]
 Gr[C]aci[G/B]as (te digo gracias)
 Gr[Dm]acias, Señ[Am]or[G/B]
 Gr[C]acias, mi Señ[G]or
 J[F]esús[C]
+{end_of_verse}

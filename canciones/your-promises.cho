@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F2] [C/G] [F2] [C] [F2] [C/G] [F2]
 When the [C]weight of the world begins to [F2]fall
 On the [C/G]Name of Jesus I will ca[F2]ll
@@ -37,3 +37,4 @@ You will [F2]always be more t[C]han enough for [Gsus]me
 [F2]Nothing's gonna stop the [C]plans You've made
 [F2]Nothing's gonna take Your [Dm]love away
 You will [F2]always be more [C]than enough for m[Gsus]e
+{end_of_verse}

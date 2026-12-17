@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [F]
 [Am] [G] [F]
 [Am]   La tierra [G]sufre c[F]ambios
@@ -65,3 +65,4 @@ Por la f[F]e avivamiento, Por la[G] fe todo haces nuevo
 Por la [C]fe es que nuestros [G]ojos lo ver[Am]án
 Por la [C]fe es que nuestros [G]ojos lo ver[Am]án
 Por la [C]fe es que nuestros [G]ojos lo ver[F]án
+{end_of_verse}

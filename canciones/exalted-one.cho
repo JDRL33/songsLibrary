@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [F#m] [D] [A]
 [A] In the midst of the darkness
 Your light, it guides me thr[F#m]ough
@@ -30,5 +30,8 @@ Ex[A/C#]alted [D]OoO[A]ooo[E]ne, Exalted [D]OoO[A]ooo[E]ne
 [D] We're not afraid
 [F#m] We're full of love
 [A] We'll never leave; You'll[E] never let us go
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F#m] [D] [A]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm] [G7] [Ab] [Eb]
 [Cm] [G7] [Ab]
 Hoy v[Cm]engo a ofrecerme postr[Gm]ada ante t[Cm]i
@@ -36,7 +36,9 @@ Alabanzas al R[Bb]ey[Cm]
 Alabanzas al R[Ab]ey[Eb]
 Al Rey de Isra[Bb]el[Bb4][Bb]
 Emmanuel
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Ab] [Eb] [Bb] [G7]
 [Ab] [Eb] [Bb]
 Alabanzas al R[Ab]ey[Eb/G]
@@ -48,3 +50,4 @@ Alabanzas al R[Bb]ey[Cm]
 Alabanzas al R[Ab]ey[Eb]
 Al Rey de Isra[Bb]el
 Emmanu[Cm]el
+{end_of_verse}

@@ -3,13 +3,18 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: [G] -  [D/F#]-  -  /[Em7]X2/[C]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 N[G]o hay nadie [D/F#]como tu
 N[Em7]o hay nadie ig[C]ual a ti
 N[G]o hay otro [D/F#]Dios con[Em7] tanto a[C]mor
 N[G]o hay otro [D/F#]Dios como [C]tu
-{comment: VERSO}
+{end_of_chorus}
+
+{start_of_verse: Verso}
 [G]           [D/F#]          -[Em7][C]
 Tu amor permanece y tu fidelidad
 E[G]res el [D/F#]mismo de ayer
@@ -31,3 +36,4 @@ Moisés Sánchez y su Esposa
 Carlos Villaruel y su Esposa
 Orlando Rojas y su Esposa
 BARQUIBME TO EC  A RA
+{end_of_verse}

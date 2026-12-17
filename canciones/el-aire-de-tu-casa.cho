@@ -3,7 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Fm7] [C#]
 Q[Fm7]uiero respirar el aire de tu ca[C#]sa
 Disfrutar de tu f[Fm7]ragancia y llenarme de [C#]ti
@@ -27,6 +27,9 @@ Q[Fm7]uiero navigar el mar de tu mir[C#]ada
 Y saber que no habra n[Fm7]ada que me aparte de [C#]ti
 Q[Fm7]uiero caminar siguendo te los pa[C#]sos
 Y aprender en tu reg[Fm7]aso lo que esperas de [C#]mi
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Fm] [Ab] [Eb]
 [Bbm] [Ab] [Fm]
+{end_of_verse}

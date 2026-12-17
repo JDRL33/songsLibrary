@@ -3,12 +3,15 @@
 {key: C#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C#m]Tanto tiempo en la os[A]curidad
 [C#m]Tanto tiempo sin ver cl[A]aridad[B]
 Pero tú me v[E]iniste a e[A]ncontrar
 [B]A mi historia por [E]siempre c[A]ambiar
 cantamos
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Quiero ado[A]rar
 Al que me sal[E]vó
 Al que me lim[B]pió
@@ -34,3 +37,4 @@ Tu a[A]mor
 [A](SE D PITE CORO)
 Quiero adorar...
 Quiero admirar...
+{end_of_chorus}

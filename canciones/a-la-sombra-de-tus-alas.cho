@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Em] [F] [G]
 [C]Como la aurora tu ser, se ha convert[Em]ido en mi amanecer
 Si tu estas en [F]mí... hay [C]vida[G]
@@ -28,3 +28,4 @@ No teme[Am]ré, en la s[F]ombra de sus alas pe[G]rmanece[C]ré
 Te ador[F]amos er[G]es d[Am]ig - n[G]o
 Está escr[F]ito haz v[G]enci[Am] - do[G]
 ( [F]   [Dm]    [Am]  )[G][F]
+{end_of_verse}

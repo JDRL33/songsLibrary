@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb] [F] [Gm] [Eb]
 [Bb]Viene un Rey [Eb]a reinar sobre los s[Bb]uyos
 [Bb]Viene aquel qu[Eb]e mostrara su Gloria a las n[Bb]aciones
@@ -19,3 +19,4 @@ Es el hijo de Da[Bb]vid su reino no t[Eb]endrá f[Gm]in
 [Dm/A]Y   trasciende en las nacio[Gm]nes [Eb]todo ojo le ver[F]a
 [Bb]Hosan[F]na [Gm]Hosanna[Eb]
 [Bb]Hosan[F]na [Gm]al hijo de Dav[Eb]id
+{end_of_verse}

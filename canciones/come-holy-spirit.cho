@@ -3,7 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Db2] [Fm7] [Ab] [Eb4]
 [Db2]Spirit of reve[Fm7]lation
 [Ab]Come reveal to[Eb4]day
@@ -23,7 +23,9 @@ Have Your way in [Eb4]me
 [Ab]Come and puri[Eb]fy
 [Db2]Cleanse me, re[Fm7]new me
 'Til I’m [Ab]left with one de[Eb4]sire
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Bbm7] [Db2] [Fm7] [Ab]
 [Bbm7]Let Your kingdom come
 [Db2]Let Your will be done
@@ -32,3 +34,4 @@ Have Your way in [Eb4]me
 ( [Bbm7]      [Db2] )[Fm7][Eb4]
 ( [Db2]     [Fm7]  )[Ab][Eb4]
 ( [Db2]     [Fm7]  )[Ab][Eb4]
+{end_of_verse}

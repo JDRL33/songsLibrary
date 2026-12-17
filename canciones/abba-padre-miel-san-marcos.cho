@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [C]
 [Am]Me compraste c[G]on Tu sa[C]ngre
 [Am]Me escogiste, [G]me amaste[C]s
@@ -38,3 +38,4 @@ Te gl[Am]orificar[F]as en [G]mi
 [C] Yo no soy huérfano
 [Am] Yo no estoy solo
 [G] Mi Padre es mi herencia
+{end_of_verse}

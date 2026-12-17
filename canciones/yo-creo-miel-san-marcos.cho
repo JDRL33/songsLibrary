@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C](E[F]st[Am]rof[G]a 1)
 [C]Creo en ti
 [G]Creo en todo lo que haces
@@ -40,3 +40,4 @@ Tu m[F]e levantaras[G]
 Tu M[C]e levantaras
 [F]Tu Me levantaras
 [Am]Tu Me levantaras Señor[G]!
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [Bm] [G]
 [A]No puedo volve[Bm]r al pas[G]ado
 [A]Ni controla[Bm]r lo que pued[G]a venir
@@ -33,3 +33,4 @@ El Señ[A]or esta aqu[G]í
 [Bm]Ven, encuéntrame otra ve[G]z
 [D]Pues todo en mí, [A]Te anhela a ti
 [Bm]Ven, encuéntrame otra ve[G]z
+{end_of_verse}

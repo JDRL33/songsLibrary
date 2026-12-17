@@ -3,7 +3,7 @@
 {key: C#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m] [B] [F#m] [E]
 [C#m]Grita al [B]Señor
 Co[F#m]n voz de vict[C#m]oria[B][F#m]
@@ -28,5 +28,8 @@ S[C#m]er vencedor[B] en su amor
 [E]   Solo e[B]n El podemos vencer
 [C#m]   Ohh   [A]ohh
 [E]  Es inv[B]encible nuestro rey
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C#m] [B] [F#m] [E]
+{end_of_verse}

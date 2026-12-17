@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Bm] [C] [D]
 [G] [Bm] [C] [D]
 Q[G]ue ni una ni mil piedras en el camino te hagan tropezar
@@ -20,7 +20,9 @@ Cualquiera que sea la c[Em]anción
 Déjate llevar en el[Bm] salón
 Déjate [C]hacer, que trace tu camino
 É[D]l también quiere bailar c[G]ontigo
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [G] [Bm] [C] [D] [G]
 Q[G]ue, si el sufrimiento es por amor
 El d[D]olor es diferente
@@ -43,7 +45,9 @@ Cualquiera que sea la c[Em]anción
 Déjate llevar en el[Bm] salón
 Déjate h[C]acer, que trace tu camino
 É[D]l también quiere bailar c[G]ontigo
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [G] [Bm] [C] [D]
 Re[G]cuerda que somos e[D]ternos
 [C]                           ()[G][D]
@@ -63,6 +67,9 @@ Cualquiera que sea la c[Em]anción
 Déjate llevar en el [Bm]salón
 Déjate h[C]acer, que trace tu camino
 É[D]l también quiere bailar c[G]ontigo
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [G] [Bm] [C] [D]
 [G] [Bm] [C] [D] [G]
+{end_of_verse}

@@ -3,24 +3,32 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[A][B][C#m][E][A]
 Verso1
 [A]Estoy[B] aq[C#m]uí
 No tengo nada[E] más que [A]dar
 [A]Todo [B]en [C#m]mí anhela solo [E]ador[A]ar
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [A]Con manos vací[B]as ven[C#m]go
 Con el coraz[E]ón abierto
 [A]Con todo mi se[B]r yo cr[C#m]eo[E]
 Dios es a[A]mo[B]r![C#m][E][A]
 Dios es a[A]mo[B]r![C#m][E][A]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Eres to[A]do lo [B]que yo [C#m]quiero
 Por tu a[E]mor volví a [A]nacer
 Tengo t[A]odo si[B] a tí te [C#m]tengo
 Era ci[E]ego y ahora puedo[A] ver
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 [A]A t[B]us p[C#m]ies
 Mi vida vengo a[E] entrega[A]r
 S[A]olo [B]en [C#m]tí
 encuentro mi lug[E]ar, mi ho[A]gar
+{end_of_verse}

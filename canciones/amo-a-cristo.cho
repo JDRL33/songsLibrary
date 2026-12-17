@@ -3,9 +3,10 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [F] [Em] [Dm]
 [C]Amo a Cristo, [F2]amo a Cristo[C°7]
 [Am7]Él es mi Dios, mi Salvad[F2]or[F][G][Dm7][C]
 [C]Amo a Cristo, [F2]amo a Cristo[C°7]
 [Am7]Porque él me am[G]ó primero a m[C]í[G4][G]
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [D#m]Ale ale ale a[F#]le
 [G#m]Ale ale alelu[D#m]ya
 Alegrense los [B]just[C#]os
@@ -20,7 +21,9 @@ Esta en este l[D#m]ugar
 Q[B]ue la presencia del todo pod[C#]eroso esta en este[D#m] lugar
 [D#m]Ale ale ale a[F#]le
 [G#m]Ale ale alelu[D#m]ya
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [F#] [G#m] [D#m]
 Que todos griten a[G#m]leluya
 Que todos griten gloria a D[D#m]ios
@@ -33,3 +36,4 @@ Ale ale aleluya
 ( [D#m]     [Dm]    [C#])[B][A#]
 ( [D#m]     [Dm]    [C#])[B][A#]
 ( [A#]    [B] )[D#m]
+{end_of_verse}

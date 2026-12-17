@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [Em] [G] [C]
 [D]Al conoc[Em]erte  [G]  he nacido [C]otra vez
 [D]Ya no s[Em]oy igual,[G] haz cambiado m[C]i ser
@@ -19,3 +19,4 @@ Qui[G]ero cantarte por l[C]a eternidad
 [Bm]Me amaste hast[A]a morir[G]
 Por salvarme[Em], por salvarme
 [Bm]Nunca dejar[A]e de am[Em]arte[D/F#][G]
+{end_of_verse}

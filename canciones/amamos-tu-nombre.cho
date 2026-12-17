@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F]
 [C]El s[Em]eñor[G]
 [Am]Por noso[F]tros e[C]s
@@ -33,3 +33,4 @@ Ere[F]s Rey
 [C]Tus hijos decl[Em]aran hoy
 [C] Amamos tu no[F]mbre  (x4)
 [C]Jesús[G],     J[Am]esús[F]
+{end_of_verse}

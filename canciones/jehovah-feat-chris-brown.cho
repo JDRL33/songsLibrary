@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#] [C#4]
 [C#] [C#4]
 [C#] [C#4]
@@ -122,3 +122,4 @@ Bel[F#]ongs to him
 (Oh-oh-oh-oh, yes)
 [C#](Oh-[C#4]oh-oh, oh)
 ( [C#]   )[C#4]
+{end_of_verse}

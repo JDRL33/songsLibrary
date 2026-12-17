@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Gm] [F/A] [Bb]
 [Gm] [F/A] [Bb]
 Llena mi hab[Gm]itación
@@ -50,7 +50,9 @@ D[Bb]onde a solas pueda adorart[F]e
 ( [Cm7]   )[Bb/D][Eb][Gm]
 No hay  lugar que se compare
 D[Bb]onde a solas pueda adorart[F]e
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [Bb] [Dm] [Gm] [Eb]
 Derramo el perf[Bb]ume
 Sin que me importe n[F/A]ada
@@ -66,8 +68,11 @@ D[Bb]onde a solas pueda ador[F]arte
 ( [Cm7]   )[Bb/D][Eb][Gm]
 No hay  lugar que se compare
 D[Bb]onde a solas pueda ador[F]arte
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bb] [F/A] [Gm] [Eb]
 [Bb] [F/A] [Gm] [Eb]
 [Bb] [F/A] [Gm] [Eb]
 [Bb] [F/A] [Gm] [Eb]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Am] [G] [E] [G] [Am]
 [G] [Am] [G] [E] [G] [Am]
 [G] [Am] [G] [E] [G] [Am]
@@ -23,3 +23,4 @@ Hay[F] vino celestial
 Hay[G] vino celestial
 Se derra[E]ma sobre este lugar
 ( [Am]    [F] )[G]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F]
 Cuan[C]do la oscuridad me quiera ahog[F]ar
 [C]Y mi gozo intenta hoy r[F]obar
@@ -29,3 +29,4 @@ Estoy f[G]irme en tu gran a[Am]mor
 [F]Firme de tu mano [C]voy
 Estoy f[G]irme en tu gran a[Am]mor
 Mi roca et[F]erna, mi roca et[C]erna
+{end_of_verse}

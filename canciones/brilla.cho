@@ -3,12 +3,15 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[G][Am7][C][G]
 Este [G]invierno se extendió mas de la cu[Am7]enta
 Hace t[C]iempo que no ve la primavera[G]
 Hace[G] mucho que no brilla el sol con[Am7] fuerza
 Se n[C]ublo mi corazón sin darme cuent[G]a
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Am7]Y añoro la mañana cundo el s[Em]ol saldra cuando brillara[D][C]
 Br[G]illa desde[C] el cielo luz de vida brilla[G]
 [Am7]Ven a desacer la escarcha
@@ -20,3 +23,4 @@ este frió abrazador[C]
 Duele el aire[C] al respirar sin tu presencia[G]
 [G]Ya mi aceite se acabo sin darme cuen[Am7]ta[G]
 y mi la[C]mpara se apaga en la torme[G]nta.
+{end_of_chorus}

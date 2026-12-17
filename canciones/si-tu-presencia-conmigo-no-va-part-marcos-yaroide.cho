@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm7] [F] [C] [G]
 [Dm7] [F] [C] [G]
 [F] [Dm7] [C/G] [G]
@@ -28,7 +28,9 @@ No quiero lleg[C]ar, no v[G/B]oy a lleg[Am7]ar
 Si tu pres[Dm7]encia conmigo no va
 Yo no v[F]oy a ningún lugar
 No quiero lleg[C]ar, no v[G/B]oy a lleg[Am7]ar
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [Dm7] [F] [C] [G]
 [Dm7] [F] [C] [G]
 Y no me v[Dm7]oy hasta que suc[F]eda
@@ -64,3 +66,4 @@ No quiero lleg[C]ar, no v[G/B]oy a lleg[Am7]ar
 Si tu pres[Dm7]encia conmigo no va
 Yo no v[F]oy a ningún lugar
 No quiero lleg[C]ar[G/B][Am7]
+{end_of_verse}

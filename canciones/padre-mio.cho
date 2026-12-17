@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C]
 [C]Me deleitaré en tu cuidado Dios
 [F]De mis sueños Eres guardador
@@ -31,3 +31,4 @@ Oh ale[C]luya Hosana al [F]rey
 Amable redent[Am]or siempre te adorar[G]é
 [Dm]Abba [G]padre mí[C]o
 [Dm]Abba pa[G]dre mí[C]o
+{end_of_verse}

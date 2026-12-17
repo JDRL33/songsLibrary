@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm] [C] [F] [Gm] [Bb]
 El velo se ras[Dm]gó
 Todo está l[C]isto para [F]ti
@@ -15,8 +15,11 @@ Ven que quiero m[F]ás
 Ven que quiero m[C]ás
 [Dm]Que la tierra se estremezca
 Q[C]ue tú gloria en mi descienda, [Gm]Kadosh, [Bb]Kadosh
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [Dm] [C] [F] [Gm] [Bb]
 V[Dm]engo a tu lugar secreto
 [Bb]Has lo que quieras hacer
 [C] Me rindo ante tus pies[Gm], dame de [Am]tu poder
+{end_of_bridge}

@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G]Vengo a T[Em]i, gia-me[C]
 Santif[D]ica-me en T[G]i
 Yo qiero[Em] andar
@@ -18,7 +19,9 @@ Solo a[D] Ti
 [Am]Sana nue[G]stra Tier[D]ra
 [Eb]  Escucha[F] hoy mi ora[G]ción
 [Eb]  A Ti lev[F]anto mi cla[D]mor
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [C] [D] [Em] [D]
 [G]Quiero humillarme, [Em]buscar tu rostro
 [C]Hoy me arrepiento,[Am] delante de [D]Ti
@@ -27,3 +30,4 @@ Solo a[D] Ti
 [Am]Sana nue[G]stra Tier[D]ra
 [Am]Sana nue[G]stra Tier[D]ra
 ... Con tu am[G]or
+{end_of_verse}

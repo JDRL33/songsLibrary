@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [C] [G] [Dm] [F] [Am] [G] [Dm]
 [Am]Alabamos con panderos
 [C]Alabamos con salterio
@@ -24,3 +24,4 @@
 [C]Te[C4] Alab[C]a-[G]mos Dios
 [Dm]Te [F]Al[Am]aba[G]mos Dios
 Puente hablado: Am C G Dm x4
+{end_of_verse}

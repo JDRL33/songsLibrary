@@ -3,46 +3,59 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G]                           [D]-  -[Em][C]
 Puedo ver el destello del al-ba
 Los colores de paz
 [G]                            [D]-  -[Em][C]
 Puedo oír la canción de victo-ria
 Jesucristo ganó
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [Em]  No es con mis fuerzas
 [D]              [Bm]-[C]
 Es con tu espí-ri-tu que venceré
 [Em]  Aunque no entienda
 [D] Mi fuerza e[Bm]res [C]Tú
 Declararé
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Yo [C]sé, la vict[Em]oria tenemos y[D]a
 Yo [C]sé, la bat[Em]alla ganada es[D]tá
 Si [C]tú ya venc[Em]iste no teme[D]ré
 Yo cant[Bm]aré
 Así ser[C]á, [Em]  así se[D]rá
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 [G]                             [D]-  -[Em][C]
 Puedo ver las banderas del mun-do
 Todos vuelven a ti
 [G]                         [D]-  -[Em][C]
 Puedo oír el sonido de glo-ria
 Jesucristo ganó
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [Em]  No es con mis fuerzas
 [D]              [Bm]-[C]
 Es con tu espí-ri-tu que venceré
 [Em]  Aunque no entienda
 [D] Mi fuerza e[Bm]res [C]Tú
 Declararé
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Yo [C]sé, la vict[Em]oria tenemos y[D]a
 Yo [C]sé, la bat[Em]alla ganada es[D]tá
 Si [C]tú ya venc[Em]iste no teme[D]ré
 Yo cant[Bm]aré
 Así ser[C]á, [Em]  así se[D]rá
-{comment: Puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 Aún en bat[C]allas Tu nunca me f[Em]allas
 Así se[D]rá, así s[Bm]erá
 En medio del v[C]alle, de sombra y de m[Em]uerte
@@ -51,19 +64,26 @@ Aún en bat[C]allas Tu nunca me f[Em]allas
 Así se[D]rá, así s[Bm]erá
 En medio del v[C]alle, de sombra y de m[Em]uerte
 Yo canta[D]ré, yo canta[D]ré
-{comment: Interludio}
+{end_of_bridge}
+
+{start_of_verse: Interludio}
 Vict[G]oria, o[C]h
 Vict[G]oria, o[D]h
 Vict[Em]oria, o[C]h
 Victo[G]ria, o[D]h
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 [G]   -[C]
 [G]   -[D]
 [Em]  -[C]
 [G]   -[D]
-{comment: Outro}
+{end_of_verse}
+
+{start_of_verse: Final}
 Vict[G]oria, o[C]h
 Vict[G]oria, o[D]h
 Vict[Em]oria, o[C]h
 Victo[G]ria, o[D]h
 Am[C]én
+{end_of_verse}

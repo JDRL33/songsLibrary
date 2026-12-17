@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Bm] [Em] [D]
 Nuestro Di[C]os, santo es
 Cielo y ti[D]erra adórenle
@@ -18,12 +18,16 @@ Cielo y ti[D]erra adórenle
 Toda g[Em]loria es para él
 Ahora y s[Bm]iempre, por siempre, amén
 C  Bm  Em  D
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 Él es Jir[C]eh, él es mi rey
 Él es Shadd[D]ai, mi padre también
 Yo sé quién es [Em]él, yo sé quién es él
 Señor de señ[Bm]ores, su nombre es Yahweh
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [C] [Bm] [Em] [D]
 Nuestro Di[C]os, santo es
 Cielo y ti[D]erra adórenle
@@ -33,3 +37,4 @@ Ahora y s[Bm]iempre, por siempre, amén
 Él es Shadd[D]ai, mi padre también
 Yo sé quién es [Em]él, yo sé quién es él
 Señor de señ[Bm]ores, su nombre es Yahweh
+{end_of_verse}

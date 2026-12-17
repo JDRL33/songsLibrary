@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G] [Am] [F]
 [C] [G] [Am] [F]
 Tómame [C]como un sa[Dm]crificio vivo
@@ -35,3 +35,4 @@ Toma toda mi vi[Am]da
 Toma toda mi vi[F]da
 [C]To[G]ma[Am] toda mi vida
 Toma toda mi vida
+{end_of_verse}

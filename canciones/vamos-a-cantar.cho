@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Vamos [E5]a cantar
 Con la música del cielo
 Vamos [C#5]a cantar
@@ -10,7 +11,9 @@ Alegres porque escuchas
 Cuando c[B5]antamos
 [A5]             ([E5]Riff 1)
 Para exaltar tu nombre
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [E5]
 [E5]   Amamos todo de Ti
 Cielo y tierra Te adoran
@@ -48,7 +51,9 @@ Vamos [C#m7]a cantar
 Alegres porque escuchas cuando
 [B5]           [A5]           (Ri[E5]ff 1)
 Cantamos para exaltar tu nombre
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [D6(9)] [A9] [E5]
 Vamos [E5]a cantar
 Con la música del cielo
@@ -60,3 +65,4 @@ Con la música del cielo
 Vamos [C#m7]a cantar
 Alegres porque escuchas cuando
 C[B5]antamos par[A5]a exaltar tu n[E5]ombre
+{end_of_verse}

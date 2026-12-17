@@ -3,8 +3,11 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro(solo piano): Em  D  A
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [Em]  Vengo ante ti[D]
 Sin aparent[A]ar
 Me puedes ver
@@ -34,7 +37,9 @@ Todo en mí[D]  Depende de t[A]i
 Consolador
 Ven y toma tu lugar
 Instrumental:[Em][G][D][A]
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Espíritu, v[Em]en
 [G] Espíritu, v[D]en
 A este luga[A]r
@@ -51,3 +56,4 @@ Tienes mi cora[D]zón[D/F#]
 Trae libert[Em]ad
 [G] Trae libert[D]ad
 A este lug[A]ar
+{end_of_bridge}

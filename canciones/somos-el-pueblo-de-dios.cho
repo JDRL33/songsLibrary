@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [C] [G] [C]
 [G] [C] [G] [C]
 Somos el pueblo de Di[G]os
@@ -24,7 +24,9 @@ Y su amor nos imp[C]ulsa[F][C]
 No nos podemos call[Em7]ar
 Anunciaremos al m[D]undo[D4][D][D2]
 [C]  De su amor y verd[G]ad
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [C] [G]
 S[Eb]omos el pueblo de Di[Ab]os
 Somos un pueblo especi[Fm7]al
@@ -44,7 +46,9 @@ Y su amor nos imp[Db]ulsa[Gb][Db]
 No nos podemos call[Fm]ar
 Anunciaremos al m[Eb]undo
 [Db]   De su amor y verd[Ab]ad
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [Eb] [Ab]
 S[E]omos el pueblo de Di[A]os
 Somos un pueblo especi[F#m7]al
@@ -73,3 +77,4 @@ No nos podemos call[F#m]ar
 Anunciaremos al m[E]undo
 [D]  De su amor y verd[A]ad
 [D]  De su amor y verd[A]ad[Bm][A]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am]Estrofa 1:[G][F]
 [Am]Ten m[G]ise[F]ricordia [Am]de [G]este [F]corazón,
 [Am]por favor v[G]en a mi [F]casa,
@@ -11,9 +11,13 @@
 [Am]En me[G]dio de tin[F]ieblas, [Am]   respla[G]ndeces [F]en mi.
 [Am]Tu prese[G]ncia es mi espe[F]ranza,
 [Am]es mi sal[G]vación[F]
-{comment: Pre-coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [Am]Conf[G]ió en[F] ti (x2)
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Tu Espí[C]ritu sopla vida en mi int[Am]erior,
 me da fuerzas cuando débil [G]soy, resucita mi cora[F]zón
 Con tu v[C]oz, Tu despiertas lo que s[Am]oy,
@@ -27,3 +31,4 @@ Puente;
 T[C]u amor resuci[Dm]tó [Am]lo que estaba muerto,
 h[C]oy puedo escuch[Dm]ar, [Am]todo lo haces nuevo.
 Espíritu de Di[F]os, somos uno contigo
+{end_of_chorus}

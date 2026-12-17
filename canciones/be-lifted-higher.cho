@@ -3,6 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro 1: [Bb]       [Bb]       [Bb]   (2x)[Bb]
 Intro 2:[Gm7][Eb][Bb][Bb]
 [Bb]As Your people we won't be silent
@@ -35,6 +36,9 @@ Now we sing because our vic'try has been won
 [Gm]When You died and came to life the w[F]ork was d[Eb]one
 Now there's nothing that can keep us from this l[Gm]ove
 Your name be lifted higher, [F]Your name be lifted higher
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 Be [Gm]lifted[Eb] high[Bb]er[F]
 Be lifted [Gm]higher[Eb][Bb]
+{end_of_verse}

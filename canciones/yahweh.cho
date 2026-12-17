@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Am] [Em] [F]
 [Am]Grande es [C]nuestro [F]Dios y Rey
 [Am]Crea[C]dor de [F]todo es Él
@@ -28,5 +28,8 @@ Por [Am]siempre [C]reina[F]rá el Señor
 [C]Rey de gloria, [Am]Poderoso
 [Em]Yahweh, oh [F]Yahweh
 ( [C]  [Am]  )[Em][F]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C]
+{end_of_verse}

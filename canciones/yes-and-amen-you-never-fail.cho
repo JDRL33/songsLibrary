@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E]
 [E]Faithful, forever You are faithful
 [E]Generations si[A]ng Your praise
@@ -32,7 +32,9 @@ I'll [B4]see it with my own [A]eyes
 I stand on Your promise[E]s
 Yes and am[B]en
 Yes and ame[A7M]n
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A7M] [E] [B]
 [A7M] [E] [B]
 [A7M] I'm standing on Your [E]promise
@@ -40,3 +42,4 @@ My God, You [B4]never fail, You never fail
 [A7M] You'll finish what You [E]started
 My God, You [B4]never fail, You never fail
 ( [A7M]     [E])[B]
+{end_of_verse}

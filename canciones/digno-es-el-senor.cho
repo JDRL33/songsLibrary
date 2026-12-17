@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [D6] [E/D] [C#m7]
 [D] [D6] [E/D] [C#m7]
 Gracias por la cr[D]uz
@@ -69,7 +69,9 @@ En la cruz,[A/C#]     muri[D]ó
 Digno es [D/C#]el Señ[Bm7]or[A/C#][D]
 Digno es [D/C#]el Señ[Bm7]or[A/C#][E]
 Digno es el Señ[A9]or
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Bm7] [A/C#] [D]
 [Bm7] [A/C#] [D]
 [Bm7] [A/C#] [D]
@@ -97,3 +99,4 @@ En la cruz,[A/C#]     muri[D]ó
 Digno es [D/C#]el Señ[Bm7]or[A/C#][D]
 Digno es [D/C#]el Señ[Bm7]or[A/C#][E]
 Digno es el Señ[A9]or
+{end_of_verse}

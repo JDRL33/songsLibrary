@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [Ebm7] [C#] [Abm7] [B] [Ebm7] [C#] [Abm7]
 [Ebm7]Es mi de[C#]licia estar en tu c[Abm7]asa[B]
 [Ebm7]Encuentro ref[C#]ugio bajo tus [Abm7]alas
@@ -17,7 +17,9 @@ Te[B] busco, hoy[F#] ruego[C#], permanecer t[Abm7]oda mi vida aquí
 Tu [C#]Gloria, tu [B]Gloria
 An[B]helo, de[F#]seo, me[C#] muero, [Ebm7]por est[C#]ar contigo
 Te[B] busco, hoy[F#] ruego[C#], permanecer t[Abm7]oda mi[B] vida aquí
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 [B] [Ebm7] [B] [F#]
 [B] [Ebm7] [B] [C#]
 Dic[B]hoso el que tiene e[F#]n ti su Fort[C#]aleza[Ebm7]
@@ -25,3 +27,4 @@ En [B]medio de la aflicci[F#]ón renuevas sus f[C#]uerzas[Abm7]
 En ti
 An[B]helo, de[F#]seo, me[C#] muero, [Ebm7]por est[C#]ar contigo
 Te[B] busco, hoy[F#] ruego[C#], permanecer t[B]oda mi vida aquí
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm] [Ab] [Bb]
 [Cm] [Ab] [Bb]
 (Piano)[Cm][Ab][Bb]
@@ -20,7 +20,9 @@ Caer[Cm]án
 Los muros caerán
 Los m[Ab]uros caerán
 Con gritos de j[Bb]úbilo[Gm]
-{comment: Interlúdio 1}
+{end_of_verse}
+
+{start_of_verse: Interludio 1}
 [Cm] [Ab] [Bb] [Cm]
 Parte 1 de 2
 C[Cm]uando yo danzo
@@ -37,7 +39,9 @@ Los muros caerán
 Los m[Ab]uros caerán
 Con gritos de j[Bb]úbilo[Gm]
 Caer[Cm]án
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [Cm]
 Caen los m[Cm]uros,[Bb]   caen los m[Cm]uros[Bb]
 Caen los m[Cm]uros,[Bb]   caen los m[Cm]uros[Bb]
@@ -59,6 +63,9 @@ Los muros caerán
 Los m[Ab]uros caerán
 Con gritos de j[Bb]úbilo[Gm]
 Caer[Cm]án
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Cm] [Bb] [Ab] [Cm]
 Parte 1 de 2
+{end_of_verse}

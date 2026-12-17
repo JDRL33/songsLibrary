@@ -3,6 +3,7 @@
 {key: Db}
 {time: 4/4}
 
+{start_of_verse: Intro}
 intro:[G#][Fm7][D#][A#m7]
 [G#]Tu, que mides las galaxias con tu [Fm7]palmo
 Que pesas en balanzas los col[D#]lados
@@ -27,6 +28,9 @@ Perdon y una abun[C#]dante [G#]vida
 para entrar al puente: G#-D#/G-Fm
 Te [F#]doy [G#]devocion
 [Fm]Mi a[F#]mor, [G#]mi cancion
-{comment: final}
+{end_of_verse}
+
+{start_of_verse: Final}
 Desde antes [D#m]de vivir[C#]
 Me amabas [G#]tanto a mi
+{end_of_verse}

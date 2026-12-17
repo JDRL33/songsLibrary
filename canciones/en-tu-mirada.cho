@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [E] [G#m] [E]
 [B]Aquí es[E]toy conte[G#m]mplando que [E]sería sin tu amor
 [B]Nada [E]más que un [G#m]vacío se[E]ntiría sin ti
@@ -38,3 +38,4 @@ En tu mir[E]ada encuentr[F#]o todo lo que [E]he buscado
 Y [B]mas
 ( [B]   [E]   [G#m] )[E]
 ( [B]   [E]   [G#m]   )[F#][B]
+{end_of_verse}

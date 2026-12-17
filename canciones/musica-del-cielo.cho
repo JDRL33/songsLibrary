@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E5] [B/E]
 Vamos[E5] a cant[B/E]ar
 Con la m[E5]úsica del c[B/E]ielo
@@ -40,3 +40,4 @@ Cuando c[B2]antamos [A2]para exaltar
 Vamos [E5]a cant[B/E]ar con la [E5]música del c[B/E]ielo
 Vamos a[C#m] cantar alegres porque escuchas
 Cuando c[B2]antamos [A2]para exaltar[E5] tu nombre[B/E]
+{end_of_verse}

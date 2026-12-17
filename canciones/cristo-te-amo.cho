@@ -3,13 +3,16 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [F] [G] [Am]
 [F] [Am] [G]
 Me cauti[F]vas[G]te [Am]Dios
 Con tu [F]dul[Am]ce a[G]mor
 Te escu[F]ché [G]de[Am]cir
 Me amas [F]co[Am]mo [G]soy
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Vengo a [F]Ti
 Sin [G]nada que escon[Am]der
 [C]Mi cora[F]zón [Am]arde por [G]Ti
@@ -23,7 +26,9 @@ Solos [F]Tú [G]y [Am]yo
 En la in[F]ti[Am]mi - [G]dad
 Como [F]ex[G]pre[Am]sar
 Toda mi [F]gra[Am]ti - [G]tud
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Vengo a [F]Ti
 Sin [G]nada que escon[Am]der
 [C]Mi cora[F]zón [Am]arde por [G]Ti
@@ -40,3 +45,4 @@ Cristo te [C]amo, cuánto te amo
 Más que el aire que res[Am]piro
 Yo a [F]Ti te nece[C]sito[G]
 [F]
+{end_of_verse}

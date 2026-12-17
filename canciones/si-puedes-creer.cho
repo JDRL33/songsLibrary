@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [D] [C]
 [G/B] [A]
 Si puedes cr[D]eer,  las mo[G/D]tañas[C/E]   se[D/F#]   mov[G]erán[C][G]
@@ -15,3 +15,4 @@ Su amor sentir[A]ás su po[D/F#]der tocar[Em]as[D/F#][G]
 Si pu[A]edes cre[D]er [G]   [D]  de[G/D] moni[C/E]os  h[D/F#]uirán[G][C][G]
 Cadenas caer[A]án ten[D/F#]drás liberta[Em]d[D/F#][G]
 Puedes cre[Bm]er, [A]  puedes cre[Em]er, [D/F#]      [G]  puedes cre[C]er[G/B][A]
+{end_of_verse}

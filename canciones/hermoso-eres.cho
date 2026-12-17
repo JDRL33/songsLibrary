@@ -3,8 +3,11 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 .  [A]   [D].[E][A][D][E][F#][A][D]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [A/C#] [Bm7] [D] [E4]
 [A]En mi cora[D]zón hay una can[E]ción[D/E]
 [A]Que dem[D]uestra mi pa[E]sión
@@ -14,3 +17,4 @@
 [A]Hermo[C#m7]so eres t[D9]ú amado [E]mío
 [Bm7]Tú eres l[Bm9]a fuente de mi[E] vida[E4][E]
 [Bm7]Y el anh[A/C#]elo de m[D]i coraz[E4]ón[E]
+{end_of_verse}

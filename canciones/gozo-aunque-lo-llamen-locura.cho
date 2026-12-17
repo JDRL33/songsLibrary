@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [C4] [C] [C4]
 [C] [C4] [C] [C4]
 Tengo g[C]ozo en el día
@@ -73,3 +73,4 @@ Me [F]goza[C]ré
 [Bb]Gozo, gozo en mi corazón
 [F]Gozo, gozo en mi corazón Ale[C]luya
 [C]X
+{end_of_verse}

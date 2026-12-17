@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Ima[E]gina un lug[B]ar
 Ima[F#]gina una [G#m]casa
 Un es[E]pacio se[B]guro
@@ -47,7 +48,9 @@ Si teng[F#/A#]o la   [G#m]fe y la certeza
 Ve[E]ré tu pro[B]mesa
 El [C#m7(5-)/G]cielo y la tie[G#m]rra
 Juntos ador[E]ando sin f[B]in
-{comment: Riff}
+{end_of_verse}
+
+{start_of_verse: Riff}
 [B]
 Jes[B]ús el centro de todo
 Jesús es la razón
@@ -69,3 +72,4 @@ El [C#m7(5-)/G]cielo y la tie[G#m]rra
 Juntos ador[E]ando sin f[B]in
 El [C#m7(5-)/G]cielo y la tie[G#m]rra
 Juntos ador[E]ando sin f[B]in
+{end_of_verse}

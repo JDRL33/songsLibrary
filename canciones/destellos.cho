@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F5] [C]
 [C]Hemos escuchado
 Nuestros padres han contado
@@ -67,3 +67,4 @@ Nuestra fu[F]erza eres tú
 No dudar[G]emos, lo sabemos
 En tu nombre cantaremos
 Toda gl[F]oria a ti, Jesús[C]
+{end_of_verse}

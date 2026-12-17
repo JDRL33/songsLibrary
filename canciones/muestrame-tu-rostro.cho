@@ -3,15 +3,18 @@
 {key: F#}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 V[G#m]ERSO[B][D#m][C#]
 [D#m7]Me presentaré como un [C#/F]sacrifico[F#m7] vivo
 [G#m7]Santo y agrad[D#m7]able [C#]a Ti
 [D#m7]Transforma hoy mi cor[C#/F]azón[F#]
 Para v[G#m7]er tu volun[D#m7]tad[C#]
 [F#/A#]Agradable y perfe[B]cta[C#sus4][C#]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Muéstram[B]e tu rostro, en ti encuentro vi[F#]da
 Favor y ale[D#m7]gría, la fuente de [C#]todo
 Rey de m[B]ajestad, de toda au[F#]toridad
 Toda la ti[D#m7]erra clama por tu[C#sus4] gloria
+{end_of_chorus}

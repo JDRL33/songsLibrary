@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [A] [E] [F#m]
 [D]Calmas toda [F#m]tempesta[E]d
 [D]Alumbras mi os[F#m]curida[E]d
@@ -21,3 +21,4 @@ Hay vic[A]toria [E]en el nombre de C[D]risto
 [D]No es con f[A]uerza ni po[E]der
 Es con su Santo [A/C#]Espíri[D]tu
 No es por v[A]ista es por [E]fe
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [A] [F#m7] [A]
 [E]  Tú conoces mi clamor
 [A]  Cada herida que guard[F#m7]ó en mi coraz[A]ón
@@ -68,9 +68,12 @@ Quien seca mis l[C#m7]ágrima[B9/D#]s
 Estoy convenc[E]ido que estás a mi l[C#m7]ado
 Tú siempre me abr[A]azas[E/G#]
 Nunca me has fall[A/C#]ado[B]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [A7M] [F#m7] [E] [A]
 [E/G#] [F#m7] [E] [B]
 [A] [E/G#] [F#m7] [E]
 [B] [A] [E/G#] [F#m7]
 [E] [B] [A] [B/D#] [A]
+{end_of_verse}

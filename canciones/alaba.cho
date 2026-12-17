@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 Di[E]os no rechaza oración, oraciones alime[A]nto
 Nu[F#]nca vi un justo sin res[B]puesta o quedar en sufr[E]imiento
 Ba[E]sta solamente esperar lo que Dios ira ha[A]cer
@@ -24,3 +24,4 @@ Di[E]os trabaja para los que confían
 Ca[C#m]mina contigo de noche y de día (nunca te dejara)
 Lev[A]anta tus manos tu victoria llego
 Comie[B]nza a cantar y
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [A/F#]
 Y [E]es una aventura conoc[G#7]erte
 Caminar y obedece[A]rte, y vivir por t[E]i
@@ -36,3 +36,4 @@ Que l[C#m7]leva a lo imposible si t[A]u conmigo vas
 C[C#m]amino sobre el[B] agua, si t[A]u conmigo va[E]s
 No h[C#m7]ay nada impos[B]ible si [A/F#]tu, si solo tu[Am]
 Si tu conmigo vas[E]
+{end_of_verse}

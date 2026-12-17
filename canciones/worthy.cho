@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm] [Eb] [Ab] [Bb] [Cm] [Eb] [Ab] [Bb]
 [Eb]  It was my cr[Bbsus]oss You bor[Bb]e
 So I could l[Eb/G]ive in the fr[Ab]eedom y[Eb/Bb]ou died  f[Bb]or
@@ -45,3 +45,4 @@ You [Cm]alone deserve our praise
 You're the name ab[Bb]ove all n[Eb/G]ames
 ( [Fm]    [Cm]     [Cm/Eb]       [Bb]  )[Fm][Cm][Cm/Eb][Bb][Eb/G]
 ( [Bb]   )[Ab]
+{end_of_verse}

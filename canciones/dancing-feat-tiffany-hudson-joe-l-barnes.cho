@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [A/C#] [Bm7] [G]
 [D]When You walked across the room
 [A/C#]And asked me to dance with You
@@ -76,3 +76,4 @@ Even if the sun [D]drops out of the sky
 [G7M]No, I won't stop dancing
 [Bm7]To the right, to the left, when You step, I step
 [G7M]I won't stop dancing
+{end_of_verse}

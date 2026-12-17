@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A/C#] [D] [A/C#] [D]
 Parte 1 de 3
 Qu[A/C#]ien podr[D]á separarme de t[Em]i  D[D]ios
@@ -43,7 +43,9 @@ Borras mi pas[G]ado
 Ya no hay trist[Bm]eza
 Tú [F#m]eres mi gozo D[G]ios
 Tú [Em]eres mi goz[Bm]o, Dios
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A/C#] [G] [Bm]
 Levanta tus m[F#m]anos,[G] mu[D]eve tus pies
 Da vueltas y vueltas, grita amén
@@ -79,3 +81,4 @@ Borras mi pas[G]ado
 Ya no hay trist[Bm]eza
 Tú [F#m]eres mi gozo D[G]ios
 Tú [Em]eres mi gozo, Dios[D]
+{end_of_verse}

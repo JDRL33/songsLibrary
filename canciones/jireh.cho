@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm] [Bb4] [Ab] [Eb5]
 [Cm7]I’ll never be[Bb4] more loved[Ab] than I[Eb] am right now
 Wasn’t hold[Cm7]ing Y[Bb4]ou up  so there’s nothing I
@@ -31,7 +31,9 @@ It’s [Ab]all a[Eb/G]bout
 [Bb]Stay by[Cm7] my side wh[Ab7M]en the s[Eb/G]un goes down
 [Cm7]Don’t wan[Bb]na forget [Fm7]how I feel [Eb]right now
 2
-{comment: Estribillo}
+{end_of_verse}
+
+{start_of_chorus: Estribillo}
 [Bb]Jire[Cm7]h You are [Ab7M]enoug[Eb/G]h
 [Bb]Jire[Cm7]h You are [Ab7M]enoug[Eb/G]h
 [Bb]I will be c[Cm7]ontent in e[Fm7]very circ[Eb]umstance
@@ -52,7 +54,9 @@ An[Fm7]d that is[Eb] enough
 [Bb]So I a[Cm]m enough
 [Ab]You ar[Eb/G]e enough
 2
-{comment: Estribillo}
+{end_of_chorus}
+
+{start_of_chorus: Estribillo}
 [Bb]Jire[Cm7]h You are e[Ab7M]nough[Eb/G]
 [Bb]Jire[Cm7]h You are e[Ab7M]nough[Eb/G]
 [Bb]I will be c[Cm7]ontent in e[Fm7]very circ[Eb]umstance
@@ -71,8 +75,11 @@ It’s more tha[Ab7M]n enou[Eb/G]gh
 It’s more th[Bb]an e[Cm7]nough
 It’s more th[Ab]an e[Eb/G]nough
 2
-{comment: Estribillo}
+{end_of_chorus}
+
+{start_of_chorus: Estribillo}
 [Bb]Jire[Cm7]h You are e[Ab]noug[Eb/G]h
 [Bb]Jire[Cm7]h You are e[Ab]noug[Eb/G]h
 [Bb]I will be c[Cm7]ontent in[Fm7] every circ[Eb]umstance
 [Bb]Jire[Cm7]h You are [Ab]enou[Eb/G]gh
+{end_of_chorus}

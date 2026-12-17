@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [Db] [Db4] [Db] [Db4]
 Al[Db]gunos dirán que es lo[Db]cura
 Mi[Bbm7] forma de a Dios exa[Bbm7]ltar
@@ -125,3 +125,4 @@ El que [Db4]me salvó
 Camin[Gb2]ando estoy
 [Bbm7]Esa es la razón
 [Ab]Esa es la [Gb]razón
+{end_of_verse}

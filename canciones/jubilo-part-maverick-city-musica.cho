@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [Em7] [D/F#] [G7M]
 [D] [Em7] [D/F#] [G7M]
 Est[D]e es el sonido de fi[Em7]esta
@@ -30,16 +30,23 @@ Hay júbi[Bm7]lo[G7M][D][Em7]
 V[D]en, ven, ven, dé[Em7]jate amar
 [Bm7]Ven, ven, ven, [G7M]este es tu hogar
 [D]Es tiempo de cele[Em7]brar
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [Bm7] [G] [D] [Em7]
 Hay j[D]úbilo y[Em7] danza Hay [D/F#]libertad en tu[G7M] casa
 C[D]elebración y ale[Em7]gría Pues ho[D/F#]y es un nuevo d[G7M]ía
 Hay júb[D]ilo
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [D] [Em7] [D/F#] [G7M]
 [D]Hay júbilo
 ( [D]   [Em7]    )[D/F#][G7M]
 [Bm7]Hay júbilo
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G] [D] [Bm] [G] [Em7]
 [D] [Em7] [D] [G]
+{end_of_verse}

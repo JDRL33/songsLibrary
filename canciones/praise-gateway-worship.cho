@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [G] [C9] [D9]
 Parte 1 de 2
 I’ll p[G]raise in the valley
@@ -65,3 +65,4 @@ My God[C] is alive
 H[G]ow could I keep it [D]inside
 [Em]Prais[C]e the [G]Lord
 Oh my [D]soul
+{end_of_verse}

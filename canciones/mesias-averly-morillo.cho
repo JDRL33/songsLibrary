@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [C#] [F#/A#] [D#m]
 [B] [C#] [F#/A#] [B]
 M[B]i templo
@@ -52,3 +52,4 @@ Todo ante [C#]Él se humillará
 La creaci[D#m]ón pidiendo está
 Que entre el [F#]Rey
 Que entre el [F#]Rey
+{end_of_verse}

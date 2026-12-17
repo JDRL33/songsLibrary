@@ -3,8 +3,11 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A] |  [B]|  |[C#m]  |[G#m]
-{comment: VERSO 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [A]   Inseparables
 [B]   En gracia tú me [C#m]ves
 Me rescataste[G#m]
@@ -28,9 +31,13 @@ CORO 1
 [B]   Encontre la vida en ti
 [C#m]    Eres todo lo que pido
 O[E]h oh oh oh, oh oh oh oh.
-{comment: INTERLUDIO}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A] |  [B]|  |[C#m]  |[G#m]
-{comment: VERSO 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [A]   Incomparable
 [B]   Lo que en ti hall[C#m]é
 Revives tod[G#m]o
@@ -46,3 +53,4 @@ CORO 2
 [C#m]    Eres todo lo que pido
 O[G#m]h oh oh oh, oh oh oh oh.
 - CORO 1 -
+{end_of_verse}

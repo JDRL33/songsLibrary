@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [D]El Angel Gabriel fue en[A]viado por Dios
 algo [F#m]grande estaba [E]por suceder
 a [D]una mujer llamad[A]a María
@@ -11,7 +12,9 @@ a [D]una mujer llamad[A]a María
 [E]gracia haz hallado an[A]te Dios
 [E]   un hijo dar[D]ás a luz
 [G]lo llamarás Jesú[E]s. (arreglo)
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Será g[D]ran-[A]de Hijo [E]del A[F#m]ltímo
 y r[D]eina-[A]rá para s[E]iempre
 el Se[D]ñor [A]Dios le dar[E]á el [F#m]Trono
@@ -24,7 +27,10 @@ hágasé en mi tu voluntad.
 El ángel le dijo
 su Espíritu está sobre ti
 y el fruto que llevas Santo será
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [G]   Admi[D]rable, [F]    Conse[C]jero
 [Bb]Prínc[G]ipe de P[E]az.
 [A] [E] [F#m] [G] [D] [E]
+{end_of_chorus}

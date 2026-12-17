@@ -3,6 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Parte 1 de 4
 [G]At the feet of Jesus my world [Em]changed, Everything is brighter
 [C7M]I see a picture of what I can b[G]e
@@ -14,7 +15,9 @@ If I c[Em]limb to the he[D/F#]ights, You'll be[G] there
 If I m[G/B]ake my bed in [C7M]Hell, You'll lead me home
 Solo:[Em][D/F#][G][Em][D/F#][G]
 (Entrada da Bateria)
-{comment: SEGUNDA PARTE}
+{end_of_verse}
+
+{start_of_verse: Segunda Parte}
 [G]Before the earth existed You kne[Em]w me, You called me to be holy
 [C7M]I will praise You for the way I'm[G] made
 Parte 1 de 2
@@ -33,3 +36,4 @@ Lead me in the way of Your c[G]ross
 You [Em]search me and [D/F#]know all my h[G]eart
 If I c[Em]limb to the h[D/F#]eights, You'll be[G] there
 If I m[G/B]ake my bed in [C7M]Hell, You'll [D/F#]lead me h[Em]ome
+{end_of_verse}

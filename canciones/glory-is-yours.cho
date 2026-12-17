@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Em7] [C9] [G] [Em7] [C9]
 [G]Blessing, honor, strength and power
 [Em7]Yours alone now and forever
@@ -60,3 +60,4 @@ The g[C9]lory is Yours
 T[D11/F#]here will n[G]ever be anyone or anything like you
 [E/G#]There[A] will never be anyone, anything like You
 [E/G#]There[A] will never be anyone, anything like You
+{end_of_verse}

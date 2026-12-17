@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#] [C#] [D#m]
 [F#]No hay na[C#]die m[D#m]as     q[F#]ue ocupe [C#]tu lug[D#m]ar
 Bu[F#]sque y n[C#]o encon[D#m]tré     [G#m]alguien como tu,[F#] no halle[C#]
@@ -17,7 +17,10 @@ No hay un lug[D#m]ar que pueda esta[B]r si tu no est[C#]as
 Es que tu am[D#m]or es el moto[B]r que le da vid[F#]a a este coraz[C#]ón
 Pues eres tu [G#m]la  razón [B]de mi existi[C#]r
 Tu eres todo para m[F#]i[C#][D#m]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [D#m] [B] [C#]
 [D#m] [B] [C#]
 [D#m] [B] [C#] [D#m]
+{end_of_verse}

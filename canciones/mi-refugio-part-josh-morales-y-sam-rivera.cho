@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G4] [G]
 [C/E] [G4] [G]
 Derrib[C]ado, más no destruid[G4]o[G]
@@ -26,3 +26,4 @@ Tu dul[G]ce presencia[C]
 Tú eres mi [G]refugio
 O[F]h oh oh [G]oh, o[Am]h oh oh[G][C]
 Tú eres mi [G]refugio!
+{end_of_verse}

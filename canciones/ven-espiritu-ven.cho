@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F7M] [C] [F9] [Bb/F]
 Parte 1 de 2
 V[F]en esp[Am7/E]iritu v[Dm]en
@@ -59,3 +59,4 @@ Señ[C]or
 Te qui[D7(4/9)]ero conoc[G]er[D/F#][Em][Em/D]
 Señ[C]or
 Te qui[D7(4/9)]ero conoc[G]er[D7(4/9)][G]
+{end_of_verse}

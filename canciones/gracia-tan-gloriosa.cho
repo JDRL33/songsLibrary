@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 INTRODUCCION
 [F-Am-] [C-] [G]
 [F-] [C-] [G]
@@ -19,11 +20,15 @@ Gracia t[Dm]an glorio[G]sa[C]
 Brill[G]ó, la glo[C/E]ria del a[F]mor [Am]de Di[G]os
 Rod[C/E]eando mi ent[F]rega
 Y sé[G],que si[C/E]empre ac[F]epta[Am]do so[G]y
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Coron[C/E]ado en glori[F]a
 D[Am]igno es el Se[G]ñor de toda glo[C/E]ria
 por siem[F]pre, Sa[Am]nto es el Se[G]ñor
-{comment: Instrumental}
+{end_of_chorus}
+
+{start_of_verse: Instrumental}
 [Am-C-F-G]
 [Am-F-G]
 Triunf[Am]antes t[G/B]e adoramos Re[C]y
@@ -37,3 +42,4 @@ La fa[F]z de aquel que me compr[G]ó
 Caer[C/E]é postrado a[F] sus pies
 Y ete[Am]rnament[G]e reinar[F]é
 Gracia [Dm]tan glori[G]os[C]a
+{end_of_verse}

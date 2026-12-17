@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb] [Gm] [F]
 [Bb]Luz, [Gm]algo que [F]puedes ver y s[Bb]entir[Gm][F]
 La [Bb]luz [Gm]cuida de n[F]o imponerse e[Bb]n ti[Gm][F]
@@ -43,3 +43,4 @@ Al mi d[Dm]ébil ojo ce[Cm]rrar
 [Bb]Has[Gm]ta que te v[F]i brilla[Bb]r
 ( [Bb]    [Gm] )[F]
 ( [Bb]    [Gm] )[F]
+{end_of_verse}

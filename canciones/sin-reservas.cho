@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [C] [Em] [C]
 H[Em]eme aqui Señor e[A/C#]nviame
 Si te [Am]puedo ser[Am/G]vir aqui est[D/F#]oy
@@ -23,3 +23,4 @@ Y yo lo har[A]é te obedecer[B7/A]é
 Sin res[Bm]ervas ni condi[A]ciones te servir[E]é
 Y [A/C#]yo lo har[D]é te obedecer[A/C#]é
 Sin res[Bm]ervas ni condi[A]ciones te servir[E]é
+{end_of_verse}

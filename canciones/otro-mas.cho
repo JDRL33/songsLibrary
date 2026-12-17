@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [D] [Bm] [A]
 [G] [D] [Bm] [A]
 [D]Dios tu tiempo es perfecto
@@ -32,7 +32,9 @@ Un mi[A]lagro está por llegar
 Cuando obras a mi favo[Em]r
 Siempre obras a mi fav[Bm]or[A]
 2x
-{comment: Estribillo}
+{end_of_verse}
+
+{start_of_chorus: Estribillo}
 [G]   Milagro [D]tras milagro
 [Bm]   Nuevas p[A]uertas Él abre hoy
 [G]   Prepárate[D]
@@ -115,3 +117,4 @@ Un mila[D]gro está p[A]or llegar
 [G]   Prepárate[D]
 Su promesa nunca fall[Bm]ará
 Un mi[A]lagro está por llegar
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D#] [G#] [Cm] [D#9] [A#4]
 [G#] [Cm] [D#9] [A#4]
 [G#]   Desolados[Cm] ya no más
@@ -36,3 +36,4 @@ Vivo estas en g[D#]loria y ho[G#]nor
 Reinas en vi[D#]ctoria S[A#]eñor
 Nuestro ser ent[Cm]ona a una v[G#]oz
 Cristo eres D[D#]ios, Cristo eres Di[A#]os[G#]
+{end_of_verse}

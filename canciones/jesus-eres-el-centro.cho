@@ -3,13 +3,15 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [D]
 [A]Fundaré mi vida [F#m]en la roca firme
 Y no me move[D]ré
 [A]Esperanza mía, [F#m]ancla de mi fe
 En ti yo confi[D]aré, en ti yo confi[E]aré
-{comment: Pre-coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [Bm]Yo me rendir[E]é a[E/D]nte el [A/C#]trono de mi re[D]y
 [Bm]Derramaré mi [E]ser c[E/D]omo un per[A/C#]fume a tus pi[D]es
 Oh jes[A]ús, eres el ce[E]ntro de mi [F#m]vida, de mi v[D]ida
@@ -18,3 +20,4 @@ Oh jes[A]ús, eres el ce[E]ntro de mi [F#m]vida, de mi v[D]ida
 [F#m]Reconoceré de cómo has sido fie[D]l
 De cómo has sid[E]o fiel
 [A]Oh  o[E]h  o[F#m]h  oh[D]
+{end_of_verse}

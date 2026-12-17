@@ -3,8 +3,11 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro (x2): C  F
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 Me prese[C]nto ante ti
 Sin ningu[F]na pretensió[C]n
 ¿Qué no sa[Am]bes de mí?
@@ -13,7 +16,9 @@ Nada pue[C]do ofrecer
 Más que un ro[F]to corazó[C]n
 Que palpi[Am]ta al escuchar
 La voz d[G]e su Salvado[C]r
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Encuéntrame aqu[C]í oh oh
 Encuéntrame aqu[Am]í oh oh
 Encuéntrame aqu[F]í
@@ -21,7 +26,9 @@ Con el corazón abie[G]rto
 Oh Jesú[C/E]s es mi dese[F]o
 Estar cerca de t[C]i
 Interludio:[C]
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 Dueño d[C]e mi canción
 Toma to[F]do lo que so[C]y
 Que lo ro[Am]to que hay en mí
@@ -37,7 +44,9 @@ Encuéntrame aqu[F]í
 Con el corazón abie[G]rto
 Oh Jesú[C/E]s es mi dese[F]o
 Estar cerca de t[C]i
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [C] [F]
 [C] [F]
 [Am] [F]
@@ -50,7 +59,9 @@ Jesucri[C]sto eres fiel
 Ya no hay na[F]da que teme[C]r
 Y si to[Am]do he de perder
 Solo e[G]sto pedir[C]é
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Encuéntrame aqu[C]í oh oh
 Encuéntrame aqu[Am]í oh oh
 Encuéntrame aqu[F]í
@@ -71,3 +82,4 @@ Refrain:
 Oh Jesú[G]s es mi dese[F]o
 Estar cerca de t[C]i
 Final:[C]
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G] [D] [Em]
 I[G] need you[D] to so[Em]ften my heart
 And [C]break me apart
@@ -41,3 +41,4 @@ I'm br[C]oken i[G]nside, [D]I give you my l[C]ife [D]eh,eh
 [D]Your spirit st[Em]rong in me
 [C]My flesh may fa[G]il
 [Em]My God you n[D]ever will (repeat)
+{end_of_verse}

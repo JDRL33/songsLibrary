@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A7(4/9)] [Bm] [G] [D]
 [A7(4/9)]Cuando oscurece
 [Bm]Y el miedo crece
@@ -64,3 +64,4 @@ En mi corazón[Bm][G]
 [G]Oh oh oh oh[D]
 [Bm]En mi c[G]orazón
 [G]Oh oh oh oh[D]
+{end_of_verse}

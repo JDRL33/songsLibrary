@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [Bm] [G]
 La piedra se[D] movió
 La tumba vac[Bm]ía está
@@ -25,5 +25,8 @@ Vivo [G]está
 El cor[D]dero que fue
 Inmolad[Bm]o
 Vivo est[G]á
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [D] [A] [Bm] [G]
+{end_of_verse}

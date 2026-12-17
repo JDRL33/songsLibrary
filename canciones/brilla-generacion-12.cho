@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:       Cm    Gm    Ab     Fm  (2 veces)
 ESTROF
 [Cm]Sueño[Gm] con [Ab]tener[Fm]te,  [Cm]sueñ[Gm]o con a[Ab]marte[Fm]
@@ -13,7 +14,9 @@ PD-C ORO
 Eb     Fm       Bb Cm Bb  Cm  2 veces slide los 2 acordes Bb Y Cm
 Siempre brilla en mí tu vida         (escuchen y veran lo q digo)
 Y y[Eb]o siempr[Fm]e te seguiré
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Cm]Eres [Gm]lo que[Ab] yo mas q[Fm]uiero,[Cm] daré[Gm] lo mej[Ab]or a [Fm]ti
 [Cm]Seré u[Gm]n instru[Ab]mento [Fm]que pro[Eb]clamará al mu[Fm]ndo tu am[G7]or
 Intro:       Cm    Gm    Ab     Fm  (2 veces)
@@ -26,9 +29,12 @@ PD-C ORO
 [Eb]       [Fm]         [Bb]  2[Cm][Bb][Cm]
 Siempre brilla en mí tu vida
 Y y[Eb]o siempr[Fm]e te seguiré
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 /[Cm][Gm][Ab][Fm][Cm][Gm][Ab][Fm]
 Eres lo que yo mas quiero, daré lo mejor a ti
 [Cm]Seré u[Gm]n instru[Ab]mento [Fm]que pro[Eb]clamará al mu[Fm]ndo tu am[G7]or /
 [Cm]Sueño[Gm] con [Ab]tener[Fm]te,  [Cm]sueñ[Gm]o con a[Ab]marte[Fm]
 [Cm]Cada [Gm]día d[Ab]e mi [Fm]vida, [Cm]siemp[Gm]re es[Ab]tas a[Fm]llí
+{end_of_chorus}

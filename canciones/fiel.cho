@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E]
 C[E]uando el peso del mundo
 C[F#m]aía sobre m[A]í[Am]
@@ -52,3 +52,4 @@ Eres f[F#m]iel [E]  [B]Dios
 S[C#m]é que nunc[B]a cambiar[A]ás
 Eres f[F#m]iel [E]  [B/D#]Dios
 [A/C#]Fiel [B]  [A]Dios
+{end_of_verse}

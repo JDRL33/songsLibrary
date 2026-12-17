@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am7] [C/D] [F9] [Bb]
 [Eb7M] [C/D] [D7(6/9-)]
 Puede[Bm7] oscurecer, puedo[Dm7] ser rodeado [G7]de  lo que nu[C7M]nca   esperé
@@ -20,3 +20,4 @@ Aunque en mi [Em7]vida haya d[B/D#]uda,  en[Em/D] plena  noche[A/C#] oscura
 El [Am7]extiende s[D]us brazos d[G]e am[F#°]or[B7]
 Y es[Em7]tando en la t[B/D#]ormenta, su m[Em/D]irada  me al[A/C#]ienta
 Y otra[Am7] vez me deja ver que há sido [D]fiel    há[G#] sido fiel
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Bm7] [Em7] [D2] [C7M]
 [G] [Bm7] [Em7] [D2] [C]
 A dónde ir[G9]é
@@ -26,7 +26,9 @@ De los brazos de pap[G9]á
 De los brazos de pap[Bm7]á
 De los brazos de pap[Em7]á
 Yo n[D2]o me quiero [C9]ir
-{comment: Interlúdio 1}
+{end_of_verse}
+
+{start_of_verse: Interludio 1}
 [G] [Bm7] [Em7] [D2] [C9]
 A dónde ir[G9]é
 Si solo en ti encuentro esper[C7M(6)]anza
@@ -48,7 +50,9 @@ De los brazos de pap[G9]á
 De los brazos de pap[Bm7]á
 De los brazos de pap[Em7]á
 Yo n[D2]o me quiero [C9]ir
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [G] [Bm7] [Em7] [D2] [C7M(9)]
 [G] [Bm7] [Em7] [D2] [C7M(9)]
 [G]  No me quiero ir
@@ -98,3 +102,4 @@ Son los brazos de papá
 N[G]ada me moverá, nada me m[Am7]overá[G]
 [D/F#]     Pues mi lugar favorito
 Son los brazos de pap[Em7]á
+{end_of_verse}

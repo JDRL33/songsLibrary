@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [F#4] [F#]
 [B] [F#4] [F#]
 T[B]ú, mi cons[F#4]olado[F#]r
@@ -99,5 +99,8 @@ Querem[C#]os ver
 Hasta estremec[G#m]er
 Tu gloria[D#m]
 Querem[C#]os ver
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [B] [F#4] [F#] [B] [F#4] [F#]
+{end_of_verse}

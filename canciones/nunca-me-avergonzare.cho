@@ -3,15 +3,20 @@
 {key: C#}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [A] -  [B]-  -[G#m][C#m]
 [A]Como un siervo que busca por las aguas así [B]clama mi alma por ti
 [G#m]Es un fuego que arde dentro de mi[C#m]
 [A]Este mundo necesita de tu gracia des[B]piertanos Señor
 [G#m]Que tú iglesia se levante h[C#m]oy
-{comment: PUENTE}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [A]A todo el mundo quiero hablarle, no [B]hay palabras para explicar
 [G#m]Que encontré la respuesta que estaba buscan[C#m]do
-{comment: CORO}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 [A]Nunca me avergonzaré [B]del evangeli[G#m]o porque es poder[C#m]
 [A]Aunque muchos se levanten contra mí, mi c[B]orazón nunca temerá
 [G#m]Enséñame la senda que debo seg[C#m]uir
@@ -21,3 +26,4 @@ Intro: [A] -  [B]-  -[G#m][C#m]
 [G#m]Tu misericordia permane[C#m]ce
 [A]Tú eres el camino y la vida, en T[B]u verdad quiero vivir
 [G#m]Llevaré tu luz a todo lug[C#m]ar
+{end_of_chorus}

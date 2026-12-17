@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D]
 [D]  I don’t believe in fairy tales
 I guess I’ve outgrown them
@@ -67,3 +67,4 @@ Wait on the [G]Lord
 Wait on the [A]Lord
 He will re[D]new your strength
 So [Em]wait [D/F#]I    [A]say
+{end_of_verse}

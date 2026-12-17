@@ -3,14 +3,16 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [F] [G] [F] [G]
 [G]Yo me levanto [C]solo soy digno de [G]todo
 Merezco la [C]pena y vivo a mi [G]modo
 La moda es mi [Em]reina y yo que la a[G]doro
 La sigo en la [C]calle la sigo hasta el [G]lodo
 Mira tu [F]móvil comparte mi [G]foto
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [F] [G] [F] [G]
 [G]Yo me levanto [C]tarde ayer hubo [G]rave
 Me rentó que [C]flipas abran los [G]planes
@@ -59,8 +61,11 @@ Es un [C]gozo que embriaga el a[G]mor de un amigo
 Es [C]un despertar y el [F]lío de [G]cientos
 [G]No merece la [C]pena vivir sin am[G]arle
 [C]Quien te demostra[F]rá que vivir es un [G]arte
-{comment: Final}
+{end_of_bridge}
+
+{start_of_verse: Final}
 [C] [G] [F] [G]
 [C] [G] [F] [G]
 [C] [G] [F] [G]
 [C] [G] [F] [G]
+{end_of_verse}

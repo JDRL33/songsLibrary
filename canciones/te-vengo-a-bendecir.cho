@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [E]  Es más que una canc[B]ión, es más que pa[F#m]labras
 Es mi coraz[B]ón rendido a T[E]i
 Es lo mejor de m[B]i
@@ -20,6 +21,9 @@ No[Bb/D] vengo a [C/E]pedi - [F]ir, no[C/E] vengo a b[Dm]uscar
 Sól[C]o vengo a [Bb]darte mi o[F/A]frenda de a[C]mor
 Hoy [Bb/D]quiero [C/E]toca - [F]ar tu [C/E]fiel cora[Dm]zón
 Y d[C]arte las g[Bb]racias mi [F/A]amado Se[Gm]ñor[C4]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 Hoy te v[C]engo a bendeci[F]r,  [C/E]    a T[Dm]i,  [C]   a  [Bb]Ti[C4][C]
 Hoy te vengo a bendec[F]ir
+{end_of_verse}

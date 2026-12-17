@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [Em] [Am]
 [G] [Am] [G] [Am] [F]
 Hoy te ado[C]ramos
@@ -25,7 +25,10 @@ Tu [F]volun[G]tad haremos [Am]en la  tierra
 [G]Como lo es [Am]en el cielo
 [G]Ven desciende y [Am]reina solo [F]tú
 Como en el cie[C]lo
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F] [Em] [Am]
 [G] [Am] [G] [Am] [F]
 [G] [Am] [F]
+{end_of_verse}

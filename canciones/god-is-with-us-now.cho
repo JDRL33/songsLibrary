@@ -3,8 +3,11 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[A][D][F#m][E][A]
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [A]Everyone who longs for truth, needing hope and strength renewed
 [D]Come and meet the Savior of the world
 [F#m]Ever[Esus]yone who longs inside, desperate for the words of life
@@ -13,7 +16,9 @@ Refrão:
 [A]Go[E]d [Bm]is [D]with us now, His love rains down, His love reigns now
 [A]Sa[E]ve[Bm]d b[D]y grace and power, His love rains down, His love reigns now
 [A]God is with us now
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [A]Everyone who lives in Christ, died to self and raised to life
 [D]Come and praise the Savior of the world
 [F#m]Ever[E4]yone who perseveres, faith will overcome all fears
@@ -34,3 +39,4 @@ Refrão:
 [A]Go[E]d [Bm]is [D]with us now, His love rains down, His love reigns now
 [A]Sa[E]ve[Bm]d b[D]y grace and power, His love rains down, His love reigns now
 [A]God is with us now
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb]
 Un aire de p[Gm]az corre p[F/A]or las c[Bb]alles
 P[Gm7]asa envolvi[Dm7]endo cada c[Eb]oraz[F]ón
@@ -21,7 +21,9 @@ Es n[Bb]avid[F]ad, la ti[Eb]erra cel[Bb]ebra
 El r[Gm7]ico y el p[F]obre comp[Eb]artir[F]án
 La d[Bb]icha y el g[F]ozo que [Eb]en aquel d[Bb]ía
 Cr[Gm7]isto Jes[F]ús nos v[Eb]ino a d[Bb]ar
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [F] [Bb]
 [Bb]   Este es un ti[Eb/G]empo ant[F]icip[Bb]ado
 Que gr[Gm7]andes y ch[Dm7]icos, anh[Eb]elan viv[F]ir
@@ -35,7 +37,9 @@ Es n[Bb]avid[F]ad, la ti[Eb]erra cel[Bb]ebra
 El r[Gm7]ico y el p[F]obre comp[Eb]artir[F]án
 La d[Bb]icha y el g[F]ozo que [Eb]en aquel d[Bb]ía
 Cr[Gm7]isto Jes[F]ús nos v[Eb]ino a d[Bb]ar
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [Bb] [Eb] [F] [Eb]
 [Bb] [Eb] [F]
 [Bb] [Eb] [F] [Eb]
@@ -64,8 +68,11 @@ Es n[C]avid[G]ad, la ti[F]erra cel[C]ebra
 El r[Am7]ico y el p[G]obre comp[F]artir[G]án
 La d[C]icha y el g[G]ozo que [F]en aquel d[C]ía
 Cr[Am7]isto Jes[G]ús nos v[F]ino a dar
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C] [F] [G] [F]
 [C] [F] [G]
 [C] [F] [G] [F]
 Parte 1 [C]de [F]2[G]
+{end_of_verse}

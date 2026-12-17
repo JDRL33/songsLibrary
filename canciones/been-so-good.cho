@@ -3,7 +3,7 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Gb] [Gb/Bb] [B] [Db]
 [Gb] I call You [Gb/Bb]faithful
 For the [B]promises You’ve kept
@@ -69,8 +69,11 @@ So good to [Db]me
 God I can’t be[Gb/Bb]lieve
 How You love me
 [Ebm]What a [Db]friend You have [Gb]been
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [B] [Ebm] [Gb] [Db]
 [B] [Ebm] [Gb] [Db]
 [Abm] [Ebm] [Gb/Bb] [Db]
 [B] [B/D#] [Gb] [Db]
+{end_of_verse}

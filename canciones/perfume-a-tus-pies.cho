@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [B]
 [E]  Cuando pienso en tu am[B4]or
 Y en tu fidelid[A9]ad
@@ -71,6 +71,9 @@ Con todo lo que tengo y lo que s[B/D#]oy
 Todo lo que he sido te lo d[C#m7]oy
 Que mi vida s[B4]ea para t[A9]i
 Como un perf[A/C#]ume a t[B/D#]us  pi[E]es
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [B/D#] [C#m7] [B] [A]
 [A/C#] [B/D#] [E]
+{end_of_verse}

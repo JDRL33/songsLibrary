@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D2] [Dm9] [C2]
 [D2]A veces [Dm9]en mi so[C2]ledad[D2]
 Viviendo [Dm9]solo por v[C2]ivir[D2]
@@ -22,3 +22,4 @@ La brúju[Dm9]la no guía[C2] más[D2]
 Perdido e[Dm9]stoy sin d[C2]irección
 Pero hay[Bb/Dm9] algo de ti que e[C2]stá en m[G]í
 Soy atraído por [A4]ti[C2][A4]
+{end_of_verse}

@@ -3,13 +3,17 @@
 {key: A}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 Esto se hace dos veces, chekenlo.. se hace dos veces
 DE TU AM[G]OR Y TU PODER SOBD NATUR[D]AL
-{comment: Pre-coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 DI[A]OS  [G]  SOBD NATUR[D]AL,
 [A]DIO[G]S    SOBD NATURAL
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 MUEVET[D]E EN A S NACIONES, MUEVET[E]E EN LOS CORAZONES
 MUEVET[G]E CON TU POD[C]ER SOBD NATUR[D]AL
 MUEVET[D]E EN E  VIDA, MUEVET[E]E CADA DIA
@@ -34,3 +38,4 @@ Las notas del primer solo son:
 [E] -  [D]-[A/C#]
 [D] -  [C]-[G/B]
 [Dm] -  -[F][E]
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [F] [G]
 [Am]Sé que tu de[G]seas más de [Am]mí
 S[G]é que clamas por [Dm]mí
@@ -16,3 +16,4 @@ S[G]é que clamas por [Dm]mí
 Satúrame de [Am]ti
 [C]Y mis dí[Dm]as viviré por t[F]i
 [G]Espíritu Sant[Am]o
+{end_of_verse}

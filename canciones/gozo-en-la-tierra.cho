@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C]
 Gozo en[C] la tierra jesus nacio
 [F]Recib[G]an a su rey[C]
@@ -40,6 +40,9 @@ Cantad cantad
 Q[C]ue en la tierra se e[G]scuche
 [Em] El cantar can[F]tad
 [C]Su amor n[G]os in[C]unde
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F] [C] [F]
 [C] [G] [C]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G/B] [F]
 [C] [G/B] [F]
 T[C]u nombr[G/B]e, podr[F9]ía yo cant[C]ar
@@ -38,7 +38,9 @@ Nadie como Jes[Dm7]ús
 Nadie como Jes[F9]ús
 Nadie como Jes[C]ús
 Solo Tú [F/A]eres d[G]igno
-{comment: Interlúdio 1}
+{end_of_verse}
+
+{start_of_verse: Interludio 1}
 [Dm7] [F] [Am7] [G9]
 [Dm7] [F] [Am7] [G9]
 Tu nombre es c[Dm7]omo la luz del Sol
@@ -89,7 +91,9 @@ Le damos l[F/A]a  gl[G]oria
 J[G]esús
 ( [Dm7]     [F]  )[C][F/A]
 J[G]esús
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [Dm7] [F] [C] [G]
 Solo a Jes[Dm7]ús
 Solo a Jes[F]ús
@@ -119,3 +123,4 @@ Solo a ti, Jes[Dm7]ús
 Solo a ti, Jes[F]ús
 Solo a ti, Jes[C]ús
 Te damos la gl[G]oria[F9]
+{end_of_verse}

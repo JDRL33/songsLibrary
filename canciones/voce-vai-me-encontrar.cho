@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [Bm] [G7M]
 [A] [Bm] [G7M]
 [A]  Não po[Bm]sso voltar ao i[G7M]nício
@@ -35,3 +35,4 @@ O Senhor está a[Bm]qui, o Se[A]nhor está [G]aqui
 Você vai me encontrar [G]aqui
 [D]  E o que eu quero-[A4]o, é quem Tu é-[Bm]es
 Você vai me encontrar [G]aqui
+{end_of_verse}

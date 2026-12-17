@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [A] [Em7] [G]
 [D] [A] [Em7] [G]
 R[D]ey de reyes, t[A]e adoramos
@@ -62,3 +62,4 @@ N[Em7]o, nadie jamás se podrá igual[Bm7]ar
 A tu poderío y tu majest[D]ad
 Eres principio y eres fin[A]al
 Y para siempre tu rein[G]as
+{end_of_verse}

@@ -3,8 +3,11 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[E][C#m][A][E][C#m][A][E]
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [E]You give me joy, You give me life
 [C#m]You [A]give me strength to stand in the fire
 [E]Now I can live, live what I sing
@@ -35,3 +38,4 @@ Refrão:
 [E/G#]Now w[A]it[C#m]h ev[B]ery day let my life proclaim what I sing
 [E/A]I wo[E]rs[C#m]hip my King
 [A]I [E]wo[C#m]rshi[A]p [E]my King
+{end_of_verse}

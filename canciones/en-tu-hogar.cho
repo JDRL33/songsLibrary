@@ -3,7 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm7] [Gm7]
 Quiero est[Cm7]ar en comunión
 Y habi[Gm7]tar donde tu estas
@@ -29,3 +29,4 @@ Ser transfo[A#m7]rmado en tu p[D#]iedad
 [B]  Para ser l[A#m]leno de tu santid[D#]ad
 [B] Para ser ll[A#m]eno de tu santida[D#]d
 [B] Para ser ll[A#m]eno de tu santida[D#]d
+{end_of_verse}

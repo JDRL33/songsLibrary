@@ -3,13 +3,16 @@
 {key: F#}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO (16 COMPASES) A-F#m-D
 ESTROF
 [F#m]En mi vida ya no ten[D]go soledad, [F#m]tu me has llenado tu amo[D]r me has dado
 [F#m]Solo pienso en ti contigo quiero e[D]star, t[F#m]u has llegado y todo ha cambi[D]ado
 PD-C ORO
 [F#m]Hoy yo quiero en[D]trar donde tu estas, h[F#m]oy yo quiero entrar y dar[D]te gracias
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [A]Yo vengo a darte gracia[Bm]s,[A/C#]
 [D]por todo lo que has hecho
 [F#m]te doy[E/G#] mi alaba[A]nza
@@ -22,3 +25,4 @@ BRIDGE
 [F#m]Señor eres eterno[D]
 [A]Porque tu eres buen[Bm]o,[A/C#][D]
 [A]Señor eres eter[Bm]no[A/C#][D]
+{end_of_chorus}

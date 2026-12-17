@@ -3,8 +3,11 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 –  –  [Csus2]–  (4x)[D][Em7][G]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [Csus2] –  –  –[D][Em7][G]
 All the worries of this world
 [Csus2] –  –  –[D][Em7][G]
@@ -31,7 +34,9 @@ You are my strength, you are my strength
 [Csus2]Jesus Lord[D] of all
 [Csus2] –  –  –[D]  (4[Em7]x)[G]
 (2x)
-{comment: Bridge}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [Csus2]Prince of Peace
 [D] -  [Em7]-[G]
 Perfect Healer
@@ -48,3 +53,4 @@ All my life, all my cares on you
 [Csus2]Jesus Lord[D] of all
 [Csus2] –  –  –[D]  (3[Em7]x)[G]
 [Csus2] –  –  –[D]  – [Csus2] –[Em7][G][Csus2]
+{end_of_bridge}

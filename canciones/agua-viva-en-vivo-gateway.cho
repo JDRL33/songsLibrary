@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Bm] [G] [C]
 [G]  Dame de beber, [D]agu[C]a viva yo anhelo
 [G]  Sacia mi sed, tu [D]palabra[C] es mi alimento
@@ -27,10 +27,13 @@ L[D]lena cada pa[G]rte de mi ser
 Ven llena [G]este l[D]ugar, con pasi[G]ón venimos a clamar
 D[C]esesperados [G]por tu palpitar
 [D] Te am[G]amos, T[C]e amamos
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [G] [Bm] [G] [C]
 [Am] [C] [G] [D7]
 [Am]  Tu gloria veng[C]a aquí
 [G] Tu gloria ven[D]ga aquí
 [Am]  Tu gloria veng[C]a aquí
 Que el[G] sed[D]iento [Am]beba hoy
+{end_of_verse}

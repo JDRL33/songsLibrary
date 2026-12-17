@@ -3,13 +3,16 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO (16 COMPASES) Am-G-D Am-C-D
 ESTROF
 [Am]Voy a levantar mi vo[G]z, p[D]ara confesarte [Am]a ti.
 Quiero hacer parte d[C]el sueño que tu puedes ver en [D]mi
 [Am]Demostrar al mu[G]ndo hoy que [D]tu amor es la r[Am]azón,
 por [C]la que yo vivo y[D] canto solo para ti S[F]eñor
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]Tu am[G]or puedo sent[Dm]ir, t[Am]odo lo cubres en m[C]i,[G][F]
 ere[G]s tu mi gran pasi[F]ón llenaste todo mi interior
 [C]Tu a[G]mor puedo sent[Dm]ir vivo so[Am]lo para [C]ti, [G]grita hoy mi cor[F]azón
@@ -17,3 +20,4 @@ Señor tu eres mi canción
 BRIDGE
 [C]Tu eres mi canció[F]n y [C]mi primer [F]amor.
 [C]Tu ere[G]s mi canción[F] y m[C]i primer[G] amor[F].
+{end_of_chorus}

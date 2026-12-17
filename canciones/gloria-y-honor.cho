@@ -3,18 +3,24 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: estas son notas; A-C-D-F-D-C-DD-DDD.
 [Dm]Gloria y [Gm]honor d[A]emos al cord[Dm]ero
 gloria y [Gm]honor d[A]ad anuestro r[Dm]ey
-{comment: coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Dm]sacri[Bb]fic[C]io te of[Dm]rezco mi [Gm]can[C]to te d[Dm]oy
 [Dm]con mi [Bb]vid[C]a proc[Dm]lamo tu gran[Gm]dez[C]a señ[Dm]or
 (sube 1tono)
 G[Em]loria y [Am]honor [B]demos al cord[Em]ero
 gloria y [Am]honor d[B]ad anuestro [Em]rey
-{comment: coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 s[Em]acri[C]fic[D]io te of[Em]rezco mi [Am]can[D]to te d[Em]oy
 [Em]con mi [C]vi[D]da proc[Em]lamo tu gran[Am]dez[D]a se[Em]ñor
 ESPERO QUE LES B RVA ESTA CANCION
 CUALQUIER DUDA O PDG UNTA MANDENME UN MENSAJE
 CON GUSTO LES ATIENC ....DIOS LOS BENDIGA.
+{end_of_chorus}

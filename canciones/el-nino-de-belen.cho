@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G/B] [F]
 Me dije[C]ron que hay un
 Niño en Bel[G/B]én
@@ -52,3 +52,4 @@ Todo d[Am]eja[G]ré[F]
 Una y o[Am]tra[G] v[F]ez
 Por el n[G]iño de Belé[C]n[G/B][C]
 Por el niño de Belén
+{end_of_verse}

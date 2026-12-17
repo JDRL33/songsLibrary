@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Bb] [F]
 I know a N[C]ame that can s[Bb]ilence the roaring w[F]aves
 I know a N[C]ame that can e[Bb]mpty out a gr[F]ave
@@ -58,3 +58,4 @@ I call You, I call You S[Bb]avior
 Worthy of glory fo[F]rever
 Something comes out of the [Bb]grave
 Every time I call Your [F]Name
+{end_of_verse}

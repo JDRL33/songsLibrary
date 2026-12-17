@@ -3,14 +3,18 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G]      [Am]  Si el Hijo os Liber[Fm]tare  [Cm]   libre [G]seremos
 [G]      [Am]  Si el Hijo os Liber[Fm]tare  [Cm]   libre [G]seremos
 [Fm]Libres por el po[G]der de su pre[Em]sencia
 [Fm]Libres por el po[G]der de su pal[Em]abra
 [Fm]Hoy confesamos que en [Dm]Cristo hay libert[E]a -[Ab]Ad
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Hay [Am]libertad para alabarl[Fm]e
 Hay libert[G]ad para ador[Am]arle[Em][Ab]
 ¡Y t[Am]odo el pueblo grito! Libre
 ¡Y [G]todo el pueblo grito! Libre
 ¡Y [Fm]todo el pueblo gri[Dm]to! Yo soy L[Em]ibre[Ab]
+{end_of_chorus}

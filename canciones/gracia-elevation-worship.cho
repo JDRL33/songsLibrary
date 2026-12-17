@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G/B] [Gm/Bb] [A] [Dm] [C/E] [F] [G]
 [C]Eu[G/B] sou [Gm/Bb]a prova[A]
 O que a [Dm]graça de [C/E]Deus
@@ -55,3 +55,4 @@ Mas pela bo[F]ndade e [C]graça
 E o sangue d[G]ele sobre [Am]mim
 Mas pela [F]bondade e g[C]raça
 E o sangue d[G]ele sobre [C]mim
+{end_of_verse}

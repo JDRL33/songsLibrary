@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [G/B] [D] [G/B] [A] [G/B]
 [D] [G] [D] [G]
 La atmósfera cambi[D]ando est[D7M]á
@@ -63,3 +63,4 @@ Como en el ci[F#m]elo
 [G]  Tu Espíritu est[D]á aqu[D7M]í
 [G]  Es evidente t[D]u mov[D7M]er
 [G7M(9)]       Tu Espíritu est[D]á  [A]aqu[G]í
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [C4] [C] [C] [G/B] [F/Am]
 [C] [C4] [C] [Am] [G] [F]
 [C]When did I start to fo[C4]rget
@@ -97,3 +97,4 @@ Who[Am] am I [G]to deny w[F]hat the Lord[Fm/D] can do
 Who[Am] am I [G]to deny w[F]hat the Lor[Fm/D]d can [C]do
 Who am [Am]I to d[G]eny what the L[F]ord can [Fm/D]do
 Who[Am] am I [G]to deny w[F]hat the Lord [Fm/D]can do
+{end_of_verse}

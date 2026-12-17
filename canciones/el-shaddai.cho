@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m] [A] [E] [C#m] [A] [E]
 [C#m]Siglo en siglo, [A]Tú eres igu[E]al
 Todo[C#m] tiempo [A]permanecerás[E]
@@ -30,8 +30,11 @@ Todopode[F#m]roso, Fuente de mi v[B]ida
 [E/G#]Alfa y Omega
 [C#m]El S[B/D#]hadda[E]i, Por siempre, Tú [C#m]conm[B/D#]igo e[E]stás
 Todopode[F#m]roso, Fuente de mi v[B]ida
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C#m] [A] [E]
 [C#m] [A] [E]
 [C#m] [A] [E]
 [C#m] [A] [E]
+{end_of_verse}

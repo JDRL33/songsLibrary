@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm7] [Eb] [Ab] [Bb]
 [Cm7] [Eb] [Ab] [Bb]
 [Eb]   Cargaste T[Bb4]ú mi cruz[Bb]
@@ -18,7 +18,9 @@ Digno de alab[Ab]ar
 Crist[Bb]o
 Nombre sin igu[Gm]al
 Digno de alab[Cm]ar
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [Cm] [Eb] [Ab] [Bb]
 [Cm] [Eb] [Ab] [Bb]
 [Eb]   Vergüenza h[Bb4]uye hoy[Bb]
@@ -41,7 +43,9 @@ Digno de alab[Ab]ar
 Cr[Cm]isto[Bb]
 Nombre sin igu[Gm]al
 Digno de alab[Cm]ar[Bb]
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Ab] [Fm] [Cm]
 [Bb4] [Eb]
 Sé exalt[Ab]ado hoy en los cielos
@@ -68,7 +72,9 @@ Sé exalt[Ab]ado hoy en los cielos
 Ven y ll[Fm]ena este lugar
 Eres d[Cm]igno de alabar
 No hay [Bb]otro nombre igu[Eb]al
-{comment: Solo 2}
+{end_of_verse}
+
+{start_of_verse: Solo 2}
 [Fm] [Cm] [Eb] [Bb]
 [Fm] [Cm] [Eb] [Bb]
 Digno de alab[Ab]ar
@@ -79,5 +85,8 @@ Digno de alab[Ab]ar
 Cr[Cm]isto[Bb]
 Nombre sin igu[Gm]al
 Digno de alab[Cm]ar[Bb]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bb] [Ab]
+{end_of_verse}

@@ -3,13 +3,16 @@
 {key: C#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A]  Un día nuevo Tú [F#m7]    creaste para mi
 [C#m7]                        -[B]
 Cada segundo vivo para Ti
 [A]  Con Tu fidelidad [F#m7]   Me inspiras a cantar
 [C#m7]                                    -[B]
 No callaré hasta que el mundo sepa que
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [A]  Jesús, [F#m7]Eres mi esperanza
 [C#m7]                        -[B]
 Jesús, Salvación de mi alma
@@ -21,7 +24,9 @@ DF RAIN
 Jeee-sús,    Jeee-sús
 [B] -  [A]   [F#m7]       -[C#m7][B]
 Jeee-sús,    Jeee-sús
-{comment: VERSO 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 [A]  Era ciego y [F#m7]   ahora veo Tu luz
 [C#m7]                                -[B]
 Soy hombre nuevo me cambió Tu cruz
@@ -37,3 +42,4 @@ Gritaré, gritaré Dios, no me callaré
 PUENTE final
 Canta[A]ré, cantaré Dios,[F#m7]   de Tu poder
 Grita[C#m7]ré, gritaré Dios,[B] UuuhUh
+{end_of_verse}

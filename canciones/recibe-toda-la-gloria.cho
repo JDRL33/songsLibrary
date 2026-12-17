@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Qu[Bm]iero levantar a ti m[G]is manos
 Mar[D]avilloso Jesús
 Mil[A]agroso señor
@@ -10,7 +11,9 @@ Ll[Bm]ena este lugar de tu pr[G]esencia
 Has dec[D]ender tu poder a los que e[A]stamos aquí
 creo en[Bm] ti J[A]esús[G] y [Bm]lo que harás [A]en m[G]i
 En m[D]i.... En [A]mi...
-{comment: coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Recibe[Bm] toda la gloria
 Recibe T[G]oda la honra
 prec[D]ioso hijo de D[A]ios
@@ -21,7 +24,10 @@ Ll[Bm]ena este lugar de tu pr[G]esencia
 Has dec[D]ender tu poder a los que e[A]stamos aquí
 creo en[Bm] ti J[A]esús[G] y [Bm]lo que harás [A]en m[G]i
 En m[D]i.... En [A]mi...
-{comment: coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Recibe[Bm] toda la gloria
 Recibe T[G]oda la honra
 prec[D]ioso hijo de D[A]ios
+{end_of_chorus}

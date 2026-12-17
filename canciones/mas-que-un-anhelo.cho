@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G#m7(add4)] [Badd2] [C#m7] [Eadd2]
 [G#m7(add4)]             Mas que un anh[Badd2]elo,    [C#m7]mas que un [Eadd2]deseo
 [G#m7(add4)]  Tenemos   [F#]hambre de[Eadd2] ti
@@ -21,3 +21,4 @@
 ( [G#m]     [B]  )[F#][E]
 [F#]    Tu presencia es mi alim[E2]ento, mi porción[G#m7(4)][F#]
 La grosura que alim[E2]enta el corazón[F#]
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 http:*
 -INTRO-
 Other Guitar: B
@@ -29,4 +30,4 @@ Mi único motivo para vivir
 eres tú mi Señor...
 (Pre-choro)
 (Choro)x6
-{comment: Solo}
+{end_of_verse}

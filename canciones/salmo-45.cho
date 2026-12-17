@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [G] [D] [A]
 [Bm]Mi corazón reb[G]oza de pal[D]abras bu[A]enas
 De[Bm]dico a [G]ti esta canc[A]ión
@@ -14,3 +14,4 @@ De los hijos d[A]e l[A/C#]os hom[G]bres
 [Bm]Lleno de just[G]icia y am[A]or
 [Bm]El cetro de tu r[G]eino es el c[D]etro et[A]erno, oh[A/C#] Dios[G]
 [Em]Jesú[D]s tr[G]iunfa[A]rás  y [Em]tu verda[D]d re[G]inar[A]á
+{end_of_verse}

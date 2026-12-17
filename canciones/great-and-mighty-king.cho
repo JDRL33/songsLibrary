@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F7M] [Am] [C] [F7M] [Am] [C]
 [C]Your love has rescued us
 The cross delivered all our h[F9]earts from fe[C]ar
@@ -59,3 +59,4 @@ Our so[Am7]ng will r[G]ise
 [G11]For all eternity
 [F/C]We bow with he[C]aven and sing
 [G11]Holly holly[F7M][Am][C][F7M][Am][C]
+{end_of_verse}

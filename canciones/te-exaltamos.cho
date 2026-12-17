@@ -3,12 +3,15 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Estrofa I:
 [E]Te exaltamos sobre un [A]trono de alabanza
 [E]Te exaltamos, oh Señ[A]or[B]
 [E]Nuestras alabanzas s[A]ubirán
 Delante d[E]e tu trono, oh Señ[A]or[B]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [A]Olor frag[B]ant[E]e a [A]ti S[B]eño[E]r,
 [A]Honor y alab[B]anz[E]a por [A]siemp[B]re dar[E]é.
 [B]Al que esta sentado s[F#m]obre el trono de mi Di[E]os.
@@ -17,7 +20,9 @@ Estrofa I:
 [E]Te exaltamos, oh Señ[A]or[B]
 [E]Nuestras alabanzas s[A]ubiran
 Delante d[E]e tu trono, oh Señ[A]or[B]
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [A]Olor frag[B]ant[E]e a [A]ti S[B]eño[E]r,
 [A]Honor y alab[B]anz[E]a por [A]siemp[B]re dar[E]e.
 [B]Al que esta sentado s[F#m]obre el trono de mi Di[E]os
@@ -31,9 +36,14 @@ Estrofa I:
 [E]Te exaltamos, oh Señ[A]or[B]
 [E]Nuestras alabanzas s[A]ubiran
 Delante d[E]e tu trono, oh Señ[A]or[B]
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [A]Olor frag[B]ant[E]e a [A]ti S[B]eño[E]r,
 [A]Honor y alab[B]anz[E]a por [A]siemp[B]re dar[E]e.
 [B]Al que esta sentado s[F#m]obre el trono de mi Di[E]os
-{comment: Final}
+{end_of_chorus}
+
+{start_of_verse: Final}
 [E]Te exaltamos, te exalt[A]amos, te exaltamos, t[E]e exaltamos oh Señ[A]or![B][E]
+{end_of_verse}

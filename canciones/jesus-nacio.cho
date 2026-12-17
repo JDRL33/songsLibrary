@@ -3,14 +3,16 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [Bb]
 (Estrofa I)
 [F] Una canción,[Bb] un sentimiento
 [F] Un corazón,[Bb] que está sediento
 [Dm] Melod[Bb]ía que habla [F]de la salvaci[C]ón de un pueblo
 [Dm] Un nuevo d[Bb]ía comenz[F]ó cuando Jes[C]ús nació
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [F] [Bb] [Dm] [C]
 Estrofa II
 [F] Celebración[Bb] para el mundo entero
@@ -29,3 +31,4 @@ Instrumental: C Dm C F x2
 Interludio: F Bb Dm C x2
 (Instrumental)
 Final:[F]
+{end_of_verse}

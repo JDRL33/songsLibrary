@@ -3,8 +3,11 @@
 {key: Ab}
 {time: 4/4}
 
+{start_of_verse: Verso}
 G
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 ¡Pero [G]qué hace tirado
 Dej[D]ando que le aten un m[Em]adero a las espalas![D]
 Si es D[C]ios...[Am] ¿Qué hace[D2] ahí? [D]¿Por qué está ah[G]í?
@@ -33,3 +36,4 @@ Hoy quiero de[G]cirte, Señor
 Que te doy las [D2]gracias
 Que re[Em]cuerdo mi peso en tus hom[C]bros
 Pues lo ú[G]nico que [D2]tengo es tu am[Em]or[C][G]
+{end_of_verse}

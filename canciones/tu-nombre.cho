@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [D] - [Bm]-  -[G][Em]
 Intro Guitarra:
 6c Mi -
@@ -31,4 +32,4 @@ A                     y durante el coro
 El nombre de Cristo
 ESTROF1 :
 ESTROF2 :
-{comment: CORO}
+{end_of_verse}

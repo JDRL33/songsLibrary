@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D]
 [D]Tu nombre
 Tu nombre
@@ -57,5 +57,8 @@ El que es[Bm]
 El que si[G]empre será[D]
 A Jes[A]ús nuestro Dios[Bm]
 La crea[G]ción cantará[D]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [A] [Bm] [G] [D]
+{end_of_verse}

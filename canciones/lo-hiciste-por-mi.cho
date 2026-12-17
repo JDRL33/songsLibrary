@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#] [F#] [E] [E] [A] [A] [F#] [F#] [A] [F#] [E] [B] [C#]
 [F#] [F#] [E] [E] [A] [A] [F#] [F#] [A] [F#] [E] [C#] [E]
 [F#] [F#] [E] [E] [A] [A] [F#] [F#] [A] [F#] [E] [B] [C#]
@@ -33,7 +33,10 @@ Rompió mi escl[Bm]avitu[D]d, Te[E]ngo Vida Te[D]ngo Paz
 [D]Me Salvaste[E][F#m][D][E]
 Reden[D]tor, Prínci[E]pe de Paz
 El aut[D/F#]or, de mi s[E/G#]alvación[E][D][C#m][D]
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [F#] [F#] [E] [A] [B]
 [F#] [F#] [E] [B] [A]
 [F#] [F#] [E] [A] [B] [C#] [D] [E]
+{end_of_verse}

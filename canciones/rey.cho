@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [B/D#] [C#m] [A]
 [E]En tu presencia danzamos libres
 [B/D#]Cúbrenos en tu luz de amor
@@ -36,3 +36,4 @@ Por siempre [B/D#]Rey Sobre la crea[E]ción
 Tú eres [A]Rey, tú eres [C#m]Rey
 Por siempre [B/D#]Rey Sobre la crea[E]ción
 Tú eres [A]Rey, tú eres [C#m]Rey
+{end_of_verse}

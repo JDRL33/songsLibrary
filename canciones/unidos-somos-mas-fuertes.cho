@@ -3,13 +3,15 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Ab] [Bb] [Cm] [Eb]
 [Ab]En la oscuri[Bb]dad y en la tempes[Cm]tad
 Cuando el mundo se de[Eb]rrumba, ahí tú es[Ab]tás
 Tu amor trae [Bb]paz, puedo descan[Cm]sar
 Tu voz puedo escu[Eb]char
-{comment: Pre coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Todo va a estar [Ab]bien[Bb]
 Todo va a estar [Cm]bien[Eb]
 [Fm]Unidos somos[Cm] más fuertes
@@ -27,7 +29,9 @@ Y todo va a estar [Cm]bien
 Mi mirada pongo en [Eb]ti, a lo que tú harás
 [Ab]Fuerza tú me [Bb]das, nunca falla[Cm]rás
 Me sostienes con tu [Eb]mano
-{comment: Pre coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 No me deja[Ab]rás[Bb]
 No me deja[Cm]rás[Eb]
 [Fm]Unidos somos[Cm] más fuertes
@@ -74,3 +78,4 @@ Y todo va a estar [Ab]bien
 Y todo va a estar [Cm]bien
 [Cm]Oh, [Eb]oh
 Y todo va a estar [Eb]bien
+{end_of_verse}

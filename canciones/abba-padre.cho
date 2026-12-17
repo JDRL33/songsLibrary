@@ -3,6 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Gm]Abba p[Cm]adre [D7]Abba [Gm]padre
 [Gm]Abba p[Cm]adre [D7]Abba [Gm]padre
 [Cm7]Abba padre [D7]soy tu hijo y vengo a ti
@@ -10,13 +11,18 @@ Me p[Gm]uedo acercar a [Cm7]ti y [D7]se que me vas a [Gm]oir
 Tu r[Gm]ostro puedo busc[Cm7]ar y [F]se que est[D7]aras a[Gm]lli
 [Cm7]Es que me amas tanto y te p[D7]reocupas por [Gm]mi
 Eres f[Cm7]iel a tu palabra tengo segurid[D7]ad
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Y ca[Gm]undo inseguro e[Cm7]stoy [D7]hacia tu presenc[Gm]ia voy
 En t[Gm]i puedo descasar[Cm7] en t[F]i puedo yo[D7] confi[Gm]ar
 [Cm7]Es que me amas tanto y te p[D7]reocupas por [Gm]mi
 Eres f[Cm7]iel a tu palabra tengo segurid[D7]ad
-{comment: puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [Cm7]Quiero estar en tu prese[Gm]ncia
 [Cm7]Disfrutar de tu a mis[Gm]tad
 [F]quiero encontrar en ti dele[Gm]ite
 [A7]quiero conocerte m[D7]as
+{end_of_bridge}

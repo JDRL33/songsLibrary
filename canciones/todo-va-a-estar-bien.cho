@@ -3,13 +3,16 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [F]  Sobre todo Dios tiene el cont[C]rol
 Y aunque venga [G]lo peor
 Dios siempre estar[Am]á ahí
 [F]  Cuando sientas que has perdido [C]todo
 Y que te han dej[G]ado solo
 Dios jamás se ir[Am]á de ti
-{comment: Pre-coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Cuando si[F]entas que estás solo, que te hundes en el lodo
 Que se bo[C]rran las sonrisas, que se te acaba la vida
 Con Dio[G]s
@@ -29,7 +32,9 @@ En un momento le p[Am]ermitió
 [F]Pero es solo para demost[C]rar
 Que el poder en su mano [G]está
 Y tus bienes multipli[Am]car
-{comment: Pre-coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Cuando si[F]entas que estás solo, que te hundes en el lodo
 Que se bo[C]rran las sonrisas, que se te acaba la vida
 Con Dio[G]s
@@ -43,8 +48,11 @@ El es tu doc[Am]tor
 [F]Nada puede compararse a [C]Él
 Y por que Dios es f[G]iel
 Todo va a estar [Am]bien/
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Todo va a estar [F]bien
 Todo va a estar [C]bien
 Todo va a estar [G]bien
 Todo va a estar [Am]bien
+{end_of_bridge}

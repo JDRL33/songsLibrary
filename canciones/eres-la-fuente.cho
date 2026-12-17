@@ -3,6 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G#m7]Vengo a ti[D#m7], sediento [F#2]por má[G#m7]s
 De tu i[D#m7]nagotable[C#sus4] amor
 [G#m7]Solo tu , r[D#m7]efrescas mi[F#2] alma y cor[G#m7]azón
@@ -10,8 +11,11 @@ De tu i[D#m7]nagotable[C#sus4] amor
 PD  CORO
 En tus brazos q[Bmaj7]uiero [F#]descan[D#m7]sar
 Tu mirada me hace [Bmaj7]suspir[Bm9]ar
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Eres la f[F#]uente de v[F#/A#]ida etern[B]a
 Eres la f[D#m7]uente de vi[C#]da ete[Bmaj7]rna
 Eres la fu[F#]ente de [F#/A#]vida ete[B]rna
 Sacias mi a[D#m7]lma c[C#]on tu Pre[Bmaj7]sencia
+{end_of_chorus}

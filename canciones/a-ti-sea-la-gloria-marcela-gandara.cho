@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [B/E] [B] [B/E] [E]
 [B]   No existen mas mo[F#]tivo[E]s Señ[B]or
 Venimos hoy ren[F#]dido[E]s a [G#m]Ti
@@ -16,3 +16,4 @@ Solo a t[B]i sea la [F#/D#]glo - [B/G#]ria Se[C#m]ñor
 La alab[E]anza y la a[F#]doraci[B]on
 Que toda l[C#m]engua confiese que [Em]Tu eres el Señ[F#]or
 Final:[B][E][G#m][F#][E][E][E][E][B]
+{end_of_verse}

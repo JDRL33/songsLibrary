@@ -3,8 +3,11 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 -[G][C][D][B][C][D][G][C][D-Em][C][D][G]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [G]Hombres que [C]no se confo[D]rman
 [G]  Al mundo y [C]su condició[D]n
 [G]Hombres que ha[C]rán compromi[D]sos
@@ -19,3 +22,4 @@ D[G]ios es[C]tá busc[D]ando, D[G]ios es[C]tá llam[D]ando
 D[G]ios es[C]tá busc[D]ando, D[G]ios es[C]tá llam[D]ando
 [Em]Hombres que quieran a D[C]ios agradar
 [G]Hombres que quieran su [D]vida entregar... a [C]El[D][G][D]
+{end_of_verse}

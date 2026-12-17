@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: Bajo y Guitarra Eléctrica (Sólo notas, no acordes)
 [B] -  [B]-  -[C#][D]
 [E] -  [F#]-  -[G][A]
@@ -13,7 +14,9 @@ INTRO: Bajo y Guitarra Eléctrica (Sólo notas, no acordes)
 [D]Así lo hizo I[Csus2]srael cuando sus enem[D]igos le amena[C]zaron,
 [Bm]Y al adorarte escuc[G]haron decir: “No [D]teman [G]es mi bata[A2]lla"
 [Bm]Y en la mañana can[G]tando con fe les [D]venciero[G]n al decl[A2]arar
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Por que [Bm]para siempre es [G]tu misericord[A]ia[A7sus4]
 Por que [Bm]para siempre es [G]tu misericord[A]ia[Bm][G2]
 Por que [Bm]para siempre es [G]tu misericord[A]ia[A7sus4]
@@ -37,3 +40,4 @@ P[Bm]ara siem[Gmaj7]pre.    (x7)
 P[Bm]ara siemp[D]re
 Entra a mi pagina y descarga el cancionero 2005
 con cientos de acordes de cantos cristianos
+{end_of_chorus}

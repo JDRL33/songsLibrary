@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [Bm] [D]
 [F#m] [A] [D]
 [A]No quiero solo que tú me visites[Bm]
@@ -34,3 +34,4 @@ Ven a reinar[F#m]
 Ven a reinar[D]
 Espíritu santo[A]
 Ven a reinar ya[E]
+{end_of_verse}

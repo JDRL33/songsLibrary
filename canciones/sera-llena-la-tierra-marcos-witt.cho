@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [Dm] [Am] [Dm] [Am]
 [Am]Alza tus ojos y mira
 La co[Dm]secha está li[G]sta
@@ -15,7 +15,10 @@ Lev[Dm]ántate y pre[G]dica
 Que Cr[Dm]isto es la v[G]ida
 Y ser[F]á l[G]lena la tier[Em]ra de su glor[Am]ia
 Se cubr[F]irá [G]como las ag[Em]uas cubren la [Am]mar
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [Am] [Dm] [Am] [Dm]
 [Am] [Dm] [Am] [G]
 E será[Am][Dm][Am][G]
+{end_of_verse}

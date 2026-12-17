@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO. [C] -[Fm]
 Estrofa I
 Se[C]ñor tu eres mi a[Gm]mor
@@ -15,9 +16,12 @@ Pasi[C]ón sin condici[Gm]ón,
 es lo que si[Fm]ento cuando contigo estoy.
 Tu v[C]oz, puedo escu[Gm]char al sedu[Fm]cirme asi al grado en que quiero entre[Am7]gar
 todo lo que s[D]oy sin poder habl[F]ar.
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Bien lo s[Fm]é que sin tu am[Gm]or no vivir[Cm]ia más
 Y se que mi coraz[Fm]ón quiere la[Gm]tir cerca de ti[C]
 Pronto v[Fm]en acude a [Gm]mí, que desespe[Cm]rado estoy
 Seduceme Se[Fm]ñor
 No dejes [Gm]ir mi coraz[C]ón
+{end_of_chorus}

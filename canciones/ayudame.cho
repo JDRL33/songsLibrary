@@ -3,11 +3,14 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Cuando [F]me mires caer[Fsus]    y a tu [F]voz no obedecer[F][C/E]
 A[Dm]yúdame, ayú[F]dame[Fsus]
 Si las [F]cosas de la vida[Fsus]    dejan mi[F] alma a la deriva[F][C/E]
 A[Dm]yúdame, ayú[F]dame
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Y ext[C]iende tu mano a m[Csus]í[C]
 Y p[Bb]onme sobre la [Am]roca
 [Dm]No me dejes perecer[Dm][C]
@@ -21,3 +24,4 @@ A[Dm]yúdame, ay[F]údame[Fsus]
 Si mi [F]voz se queda en llanto[Fsus]
 Por ha[F]ber sufrido tanto[F][C/E]
 A[Dm]yúdame, a[F]yúdame
+{end_of_chorus}

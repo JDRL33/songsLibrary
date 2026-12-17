@@ -3,25 +3,35 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [D]Muéstrame Tu voluntad
 En[G]séñame Acércame y n[Bm]o me al[A]ejar[G]é
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 No te[D]meré En la prueba ca[G]ntaré
 Aún en la oscuri[Bm]dad Te al[A]abaré[G]
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [G] Aquí est[Em]oy
 Tomam[Bm]é tal como so[A]y
 [G] Digno de A[Em]mor
 Te dar[Bm]é mi adoraci[A]ón
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Dios de M[D]aravillas
 Dios de Pod[Bm]er y Autoridad
 Creo en T[G]i
 Creo en T[A]u Fidelida[D]d
-{comment: Puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [G]Tu amor n[Em]o me falla
 [Bm]Tu amor n[D]unca c[A/F#]ambia
 [G]Eres fiel y fi[Bm]el siempre se[Asus]rás[A]
 [G]Tu amor n[Bm]o me falla
 [D]Tu amor nu[A/F#]nca camb[A/F#]ia
 [G]Eres fiel y f[Bm]iel siempre se[Asus]rás..[A]....
+{end_of_bridge}

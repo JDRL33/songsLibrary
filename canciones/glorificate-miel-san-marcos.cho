@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [C] [Dm] [Bb]
 [F]Rey de Gloria    [C]    yo me rindo[Dm]
 Rey del cielo l[Bb]evanto a Ti [F]mi voz
@@ -30,3 +30,4 @@ Mientras me ac[C]erco a tu t[Bb]rono
 Glorif[Dm]ícate![Bb]
 [F]Glorifícate![C/E]
 Glorif[Dm]ícate![Bb]
+{end_of_verse}

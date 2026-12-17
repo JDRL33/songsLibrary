@@ -3,16 +3,20 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Cm7] -  [Abmaj7]
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 Ay[Eb]er te vi, fue mas [Bb/Ab]claro que la[Ab] luna
 en mi [Fm9]no quedaron dudas, fue una c[Ab]lara aparicion[Eb/G]
 me ha salt[Fm9]ado el corazon, cuan[Abmaj7/Bb]do  te  vi[Bb7]
 Ay[Eb]er te vi, despues [Bb/Ab]de buscarte t[Ab]anto
 antes d[Fm9]e salir el sol, y ped[Ab]irte que me dejes[Eb/G]
 ver tu r[Fm9]ostro en oracion, a[Abmaj7/Bb]yer  te  vi[Bb7]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Te [Eb/G]vi en un [Ab]nino de la[Eb/G] calle, sin un lu[Cm7]gar para dor[Ebmaj7/Bb]mir
 te vi en sus m[Ab]anos extend[Eb/G]idas, pidiendo p[Cm7]an para vivir
 te vi en sus [Fm9]ojos suplicante[Eb/G]s, y en su son[Ab]risa titubiante
@@ -25,3 +29,4 @@ ayer  te  vi
 Bridge:
 Te disf[Cm7]razas y te escondes de mi vi[Abmaj7]sta
 pero ay[Cm7]er te vi, ay[Abmaj7]er te vi
+{end_of_chorus}

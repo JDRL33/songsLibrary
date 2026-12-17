@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb] [Gm] [Eb] [F]
 [Bb]Tocaste mis labios Dios
 [Gm]Cuando todo era temor
@@ -39,5 +39,8 @@ Siento tu [Eb]fuego en mi corazón
 Yo na[F]cí para darte todo lo que [Bb]soy
 Crea en [Bb]mí tu cora[Gm]zón
 Toca [Eb]mis labios [F]Dios
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bb]
+{end_of_verse}

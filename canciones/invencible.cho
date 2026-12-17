@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm] [C] [Bb] [Gm]
 Su [Dm]gloria cubre los [Bb]cielos
 Y la [C]tierra se [Am]llena de ala[Dm]banza
@@ -21,6 +21,9 @@ El Se[Bb]ñor nuestro Dios
 [C]         ( [F]  [Em])[C][Am][Bb]
 Venció la muerte vivo está
 Mi Rey   [F]pronto vend[C]rá
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Dm] [E] [F] [G] [A]
 [F] [E] [C] [A]
+{end_of_verse}

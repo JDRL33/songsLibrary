@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Em7] [F] [Dm7] [G]
 Cans[C]ado del camino
 Sedi[G]ento de ti
@@ -26,3 +26,4 @@ Sedi[G]ento de ti
 Sumerge[Am]me[F]
 Sumerge[Am]me[F]
 Sumergem[C]e
+{end_of_verse}

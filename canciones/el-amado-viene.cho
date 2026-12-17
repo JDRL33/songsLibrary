@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [G] [Em] [Am7]
 [F] [G] [Em] [Am7]
 [F]Hay un sonido en el[G] cielo
@@ -14,7 +14,9 @@
 [F]El Ama[G]do Vie[Am]ne, Viene, Viene
 [F]Y su[Em7] igles[Dm7]ia dice Viene, Viene
 [F]El Ama[G]do Vie[Am]ne, Viene, Viene
-{comment: Interlúdio 1}
+{end_of_verse}
+
+{start_of_verse: Interludio 1}
 [F] [G] [Em] [Am7]
 [F]Cielo y tierra nuev[G]a veremos
 [Em]Donde no habrá ya [Am7]mas llanto
@@ -38,7 +40,9 @@
 [G/B]Señales lo muestran Oh [C]Alel[E7]uya
 [Am]Con voz de trompeta
 [G/B]Se anuncia que ya vend[C]rá m[E]i Yeshua
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [Dm] [C] [Am]
 [G/B] [C] [Em] [C/E]
 [F] [E]
@@ -61,3 +65,4 @@
 [F] [G] [Em7] [Am7] [G]
 [F]El Ama[G]do Vie[Am]ne, Viene, Viene
 [F]El Ama[G]do Vie[Am]ne, Viene, Viene
+{end_of_verse}

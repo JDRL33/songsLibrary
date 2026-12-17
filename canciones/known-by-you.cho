@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D]
 I could [D]search all this world
 I’d still find there is no one like [G]You
@@ -23,7 +23,9 @@ I’m content just to stay in this [G]place
 All my [D]guilt, all my shame
 Washed away in Your river of [G]grace
 Oh [Bm7]Jesus, all that I de[A4]sire
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [G7M] [A] [Bm7] [D/F#] [A]
 [G7M] [A] [Bm7] [D/F#] [A]
 [G2]   My devotion,[A11] my affection
@@ -32,3 +34,4 @@ I [D/F#]pour it out, I [A4]pour it out on You
 ( [G7M]     [A11]  )[Bm7][A11]
 ( [G2]    [A]   [Bm7]  )[D/F#][A]
 ( [G2]    [A]   [Bm7])[A]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A#] [F] [C] [Dm]
 [A#] [F] [C] [F]
 Llévam[Dm]e al lugar se[A#]creto donde est[F]as,
@@ -13,7 +13,9 @@ mi cor[Dm]azón siempre [A#]estará dispuesto para [F]ti.
 Llévam[Dm]e al lugar se[A#]creto donde est[F]as,
 llévam[Dm]e al lugar se[A#]creto donde est[F]as.
 INTRO y luego VERSO
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F]Nada apagara mi fuego[C], mis ganas de adorart[Dm]e,
 mi anhelo es postrarme [A#]ante ti [C]por siempr[F]e,
 [F]viviré apasionado [C]de tu gloria enamorado[Dm],
@@ -21,3 +23,4 @@ mi anhelo es postrarme[A#] ante ti [C]por siemp[Dm]re.
 (para entrar al coro
 Dm                   A#           F  se remplaza el F por un C)
 Apasionado busco tu rostro nada podrá detenerme.
+{end_of_chorus}

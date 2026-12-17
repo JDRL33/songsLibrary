@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Am] [Em] [C]
 [G] [Am] [Em] [C]
 [G]What can I say of Your [Am]love that has not alread[Em]y been said?[C]
@@ -59,3 +59,4 @@ Your love is [G]better than silver, [Am]better than gold
 [Em]Better than anything I've [C]ever known, I'll never know
 [G]Why-[Am]y-y-y You l[Em]ove mе
 Like You l[C]ove me, I'll nеver know
+{end_of_verse}

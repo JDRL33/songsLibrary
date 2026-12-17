@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [C]
 Y[C]ou’ve been better to [F]me
 Than I could [C]ever have hoped You would [F]be
@@ -102,3 +102,4 @@ You a[Am7]lways knew there was a better [C]me
 But You loved me like[F] I was
 Fi[Am7]lling up the spaces in betw[C]een
 You’ve always been [F]enough
+{end_of_verse}

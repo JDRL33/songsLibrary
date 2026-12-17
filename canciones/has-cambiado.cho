@@ -3,6 +3,7 @@
 {key: G#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 / Has c[C]ambiado mi [D]lamento en[Em] baile,
 me ce[C]ñiste todo [D]de ale[Em]gría. /
 Por t[G]anto a Ti canta[D]ré
@@ -14,9 +15,12 @@ Gloria [C]mía, Gloria [B]mía.
 [B]tu nos diste la músic[E]a para ala[F#]barte
 [G#m]estoy agrade[D#m]cido y q[E]uiero cant[B]arte
 [G#m]estoy agrade[D#m]cido y q[E]uiero adorar[F#]te.
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 /[B]/yo quiero ser un a[E]dorador o[F#]h
 [B]yo quiero ser un ado[E]rador[F#] oh...
 cont[G#m]emplar la hermosura de [D#m]tu santidad
 ador[E]arte en espíritu y [F#]en verdad
 [G#m]yo quiero ser Señ[E]or..[F#]...un adora[B]dor
+{end_of_chorus}

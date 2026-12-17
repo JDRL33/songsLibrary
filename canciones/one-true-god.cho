@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb2] [F2/A] [Dm7] [C4]
 In the be[Bb2]ginning
 You were the [F/A]promise
@@ -45,3 +45,4 @@ You are the [Dm7]One who was and evermore will
 [C4]Be
 You are the [Dm7]One who was and evermore will
 [C4]Be[F]
+{end_of_verse}

@@ -3,8 +3,11 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro (x2): D  G
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 Lu[D]z a mis pies
 Cuando n[G]o puedo ve[D]r
 Lu[D]z a mi ser
@@ -14,7 +17,9 @@ Oscu[G]ro que ha[D]y en mí
 Cri[Bm7]sto eres luz
 E[G]res mi lu[D]z
 Interludio (x2): D  G
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 Lu[D]z que me da
 Ete[G]rna verda[D]d
 Re[D]velación
@@ -23,7 +28,9 @@ Lu[Bm7]z que vendrá
 A da[G]r liberta[D]d
 Cri[Bm7]sto eres luz
 E[G]res mi lu[A]z
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Tus pala[G]bras
 Nunca pa[D]sará[A]n
 Tus prome[G]sas
@@ -40,7 +47,9 @@ Tu pala[G]bra Dios
 Es mi ide[A]ntidad
 Ro[Bm7]ca firme
 En te[D]mpestad
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Tus pala[G]bras
 Nunca pa[D]sará[A]n
 Tus prome[G]sas
@@ -51,3 +60,4 @@ Tú nunca ca[G]mbias[A]
 Tú nunca fa[D]llas
 Outro (x2): D  G
 Final:[D]
+{end_of_chorus}

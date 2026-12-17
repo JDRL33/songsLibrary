@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Ebm7] [Db] [B] [Abm] [Bb7]
 [Ebm7]Santo es el que vive, Santo es el que reina
 [Db]Santo en las alturas, Santo aquí en la tierra
@@ -13,7 +13,9 @@
 [Db]Santo en las alturas, Santo aquí en la tierra
 [B]Santo en el pesebre, [Abm7]Santo en el sepulcro
 [Bb7]Santa es su sangre derramada en la cruz
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [Ebm7] [Db] [B] [Abm] [Bb7]
 Corrió [Ebm]su sangre por el madero, a Él [Db]no lo mataron
 Se entregó primero
@@ -42,3 +44,4 @@ Perf[Abm]ecta fue esa [Gb]cruz, la que me dio el acc[Bbm]eso
 Para poder h[Dbm]allar[Ebm7]te                [Db]en mi lu[Bbm]gar secre[B]to
 Perf[Abm]ecta fue esa [Gb]cruz, la que me dio el acc[Bbm]eso
 Para poder h[Dbm]alla[Ebm7]rte                [Db]en mi lu[Bbm]gar secre[B]to
+{end_of_verse}

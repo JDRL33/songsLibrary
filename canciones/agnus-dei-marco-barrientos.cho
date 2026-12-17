@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A5]
 [A5]   Cantamos aleluya
 Aleluya, aleluy[D]a
@@ -49,7 +49,9 @@ Bueno eres Tú, santo eres Tú
 Bueno eres Tú, Bueno eres Tú
 Bueno, bueno, bueno
 Bueno, bueno, bueno
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [D]
 Tú eres Sant[A]o, Santo
 El Señ[D/A]or Di[A]os poder[D]oso[E]
@@ -62,3 +64,4 @@ Santo, Santo eres Tú
 Bueno eres Tú, bueno eres Tú
 Bueno, bueno, bueno eres Tú
 Am[A]én
+{end_of_verse}

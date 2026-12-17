@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO:  [Em] -  -[C]    [G]  /[Bm][F#][Em]
 ESTROF  1:
 Em           C          G x2    Bm / F#
@@ -16,7 +17,9 @@ Quiero encontrarme con mi redentor
 PDC ORO:
 [Am]Renueva en [C]mi tú Espíritu Se[D]ñor
 Yo me arrep[C]iento de mi error
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]Cuando tu a[D]mor llegó y me to[Em]có
 Yo cai post[C]rado pidiendo perd[G]ón
 [G]Sentí tu c[D]alor ardiendo en mi s[Em]er
@@ -39,3 +42,4 @@ El Bm / F# se hace marcado ya que esto hace relucir
 la canción, el bajo hace F# junto con la mano izquierda
 en el piano y los demás instrumentos como guitarra
 y mano derecha de piano hacen el Bm
+{end_of_chorus}

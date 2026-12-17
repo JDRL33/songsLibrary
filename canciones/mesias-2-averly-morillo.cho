@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [G] [C/E] [Am] [F] [G] [C/E] [F]
 Meu templo
 Eu prep[G]arei
@@ -20,3 +20,4 @@ Diante [G]Dele se humilhará
 A cria[C/E]ção pedindo está
 Que entre o[Am] Rei
 Que entre o[G] Rei
+{end_of_verse}

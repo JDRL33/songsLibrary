@@ -3,26 +3,34 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 I Bb / / / I / / / / I / / / / I / / / / I
 I Bb / / / I / / / / I Gm / Eb / I Bb / / / I
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 No f[Bb]ue en vano que por m[Eb]i murió[Bb]
 pues con[F] su sangre mi maldad[Gm] borró[Eb]
 no ha[Bb]y cadenas, ni conde[Eb]nación[Bb]
 [F]libre soy porque[Eb] el bo[Gm]rró.
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F/A]Ya,   m[Bb]i peca[Eb]do el bor[Gm]ró
 y canto [F]Aleluya[Bb]
 [Gm]Ven - [F/A]ció,   [Bb]vivo es[Eb]tá, resu[Gm]citó
 y c[F]anto Alelu[Bb]ya.
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 Mi a[Bb]labanza siempre ve[Eb]ncerá[Bb]
 con v[F]oz de júbilo voy [Gm]a grit[Eb]ar
 El [Gm]enemigo no tie[F]ne lu[Eb]gar
 [F]libre soy porque [F]el borró[Gm].
 Coro
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [Bb]Jesús, tu sangre me lavó
 oh - oh - oh
 Yo s[Bb/D]oy   li[Eb]bre en tu am[Bb]or
@@ -32,3 +40,4 @@ Coro 2
 y ca[F]nto Aleluya[Bb]
 [Gm]Ven - [F/A]ció,   [Bb]vivo es[Eb]tá, resu[Gm]citó
 y c[F]anto Alelu[Bb]ya.
+{end_of_bridge}

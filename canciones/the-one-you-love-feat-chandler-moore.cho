@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [F] [C]
 [Am] [F] [C]
 [Am]I can be r[F]eal with Y[C]ou
@@ -39,3 +39,4 @@ But I still make my [G/B]Father smile
 [E]   Am[F]
 Your love, Your love never fails
 Your l[G]ove never fails
+{end_of_verse}

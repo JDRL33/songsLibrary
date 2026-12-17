@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Am]
 [F]Creation knows th[C]e voice
 [Am]That[F] spoke into [C]the void
@@ -40,3 +40,4 @@ I [F]know Your l[Am]ight will dr[G]ive it back [C]once more
 [C]Spirits will be silenced a[F]nd cower at His rule
 [C]I know my God is for me s[Am]o what have I to fear?
 [G]For nothing will deny Him t[F]he glory that is His
+{end_of_verse}

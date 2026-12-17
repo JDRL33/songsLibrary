@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [C/B] [Gm] [Dm] [C/B]
 [F] [C/B] [Dm] [Bb] [Gm]
 [Dm]   Me has tomado en tus brazos
@@ -33,3 +33,4 @@ G[Bb]racias, [F/A]mi Señor J[Bb]esús
 [A]Tu fideli[A/G]dad inc[D/F#]omparable es
 [Bm]Nadie com[B/A]o tú, be[Em7]ndito Dios
 [A]Grande es t[G]u fid[A/C#]elidad
+{end_of_verse}

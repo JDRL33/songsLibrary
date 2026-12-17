@@ -3,6 +3,7 @@
 {key: C#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 En santi[C#m]ago 1 verso 2
 Está es[C#m]crito que tenga gozo
 Cuando [C#m]pase por diversas pruebas
@@ -19,7 +20,9 @@ Doy vu[A]eltas, vueltas, vu[B]eltas, vueltas
 [G#7]Vueltas, vuel[C#m]tas, no me avergüenzo
 Hay fi[A]esta, fiesta, fi[B]esta, fiesta
 [G#7]Fiesta, fiesta [C#m]en el desierto
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [A] [B] [G#7] [C#m]
 En sant[C#m]iago 1 verso 2
 Está es[C#m]crito que tenga gozo
@@ -65,3 +68,4 @@ Hay fi[A]esta, fiesta, fi[B]esta, fiesta
 [B]La, la, la, la, la, la
 [G#7]La, la, la, la, la, la
 [C#m]La, la, la, la
+{end_of_verse}

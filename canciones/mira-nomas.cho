@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm] [Bb] [A]
 [Dm]Oh - Oh - Oh - Oh - [Bb]Oh - Oh - [A]Oh
 ( [Dm]    [Bb] )[A/]
@@ -21,3 +21,4 @@ Sub[Dm]amos a adorar en el mont[Gm]e de Sión
 Donde [Dm]la tristeza es gozo
 El l[Gm]lanto es alegría
 Suba[Dm]mos a adorar al gran R[A]ey
+{end_of_verse}

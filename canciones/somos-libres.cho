@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 Oh, oh, oh….
 [Bb]   -     [Bb] -      -[Bb]      -  [C]    -   [Bb]   -     [C] -      [D]-      -[D]      - [D]     -[F][D][F]
 [Bb]Oh, oh, oh….[Dm]
@@ -13,7 +13,9 @@ Oh, oh, oh….
 [Gm]Con fuego en el corazón, con fuego [Eb]en el corazón
 [Bb]Nada nos detiene, vence[F/A]mos la oscuridad
 Con fuego [Gm]en el corazón, con fuego [Eb]en el cora[Cm]zón
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Bb]Somos libres, u[F]na generación que
 [Gm]  Canta tu [Eb]gracia
 [Bb]Tú eres aquel [F]en quien nos movemos
@@ -26,9 +28,12 @@ Estrofa II
 La pa[Gm]sión no morirá, la pa[Eb]sión no morirá
 [Bb]Nada nos detiene, ven[F/A]cemos la oscuridad
 La pa[Gm]sión no morirá, la pa[Eb]sión no mori[Cm]rá
-{comment: Puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [Eb]Resucitaste con poder
 Te levantaste y nos levan[Bb]tamos, nos levantamos
 [Eb]Hacia el mundo que tú amas
 Caminaremos y nos levan[Bb]tamos, nos levantamos
 Nos levan[Cm]tamos[Eb]
+{end_of_bridge}

@@ -3,13 +3,16 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Am7]     [F]   [G]   [Em7]Al un[A]isono
 ( [E]   [D]  )[C]
 ( [D]   [C]  )[A]
 ( [Am7]     [F])[G]
 ( [D]   [C]   [B] )[A]
 ( [G]   [A]   [E]  )[G][A]
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 [Am]Por amor a tu no[G]mbre no calla[Am]re
 Por amor a tu pal[G/B]abra no calla[C]re
 Tu f[Dm]uego [Am]arde en mi [F]  dadie lo a[G]pagara[Dm]
@@ -87,3 +90,4 @@ Pero a[G#]hora lo [Bb]hare[Cm] asi
 Remo[Cm]liniando, remoliniando, celebr[Bb]are a jeho[Cm]va
 Remoliniando, remoliniando, me hare mas [Bb]vil
 Por ca[G]usa de jeh[Cm]ova
+{end_of_verse}

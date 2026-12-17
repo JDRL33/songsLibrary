@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [D]Cristo moriste e[A]n una c[Bm]ruz
 [G]Resucitaste co[A]n pode[D]r
 [D]Perdona mis pe[A]cados ho[Bm]y
@@ -11,5 +12,8 @@
 [G]Ayudame a se[A]rte fi[D]el
 [G]Cambiame haz[A]me otra v[Bm]ez
 [G]Ayudame a se[A]rte fie[D]l
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [A] [Bm] [G] [A] [D]
+{end_of_verse}

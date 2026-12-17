@@ -3,13 +3,16 @@
 {key: F#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Me[F#]sias mi [C#]Salva[F#]dor
 Eres tu el gran YO S[B]OY
 La razón de mi vi[C#]vir
 Bonda[F#]doso, Jus[C#]tifica[F#]dor
 Derramaste sobre [B]mi
 De tu dulce y tierno a[C#]mor.
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Jes[F#/C#]ús,  mi Se[D#m]ñor reci[B]be mi adorac[F#]ión
 Que fl[C#]uye de mi coraz[B]ón
 Jes[F#/C#]ús, mi Señ[D#m]or de la a[B]bundancia d[F#]e mi ser
@@ -20,3 +23,4 @@ Que sustenta mi exis[C#]tir
 Sobe[F#]rano y r[C#]edene[F#]tor
 Mi vida se postra[B]rá
 Ante ti confesa[C#]rá.
+{end_of_chorus}

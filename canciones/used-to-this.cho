@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Em] [Am] [F9]
 [C] Time stands[Em7] still
 Whenever I'm [Am]with You
@@ -41,5 +41,8 @@ And [G]I don't [F]want to let it go
 [C] The fragrance of[G] Your presence
 [Dm]I could get used to [C/E]this
 [F2]I could get used to this
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C] [Em7] [Am] [G] [F] [Fm6]
+{end_of_verse}

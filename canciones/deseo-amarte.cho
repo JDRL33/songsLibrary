@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [A]
 A[E]ún recuerdo que
 Cantaba solamente sobre [A]Ti
@@ -44,5 +44,8 @@ De[E]seo amarte, deseo amarte
 [A]Me quiero enamorar de Ti otra Vez
 [E]Y que seas de nuevo mi[B] unico deseo, [C#m]pues
 Me quiero enamo[A]rar de Ti otra [E]vez
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb] [Bbm] [Fm7] [Ab]
 [Eb]Dio el fundamento a[Bbm7] la creación
 Est[Fm7]rellas formó
@@ -59,3 +59,4 @@ Y me co[Bbm7]noces señor
 Cuan [Fm7]dulce amor
 Oh [Ab/C]rey de gloria
 ( [Eb] )
+{end_of_verse}

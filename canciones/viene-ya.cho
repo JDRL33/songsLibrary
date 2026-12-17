@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [F] [C] [G]
 [Am] [F] [C] [G]
 Prep[Am]aremo[F]s el ca[C]mino Cristo [G]viene [Am]ya
@@ -37,3 +37,4 @@ V[Am]olver[F]emos[C] con[G] goz[Am]o
 V[Am]olver[F]emos[C] gri[G]tand[Am]o
 Y voy [F]cantando, [C]gritando celebr[G]ando su vi[Am]ctoria
 Viene [F]ya, mi Ama[C]do ¡Cri[G]sto viene [Am]ya!
+{end_of_verse}

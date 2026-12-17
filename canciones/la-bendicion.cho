@@ -3,14 +3,17 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm]   -     [C] -[Gm]
 Te ben[Dm9]diga Dios, haga resplandecer su rostro sob[Dm/Bb]re ti
 [Gm]Y te dé paz, y [Fsus4]te dé [F]paz[A7]
 Te bend[Dm9]iga Dios, y ponga sobre ti su misericor[Dm/Bb]dia
 [Gm]Te dé su amor, [Fsus4]te dé su [F]amor[A7]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [D]Bendiga tu entrar y tu sal[A]ir, tu lev[C]antar y ac[G/B]ostar[A/C#]
 [D]Bendiga toda obra de tus m[A]anos, y el [C]fruto de tus [G]labios
 Te bend[D]iga Di[G]os
 Te bend[D]iga Di[G]os
+{end_of_chorus}

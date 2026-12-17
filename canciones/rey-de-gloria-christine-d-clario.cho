@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [A] [Bm7] [D/F#]
 [G] [A] [Bm7] [D/F#]
 [G]  Eres perfecto[A]
@@ -17,7 +17,9 @@ Ti proclama
 [D]   Al Rey de gloria[G]
 [Bm7]    La tierra se une en alta v[A]oz
 Santo [G]Santo es nuestro Dios
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [G] [A] [Bm7] [D/F#]
 [G]  Nos aceptaste[A]
 Cargaste toda [Bm7]la maldad[D/F#]
@@ -58,3 +60,4 @@ Santo [G]Santo es nuestro Dios
 Santo S[G]anto es nuestro Dios
 ( [D]   [G]   [Bm7] )[A]
 Santo y [G]Santo es nuestro Di[D]os
+{end_of_verse}

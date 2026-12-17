@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [D] [G] [A]
 [Bm] [D] [G]
 [Bm] [D] [G]
@@ -24,3 +24,4 @@ La t[Bm]ie   [D]rra[G]
 ( [Bm]    [A]   [G]   [F#])[A]
 L[Bm]os Cielos[A]  se estre[G]mecen[A/F#]
 [Bm]Tiembla la Tierra[A/C#]      [Em]al ador[G]arte[A]
+{end_of_verse}

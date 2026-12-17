@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G9] [C] [G9]
 [C]  Muros rodeando estoy
 [G9]   Pensé que caerían hoy
@@ -36,7 +36,9 @@ Tú [C]eres fiel
 [C/E]    Confiado andar[D9/F#]é
 En tus manos [G]estaré
 S[C]iempre has sido fi[G9]el
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 [C] [G9] [C]
 [D/F#] [C/G] [D/F#] [C/G]
 [F#m/D] [G/D] [F#m/D] [G/D]
@@ -82,3 +84,4 @@ Tú [C]eres fiel
 En tus manos [G]estaré
 S[C]iempre has sido fi[G9]el[C]
 ( [G9]    [C]   [G9]  )[C][G9]
+{end_of_verse}

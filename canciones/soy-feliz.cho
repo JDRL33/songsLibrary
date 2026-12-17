@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [F] -  [C]-  -[G][Am]
 [F]Fui c[C]reado p[G]ara ado[Am]rar
 [F]Marcado d[C]esde l[G]a eter[Am]nidad
@@ -12,13 +13,18 @@ Intro: [F] -  [C]-  -[G][Am]
 [F]Tu majes[C]tad bril[G]lando es[Am]tá
 [F]Tu amor por [C]mí por s[G]iempre s[Am]erá
 [F]Cristo Je[C]sús, me [G]haces fel[C]iz.
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F]Soy feliz en [G]Cris[Am]to
 [F]Me sal[C]vó, me [G]perdo[Am]nó
 [F]Estoy completo en [G]Cris[Am]to
 [F]           [C]        [G]  (Intro/)[C]
 Él vive en mí, no vuelvo atrás.
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [Am]Soy feliz,[G/B]     [F]  Él vive en mí[Em][G]
 [Am]Puedo danzar[G/B]     [F] y celebrar[Em][G]
 [Am] [G/B] [F] [Em] [G]
+{end_of_bridge}

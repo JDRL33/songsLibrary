@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb] [Ab]
 El [Eb]nombre de Jesús[Ab]
 Es pode[Eb]roso para rescat[Ab]ar
@@ -56,5 +56,8 @@ Se [Eb]rompen cadenas
 Se [Gm]rompen cadenas
 El [Cm]nombre de Je[Ab]sús
 El [Eb]nombre de Je[Gm]sús
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Eb]
+{end_of_verse}

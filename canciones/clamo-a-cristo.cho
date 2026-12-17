@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Gm] [F]
 Tu nombre Jes[C]úS,  Calma t[Bb]oda tempest[F]ad
 Tu nombre Jes[C]ús,  Vida a [Bb]lo muerto d[F]a
@@ -27,3 +27,4 @@ C[Fm/C]ada vez que clamo a [C]Él
 Muert[C]e ya no re[Gm]inas m[F]ás,  Tumba[C] hoy vacía [Gm]estás[F]
 Lo [C]muerto vivirá,  Lo mue[C]rto vivirá
 Lo [Bb]muerto vivirá  En tu no[F]mbre Cristo
+{end_of_verse}

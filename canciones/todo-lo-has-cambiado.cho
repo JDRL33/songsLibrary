@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [C] [G]
 Me has enseñ[F]ado a ve[C]r la vida en libe[G]rtad
 Me has dado [F]una nuev[C]a identid[G]ad
@@ -18,3 +18,4 @@ Y no me c[F]alla[C]ré[G][Am]
 Día y noche c[F]antar[C]é[G][Am]
 Pues t[F]odo tú lo ha[C]s cambiad[G]o[Am]
 [F]Todo tú lo h[C]as cambia[G]do
+{end_of_verse}

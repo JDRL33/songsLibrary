@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Db] [Ab/C] [Gb] [Db] [Ab/C] [Gb]
 [Db]I could sin[Ab/C]g Your Na[Gb]me for all my life
 [Db] And stil[Ab/C]l find mo[Gb]re to love each
@@ -97,3 +97,4 @@ Jesus be the [Ebm]Name
 Jesus be the [Gb]Name
 Jesus be the [Db]Name
 That gets all [Ab]the gl[Gb]ory
+{end_of_verse}

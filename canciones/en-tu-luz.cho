@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [B] [A] [C#m] [B] [E]
 [E]Tan consumidos por tu amor
 Que hemos perdido el sentido de[C#m] nuestro alreded[A]or
@@ -20,3 +20,4 @@ Nada en este mundo se[C#m] te puede compar[A]ar
 [C#m]En Tu luz vemos la lu[B]z
 En Tu luz vemos la lu[A]z
 En Tu luz vemos la [C#m]luz[B]
+{end_of_verse}

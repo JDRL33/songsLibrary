@@ -33,6 +33,9 @@ Cada archivo `.cho` usa directivas y acordes en línea:
 - `{title: ...}` / `{artist: ...}` / `{key: ...}` / `{tempo: ...}` / `{time: ...}`
 - `{comment: ...}` o `{c: ...}` para notas (ej. "sube tono")
 - `{start_of_verse: Verso 1}` / `{end_of_verse}` (también `chorus`, `bridge`)
+- Las secciones de cada canción se separan con bloques: versos, pre-coro,
+  intro, interludio, solo y final usan `start_of_verse`; el coro usa
+  `start_of_chorus` y el puente `start_of_bridge`.
 - `{transpose: +2}` para indicar transporte sugerido
 
 ## Cómo agregar una canción

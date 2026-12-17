@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[B][Bsus][B][Bsus][B][Bsus][B][Bsus]
 Verso 1[B]:[E/B][B][E/B]
 [B]Co[E]me[B/D#] and [E]let us sing for joy, let us praise and shout aloud
@@ -26,7 +27,9 @@ Refrão:
 [E]All that You are and more
 [G#m]Prai[F#]se [E]is the of- fering we bring to You
 Instrumental:[B][E][G#m][F#][E][B]
-{comment: Verso 3}
+{end_of_verse}
+
+{start_of_verse: Verso 3}
 [B]Lo[Bsus]rd, w[B]e [Bsus]come to worship You, Lord, we bow our hearts in awe
 [B]By[Bsus] Your[B] l[Bsus]ove we are redeemed, we are Yours and You're our God
 [G#m]We a[E]re[G#m] You[E]rs and You're our God, we are Yours and You're our God
@@ -38,3 +41,4 @@ Refrão:
 [E]All that You are and more
 [G#m]Prai[F#]se [E]is the of- fering we bring to You
 [B] [E] [G#m] [F#] [E] [B]
+{end_of_verse}

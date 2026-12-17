@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [G4] [F] [C] [G]
 [F] [G4] [G] [F] [C]
 [F]  Algo es[G]tá sucedie[Am7]ndo
@@ -21,7 +21,9 @@ Un m[G4]over de av[G]ivamient[Am]o
 [G]Venga t[Am]u reino aqu[F]í
 Y[C] llena esta casa
 [G]  Con tu [Am7]espíritu oh [F2]Dios
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [F] [C] [G]
 [C] [F] [C]
 [G4] [F] [C] [G]
@@ -32,3 +34,4 @@ S[C]e que estás [G4]obrando
 [F]Y Haz t[C]u volunt[G]ad
 Se que estás obr[F]ando
 Se[C] que estás o[G4]brando
+{end_of_bridge}

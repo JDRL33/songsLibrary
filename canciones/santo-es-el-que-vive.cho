@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [A] [G] [Em] [F#7]
 S[Bm]anto es el que vive
 Santo es el que reina
@@ -48,7 +48,9 @@ S[G]anto en el pesebre
 S[Em]anto en el sepulcro
 S[F#7]anta es su sangre
 Derramada en la cruz
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [G] [A] [Em] [G] [F#7]
 [G] [A] [Em] [G] [F#7]
 Todos l[G]o verán
@@ -99,5 +101,8 @@ Todos l[Bm]o verán
 Como Rey en las nubes v[A]olverá
 Coronado en poder y aut[G]oridad
 El Cord[Em]ero y Le[F#7]ón reinará
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bm] [A] [G] [Em] [F#7]
+{end_of_verse}

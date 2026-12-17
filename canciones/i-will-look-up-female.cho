@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 {comment: G  A x2)}
 VERSE 1:
 [G]All the worrie[A]s of this world
@@ -40,3 +40,4 @@ BRIDGE:
 [G]King of Kings
 [A]Mighty Savior
 [Bm]All my life,[A] all my cares on you
+{end_of_verse}

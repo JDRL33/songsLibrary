@@ -3,15 +3,20 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Em][D][G][Bm][C]
 [Em]En-c[D]on-t[G]re [Bm]   [C]el faro inmenso que me da la [Em]vida sana mis [D]heridas
 [Em]Dul-c[D]e p[G]az,[Bm]    [C]Refugio enterno en quien co[Em]nfiar, vida nueva me [C]das
 [Em]Em [D]res [G]tu[Bm] , la [C]única razón de mi [Em]vida para que [D]sonria
 [Em]Y -[D]al [G]fina[Bm]l , [C]me he dado cuenta que al cami[Em]nar tu conmigo est[C]aras
-{comment: Precoro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [Am]Y aun en medio de p[D]ruebas,     [Am]cuando tengo pro[D]blemas
 [Am]Aunque no tenga [C]fuerza, Tu mano , me [D]das.
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]Padre nuestro [D]que estas [Em]   en los [Bm]cielos, S[C]ALVAME
 [G]Padre nuestro [D]que estas [Em]   en los [Bm]cielos, C[C]AMBIAME
 [Am]Hoy que puedo [C]sentir, que sin ti yo no [Am]puedo, AY[D]UDAME
@@ -20,3 +25,4 @@ Intro:[Em][D][G][Bm][C]
 [G]Padre nuestro [D]que estas[Em]    en los c[Bm]ielos, [C]ABRAZAME ABRAZAME IEE IEEE
 [G]Padre nuestro [D]que estas[Em]    en los c[Bm]ielos, [C]AYUDAME
 [Am]Hoy que puedo [C]sentir, que sin ti yo no [Am]puedo, AY[D]UDAME
+{end_of_chorus}

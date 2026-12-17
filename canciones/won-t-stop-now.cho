@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [D] [A]
 [F#m] [E] [D]
 I give You gl[A]ory
@@ -77,3 +77,4 @@ And [E]it won't stop now[A/C#]
 [E]  By faith I see a mi[A/C#]racle
 [D]  My God made me a pro[F#m]mise
 And [E]it won't stop now[A/C#]
+{end_of_verse}

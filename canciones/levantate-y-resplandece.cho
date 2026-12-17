@@ -3,7 +3,7 @@
 {key: C#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m] [E] [A] [F#m]
 [C#m]Abre tus puertas, p[A]or que tu amanecer llego
 [C#m]Tu solo brilla, tu[A] luz nunca se apaga[C#m]ra
@@ -16,3 +16,4 @@ Eres f[B]uerte en mi[A]
 Con mi[C#m] luz mi po[B]der te cubri[A]ra
 [E]Resplan[F#m]dece en [A]las nacion[B]es
 Sin [C#m]temor br[B]illaras levan[A]tate
+{end_of_verse}

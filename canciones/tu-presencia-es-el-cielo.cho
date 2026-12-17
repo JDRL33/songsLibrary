@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [F] [C]
 [Am] [F] [C]
 Quien c[C]omo tu en la ti[F]erra oh Seño[C]r
@@ -28,3 +28,4 @@ Y n[C]ada en este m[F]undo saciar[C]a
 Jes[Am]ús tu copa n[F]o se secara[C]
 Jes[Am]ús tu copa n[F]o se secara[C]
 No acabar[C]a
+{end_of_verse}

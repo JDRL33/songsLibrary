@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [F#/A#] [G#m] [E]
 [B]   Dios de mi [F#/A#]corazón,  [G#m]    en ti encontre mi s[E]alvación
 [B]   Tu gloria y [F#/A#]majestad [G#m]    quiero siempre c[E]ontemplar
@@ -19,5 +19,8 @@ Dios incompar[E]able eres [B]tú
 [B]   Nunca me sepa[F#/A#]raré de tu gran a[G#m]mor
 Eres mi Señ[E]or mi salva[B]dor ([F#/A#]repetir[G#m])[E]
 [B] Ale[F#/A#]luya,   [G#m]    Aleluy[E]a
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [B] [F#/A#] [G#m] [E]
+{end_of_verse}

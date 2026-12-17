@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [C#m7] [G#m7] [E]
 [B]He buscado en todo lugar
 [C#m7]Tu amor me vino a encontrar
@@ -33,3 +33,4 @@ Hoy y s[F#4]iempre cantar[E]é
 Celebraré[B]
 Celebrare[B][C#m7][G#m7][E]
 Celebrare[B][C#m7][G#m7][E]
+{end_of_verse}

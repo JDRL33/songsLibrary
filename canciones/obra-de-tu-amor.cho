@@ -3,8 +3,11 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 X2
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [Em] [C] [G] [D]
 [Em]Antes de [C]nacer
 [G]Tú pensaste e[D]n mí
@@ -27,7 +30,9 @@ Del alfar[D]ero esto[Em]y[G]
 Moldeado a [C]la imagen
 Del alfar[D]ero esto[Em]y
 X2
-{comment: Interlude}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Em] [C] [G] [D]
 [Em]Mi fragilid[C]ad
 Tú p[G]uedes t[D]omar
@@ -43,7 +48,9 @@ Tus mano[Em]s me forma[C]ron
 Moldead[C]o a la imagen
 Del alfar[D]ero esto[Em]y /[G]
 X2
-{comment: Bridge}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [G/B]Tómame, renué[C]vame
 H[Em]azme otra ve[D]z
 Q[G/B]uiero estar[C] ante el alf[D]arero
@@ -51,3 +58,4 @@ Q[G/B]uiero estar[C] ante el alf[D]arero
 H[Em]azme otra ve[D]z
 Q[G/B]uiero estar[C], ante el al[D]farero
 Ante el alfarero[G]
+{end_of_bridge}

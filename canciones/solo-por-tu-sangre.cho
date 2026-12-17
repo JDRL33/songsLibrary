@@ -3,6 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Bb]Solo por tu Sangre[Gm7], solo por tu Sangre
 S[Eb]olo por tu Sangre,[Cm7] puedo estar [F4]contigo[F]
 So[Bb]lo por tu muerte, Tú me di[Gm7]ste vida
@@ -10,8 +11,11 @@ Cuando res[Eb]ucitaste tu vict[Cm7]oria tambien fu[F]e mia
 [Eb]Puedo[F/Eb]      e[Bb/D]ntrar, [Bb]    a [Eb]tu s[F/Eb]anto lug[Bb/D]ar[Bb]
 T[Eb]odos mis pe[F/Eb]cados clav[D]aste  en[D/F#] la   c[Gm7]ruz
 Por s[Ab]iempre y sie[F]mpre
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Ab] [Bb/Ab] [Eb/G] [F/G]
 [G/F] [F/Eb] [Ab/Db] [Db/B] [Bb/D]
 [Ab] [Bb/Ab] [Eb/G] [F/G]
 [G/F] [F/Eb] [Ab/Db] [Ab/C] [Bb/D] [Bb]
+{end_of_verse}

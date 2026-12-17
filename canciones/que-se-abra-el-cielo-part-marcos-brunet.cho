@@ -3,6 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Di[A]os bienvenido a este lugar
 Y en nuestro c[E/G#]orazón[F#m]
 V[D7M/A]en y haz tu volunt[A]ad[A2]
@@ -11,7 +12,9 @@ Con tu fuego abr[E/G#]azador[F#m]
 V[D7M/A]en y muévete otra v[A]ez[E][E4][E]
 Esp[D]íri[E]tu,[F#m]  avív[D]ano[E]s[F#m]
 Te [D]anh[E]ela[F#m]mos Dio[E]s
-{comment: Interlúdio 1}
+{end_of_verse}
+
+{start_of_verse: Interludio 1}
 [F#m] [A] [F#m] [E]
 [A]Ante tu gloria y majestad
 Sabemos que est[F#m]ás
@@ -25,7 +28,9 @@ Esp[D]íri[E]tu,[F#m]  avív[D]ano[E]s[F#m]
 Te [D]anh[E]ela[F#m]mos Dio[E]s
 Esp[D]íri[E]tu,[F#m]  avív[D]ano[E]s[F#m]
 Te [D]anh[E]ela[F#m]mos Dio[E]s
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [F#m] [A] [F#m] [E]
 [F#m] [A] [F#m] [E]
 Que se abra el ci[F#m]elo
@@ -54,7 +59,9 @@ Tu r[D]eino se mueve aquí
 En t[A]i esta nuestra esperanza
 Oh, Gran Di[E]os
 Oh, Gran Dios
-{comment: Interlúdio 3}
+{end_of_verse}
+
+{start_of_verse: Interludio 3}
 [F#m] [A] [F#m] [E]
 [F#m] [A] [F#m] [E]
 [F#m] [A] [F#m] [E]
@@ -78,7 +85,9 @@ Tu r[D]eino se mueve aquí
 En t[F#m]i esta nuestra esperanza
 Oh, Gran Di[E]os
 Oh, Gran Dios
-{comment: Interlúdio 4}
+{end_of_verse}
+
+{start_of_verse: Interludio 4}
 [F#m] [D] [A] [E]
 [A] [F#m] [E]
 [A] [F#m] [E]
@@ -92,3 +101,4 @@ Tu r[D]eino se mueve aquí
 En t[A]i esta nuestra esperanza
 Oh, Gran Di[E]os
 Oh, Gran Dios
+{end_of_verse}

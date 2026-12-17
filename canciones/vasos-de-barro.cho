@@ -3,13 +3,15 @@
 {key: F#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B]Ve[D#m]rso[F#][C#]
 [D#m] Con Tu Luz[A#m], Alumbranos[B]
 Queremos [F#]Ser Tu [C#]Resplan[D#m]dor
 Enciendenos[A#m] Para Alumbrar[B]
 El Mundo [F#]Tiene [C#]Que Saber
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [B] Que Tu Eres V[D#m]ida
 Que Tu Eres L[F#]uz
 Abre Sus [C#]Ojos
@@ -17,7 +19,9 @@ Dejales ver
 [B] Que En Ti Esta T[D#m]odo
 Que Tu Eres P[F#]az
 Que Tu Eres [C#]Rey De Majes[B]tad[G#m]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [B]Usam[D#m]e
 Te Entrego Mi V[F#]ida
 Mi Hoy Mi Ma[C#]ñana
@@ -26,12 +30,15 @@ Construye Tu R[F#]eino
 Con Vasos De B[C#]arro
 Para Pasar Al Verso
 [B]Ve[G#m]rso[D#m]
-{comment: Pre-Coro}
-{comment: Coro}
-{comment: Solo}
+{end_of_chorus}
+
+{start_of_verse: Solo}
 [B]Co[D#m]ro[F#][C#][B][G#m]
 Para Pasar Al Coro Otra Vez
 [A#m]Coro
-{comment: Outro}
+{end_of_verse}
+
+{start_of_verse: Final}
 [B] [G#m] [D#m] [A#m]
 Final -("")[B]
+{end_of_verse}

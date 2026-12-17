@@ -3,8 +3,11 @@
 {key: C#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Em  D  C  Cmaj7  Am7   B7
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 S[Em]é que hay un mun[Cmaj7]do en mi interior
 [Am]Invisible a lo[Am7]s demás
 Que requie[B7]re mi atención
@@ -37,3 +40,4 @@ No me de[B7]bes d[D]escuidar
 [D]Que mi vida e[C]stá completa
 [G]Cuando estoy[Am] cerca[B7] de él
 ( [Em]    [D]   [C]    [Cmaj7]     )[Am7][B7][Em]
+{end_of_verse}

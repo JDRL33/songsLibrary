@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[G][C][G][D][C]
 [G]Eres mi [C]aire, eres [G]mi paz
 Tu amor [D]me da [C]vida y me hace so[G]ñar
@@ -13,7 +14,9 @@ Y ando [D]perdi[C]da si tu no [G]estas
 Descanso en tus b[C]razos y habito en tu ser[Em]
 Quiero viv[D]ir [C]en ti
 Y no [D]tengo que explic[Em]arlo sé [C]que te necesito Dios.
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Em]Conti[C]i-go, qui[G]ero habitar quiero [D]perderme en tu gloria
 [Em]Conti[C]i-go siempre ca[G]minar mis ojos c[D]errados, confiand[C]o que tu
 Siempre a mi [D]lado[G] estar[C]ás[G].[D][C]
@@ -27,9 +30,12 @@ Coro 2
 [Em]Conti[C]i-go siempre ca[G]minar mis ojos c[D]errados, confiand[C]o que tu
 [C]/Siempre a mi[D] lado es[C]tarás/
 [C]Siempre a mi [D]lado e[D]starás.
-{comment: Final}
+{end_of_chorus}
+
+{start_of_verse: Final}
 [C]/Siempre a m[D]i lado[C], si tu/
 [D] Es[G]tarás.
 Hola a todos esta es mi primera transcripción, espero les guste.
 soy Jazmi de quibdo-colombia, Abrazos y Saludos
 desde la Iglesia CCAMAV,DIOS LOS BENDIGA
+{end_of_verse}

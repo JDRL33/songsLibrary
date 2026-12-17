@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#m7] [E] [D] [A/C#] [Bm7] [D]
 [E4] [E] [A4] [A] [G] [D/F#]
 [F6] [E7(4/9)] [E7(9-)]
@@ -53,3 +53,4 @@ Te ad[Bm7]oro a Tí Señ[E]or
 Te ad[Bm7]oro a[Bm5-] Tí[F#m7][E]
 Te ad[Bm7]oro a Tí Señ[E]or
 Te ad[Dm]oro [E7(4/9-)]a Tí[E7(9)][A]
+{end_of_verse}

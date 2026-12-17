@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [F] [C] [G]
 Es su [C]forma [F]de mi[C]rar viendo todo [F]bien o [C]mal
 A[G/B]uun a[Am7]sí  el [G]cubre mi pe[F]sar
@@ -29,3 +29,4 @@ Fi[C/E]deeeli[F]dad, su fideli[C]dad
 [G]Caa[F/A]daaa [G/B]moooo[C]mento la [D]veo [D/F#]eeeen [G]mí
 [G]Naa[F/A]daa  [G/B]mee  [C]falta, pues [C7]too[Dm]doo [C/E]prooo[F]vees
 ¡[Cº]Gra[F#]ndee[C/G]  Señor, es[G4] tu fi[G]deli[C]dad!
+{end_of_verse}

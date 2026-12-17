@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Am] [F]
 [C] [Am] [F]
 [C] [Am] [F]
@@ -32,7 +32,9 @@ He i[C/E]s Lord
 [C] I'm not afraid any[G]more
 He is[C/E] Lord
 He is[F/A] Lord
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [F] [C/E] [G] [C/E] [F] [C/E] [G] [C/E]
 [F]And at his name the [C/E]mountains [G]bow
 Lift every voice [C/E]declare it[F] now
@@ -46,3 +48,4 @@ He i[C/E]s Lord
 [C] I'm not afraid any[G]more
 He is[C/E] Lord
 He is[F/A] Lord
+{end_of_verse}

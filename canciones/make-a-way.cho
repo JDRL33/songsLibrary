@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [B] [F#]
 [E] [B] [F#]
 [E] [B] [F#]
@@ -77,8 +77,11 @@ You will make a [E]way
 You always [B/D#]make a [F#]way
 You will make a [C#m]way[E][G#m]
 You always make a [F#]way
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E] [G#m] [F#]
 [E] [G#m] [F#]
 [E] [G#m] [F#]
 [E] [G#m] [F#]
+{end_of_verse}

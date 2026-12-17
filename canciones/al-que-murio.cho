@@ -3,15 +3,21 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Es[D]tamos Reu[A]nidos An[G]te El Trono
 Para Ad[A]orarte
 Toda Len[D]gua Hoy Con[A]fiesa
 Que S[G]olo Tú, Tu Er[A]es Digno
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Nos[G] Postramos, Nos R[A]endimos
 Todo[G]s Unidos, Cantamo[A]s A Una Voz
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Al[D] Que M[A]urió Pe[Bm]ro Resuci[G]to
 Al[D] Que [A]Venció Y[Bm] Se Leva[G]nto
 Al [D]Que V[A]ive Y Pr[Bm]onto Vo[G]lverá
 Sea [D]La Gloria, L[A]a Honra Y E[G]l Poder
+{end_of_chorus}

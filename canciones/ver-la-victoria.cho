@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [F] [C]
 [Am] [F] [C]
 [Am]No prosperar[F]á el arma forj[C]ada
@@ -17,7 +17,9 @@ La bat[C]alla es tuya Señ[G]or
 Voy a ver la vic[Am]toria
 Voy a ver la vic[F]toria
 La bat[C]alla es tuya Señ[G]or
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Am] [F] [C]
 H[Am]ay poder
 En el [F]nombre de [C]Cristo
@@ -37,7 +39,9 @@ La bat[C]alla es tuya Señ[G]or
 Voy a ver la vic[Am]toria
 Voy a ver la vic[F]toria
 La bat[C]alla es tuya Señ[G]or
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [F] [G] [Am]
 [F] [Am] [G]
 [F]Todo lo que viene del enem[G]igo
@@ -76,3 +80,4 @@ Lo transformas [Am]para [G]bien
 [F]Todo lo que viene del enem[G]igo
 Lo transformas [Am]para [F]bien
 Lo transformas [Am]para [G]bien
+{end_of_verse}

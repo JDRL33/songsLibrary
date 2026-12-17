@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [A] [C#m] [B]
 [A9] [E]
 [E] Cuando nadie me [A]ve, en la intimi[E]dad
@@ -23,3 +23,4 @@ Ser ll[F#m7]amados instru[A]mentos de tu a[B]mor
 Es por tu gr[E]acia [B]  y tu per[C#m]dón[C#m/B]
 Mi ju[F#m7]sticia queda lej[B7]os de tu perfección[E].  ( Coro novamente)
 Final:[E][A][B][E]
+{end_of_verse}

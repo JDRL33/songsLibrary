@@ -3,13 +3,15 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Bm] [D] [C]
 [G]Dame de be[Bm]ber
 Agua viva [D]yo an[C]helo
 [G]Sacia mi [Bm]sed
 Tu palabra [D]es mi ali[C]mento
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Ven i[C]núnda[G]nos
 Que[D]remos más [C]de Ti oh [G]Dios
 Tu [D]gloria ven [C]derrama [G]hoy
@@ -23,7 +25,9 @@ H[G]áblame [Bm]hoy
 Tu palabra [D]me da [C]vida, Oh
 [G]Padre de a[Bm]mor
 Acércame a [D]Ti cada [C]día
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Ven i[C]núnda[G]nos
 Que[D]remos más [C]de Ti oh [G]Dios
 Tu [D]gloria ven [C]derrama [G]hoy
@@ -58,5 +62,8 @@ Ven llena este [G]lugar
 [D]Con pasión venimos a [G/B]clamar
 De[C]sesperados por tu pal[G]pitar[D]
 Te amamos,[G/B] te amamos[C]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G]
+{end_of_verse}

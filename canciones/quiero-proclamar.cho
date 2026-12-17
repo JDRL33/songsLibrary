@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 (capo en el primer traste)
 INTRO:[D][A][Bm][G]
 [D]Quiero [A]procla[Bm]mar
@@ -17,7 +18,9 @@ INTRO:[D][A][Bm][G]
 [D]Mi Seño[A]r, mi P[Bm]adre
 El du[G]eño de mi A[D]mor.
 (ENTRA EL INTRO: D-A-Bm-G)
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Mi Señor, mi fuerza, mi guia
 Mi Señor, mi Padre
 El dueño de mi Amor
@@ -27,5 +30,8 @@ Que hoy estoy  completo
 [E]Pues Tú ere[G]s.......
 [E]Pues Tú ere[G]s.......
 [E]Pues Tú eres[G].......
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Mi Señor......Y el intro se repite junto con el coro
+{end_of_chorus}

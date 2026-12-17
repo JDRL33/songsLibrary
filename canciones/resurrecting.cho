@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F7M(9)] [Am7] [Gsus]
 [F7M(9)] [Am7] [Gsus]
 [F7M(9)] [Am7] [Gsus]
@@ -59,6 +59,9 @@ T[Gsus]o Christ our king
 ( [F7M(9)]        [C]   [Gsus]  )[C/E][F7M(9)][C][Gsus]
 [F7M(9)]The res[C]ur[Gsus]rected king
 [F7M(9)]Is resurrecting me
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F7M(9)] [Am7] [Gsus]
 [F7M(9)] [Am7] [Gsus]
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 D[C]eja de heri[C]rte
 Deja [Am]de poner en mi boca
 Palabras que nu[F]nca di[G]je
@@ -44,7 +45,9 @@ Y es que no hay [C]nada
 Hagas lo que [Am]hagas
 Por fa[F]vor Deja de d[G]ecir
 Que no eres amada por[C] mí
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [Dm] [C] [G] [Am]
 [Dm] [F] [G]
 Y es que aunque [Am]peques y me cambies
@@ -69,3 +72,4 @@ Y es que no hay [C]nada
 Hagas lo que [Am]hagas
 Por fav[F]or deja de d[G]ecir
 Que no eres amada por[C] mi
+{end_of_verse}

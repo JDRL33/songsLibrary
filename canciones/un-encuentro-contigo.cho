@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [F] [G]
 Te bu[Am]scaré de madrugada
 Te busca[G]ré al anochecer
@@ -19,3 +19,4 @@ Que v[Am]uelva la consagración
 Que v[G]uelva la intimidad
 Si el L[F]eón está rugiendo
 Alguien t[G]iene que profetizar
+{end_of_verse}

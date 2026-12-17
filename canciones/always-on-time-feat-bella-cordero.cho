@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [A] [Bm] [G]
 I re[D]member how You pro[A]vided
 How You [Bm]held me through the [G]night
@@ -56,7 +56,9 @@ Never been a [C]moment that You weren't in it
 There's never been a [G]time that
 You didn't see me through, God
 So [Em]I worship You
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [D] [C] [G]
 So I [Em]worship You
 [D]Jesus
@@ -67,3 +69,4 @@ You were [Em]always on time
 When I went through the [Am]fire
 You were right there be[G]sidе me
 You were [Em]always on timе
+{end_of_verse}

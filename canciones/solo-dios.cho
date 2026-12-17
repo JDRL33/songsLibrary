@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [G] [F] [C] [G]
 Tú nos v[Am]iste, nos form[G]aste
 Con cuid[F]ado en cada p[C]aso, en cada p[G]aso
@@ -52,3 +52,4 @@ Es un a[A]rte eleg[G]ante
 Dignif[F]icas cada p[C]ieza, cada p[G]ieza
 Sigo r[Am]oto, pero ent[G]ero
 Tu peg[F]aste cada p[C]ieza con pacienc[G]ia
+{end_of_verse}

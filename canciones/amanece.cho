@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [C] [G] [Bm7] [D]
 [Em]Tu l[C]uz [G]trae un nuevo d[Bm7]espert[Em]ar[C]
 Nuev[G]o tiempo q[Bm7]ue abri[Em]rá[C]
@@ -20,3 +20,4 @@ Respland[C]ece h[D]oy con tu perd[Em]ón, con tu a[G]mor
 [G/B]La oscur[C]ida[D]d no tie[Em]ne luga[G]r
 [C]Amanece h[D]oy con tu per[Em]dón, con t[G]u amo[G/B]r
 ( [C]   [D]   [Bm] )[Em]
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [F]Aquí estoy [Dm]otra vez
 Con el c[Bb]orazón rendido y s[Gm]entado a tus p[C]ies
 Aquí e[F]stoy ante t[Dm]i
@@ -17,8 +18,11 @@ Re[Gm]cibe ahora esta canci[F]ón
 Que sa[Bb]le de mi coraz[Bbm]on
 De gr[Gm]atitud y a[C]mor por ti Jesu[F]s
 (sobe para Sol maior no Coro (G) )
-{comment: PUENTE}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [C]Ya son muchas vec[Am]es
 Que no enc[D]uentro las palab[B7]ras
 Que describ[Em]an lo que si[Em/D]ento en mi interi[A]or
 Solo [Am]se que siempre es[G]cuchas cuando i[C]ntento expres[A]arte mi amo[D]r (sobe para La maior  (A) )
+{end_of_bridge}

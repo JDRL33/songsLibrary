@@ -3,7 +3,7 @@
 {key: C#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m]Verso [A]1[F#m]
 [C#m]Somos hijos de Dios
 cantando a una v[A]oz con esper[F#m]anza
@@ -11,21 +11,29 @@ cantando a una v[A]oz con esper[F#m]anza
 la fuerza que en [F#m]ti hay
 Y c[C#m]on nosotros tú vas y hoy las mur[A]allas polvo ser[F#m]án
 Ya cay[B]endo están
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Cant[A]ar, hoy cant[C#m]ar
 con adoraci[E]ón desde el coraz[B]ón
 Cant[A]ar, hoy cant[C#m]ar
 y todos sabr[E]án cuan fiel eres t[B]ú,
-{comment: Intro}
+{end_of_chorus}
+
+{start_of_verse: Intro}
 Oh Dios
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [C#m]Te exaltamos, oh Rey
 Atamos el m[A]al
 Estás con nos[F#m]otros
 Tu am[C#m]or destruye al temor
 y hoy la mur[A]allas polvo ser[F#m]án
 Ya cay[B]endo están
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Cant[A]ar, hoy cant[C#m]ar
 con adoraci[E]ón desde el coraz[B]ón
 Cant[A]ar, hoy cant[C#m]ar
@@ -40,3 +48,4 @@ Bridge
 Las murallas caen
 [A]Oh-oh! Oh-oh! Oh! Oh!
 [F#m]Oh-oh! Oh-oh! Oh! Oh!
+{end_of_chorus}

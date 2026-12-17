@@ -3,8 +3,11 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [C9][Am7][F][F9]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [C9]   Si  fue en la  cru[G]z   que yo enc[Am7]ontré[Am7/G]
 La p[F]az y el gozo que llenan
 La [Em7]gracia que lo cambió [Am7]todo
@@ -25,6 +28,9 @@ En [Dm7]real adora[G5]ción
 La [F]condición de mi [F9]alma
 Lo [Em7]lejos que me ha[Am7]llaba
 De [Dm7]su perfecto [G4]amor[G]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Am]Fue en [F7M]la      [F6(9)]       [F9]cruz      [F]    [G4]wu
 [Am]Fue en l[F9]a        [G4]cruz   [G5]wu
+{end_of_verse}

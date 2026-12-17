@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [G] [D] [A]
 [Bm] [G] [D] [A]
 Se [Bm]abren los cielos
@@ -22,3 +22,4 @@ Al v[G]er la novia unirse a ad[D]orar[A]
 [Bm]Ángeles se unen hoy
 Cant[G]amos a una sola voz
 S[D]anto, S[A]anto
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[F/D][C/E][Bb][F][C][Bb]
 [F/D] [C/E] [Bb] [F] [C/A] [Bb/C]
 [F]Padre yo vengo ah[C]ora hacia a ti
@@ -13,7 +14,9 @@ Padre en t[F]i est[Bb]oy en mi [C]casa
 Padre en [F]ti se[Bb]guro est[C]oy
 Padre en [F]ti en[Bb]cuentro [C]la paz
 [Dm7]Mi    buen p[Gm]adre, [C]      Mi amor
-{comment: INTRO}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [F]Padre contigo nad[C]a me faltara
 Llenas[Gm] toda mi [Bb]alma [C]y anhelo
 E[F]stoy protegido si a mi[C/E] lado estas
@@ -26,3 +29,4 @@ Padre en [F]ti e[Bb]stoy en [C]mi casa
 Padre en [F/A]ti seg[Bb]uro es[C]toy
 Padre en t[Gm]i   encuentro la [Am9]paz
 Mi    buen   padr[Eb]e,  [Bb/D]       [C]  Mi amor[F]
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [A] [D] [G]
 Oh, bue[Bm]n Señor[A]
 V[D]en y cambia todo lo que está mal[Bm] en mí[A]
@@ -11,7 +11,9 @@ Pu[D]rifica, Dios
 T[Bm]ú, mi vivir[A] aquí[G]
 C[G]rea en mí, un[D] corazón que te [A]agrade
 V[G]asija que, an[D]te Ti, se der[A]rame
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Bm] [A] [D] [G]
 Renueva Tu Espír[Bm]itu en mí[A][D][G]
 Renu[Bm]eva Tu Es[A]pírit[D]u en m[G]í
@@ -24,7 +26,9 @@ C[G]rea, en mí, un[D] corazón que te [A]agrade
 V[G]asija que, an[D]te Ti, se derr[A]ame
 C[G]rea, en mí, un[D] corazón que te a[A]grade
 V[G]asija que, an[D]te Ti, se derr[A]ame, Dios
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [Bm] [A] [D] [G]
 Renueva Tu Espíri[Bm]tu en mí[A][D][G]
 Renu[Bm]eva Tu Es[A]pírit[D]u en m[G]í
@@ -47,3 +51,4 @@ Y[Bm] renueva T[A]u Espíri[D]tu en [G]mí
 O[Bm]h, renueva T[A]u Espíri[D]tu en m[G]í
 R[Bm]enueva T[A]u Espíri[D]tu en m[G]í
 Uh-oh
+{end_of_verse}

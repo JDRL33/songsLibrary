@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: [Am] -[F]
 [Am]Sobre la faz de la ti[F]erra camino el señ[Am]or[F]
 [Am]Con su voz construy[F]o toda la creac[Am]ión[F]
@@ -15,7 +16,9 @@ En mi muévet[Am]e.
 [Am]Y con sus manos las estr[F]ellas afir[Am]mo[F]
 [Am]Con un soplo de ali[F]ento la vida me [Am]dio[F]
 [Am]Como no ha de mov[F]erse en mi coraz[Am]ón[Am]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]Desde el principio siempre te has mo[Dm]vido[F][Em][F][G]
 Hoy te pido que nunca te dejes [Dm]de   mo[F]ver[Em][F][G]
 Muévete ahora que te neces[Dm]ito[F][Em][F][G]
@@ -26,3 +29,4 @@ Sube a D
 Muévet[D]e, [A/C#]      muéve[Bm]te[G]
 Muév[D/F#]ete  Oh [A/C#]Dios en m[Em]i[G]
 En mi muévet[D]e.
+{end_of_chorus}

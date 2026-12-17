@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [D] Buscando [G/B]salida de la tempes[A/C#]tad
 Buscando r[F#/A#]efugio me vine a encon[Bm]trar
 Con un par[F#/A]aíso con una ciu[Em/G]dad
@@ -11,7 +12,9 @@ Inimagin[E7]able te voy a c[Asus]ontar[A]
 Pensaba que [Fsus]ya no po[F#/A#]día resis[Bm]tir
 Quería tan [F#m/A]solo una tregua t[Em/G]omar
 Por sólo un mom[E7]ento quería descan[Asus]sar[A]
-{comment: coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Y [D/F#]me recibi[G]ó un h[A]ombre incom[Bm]parab[A/C#]le[D]
 Te h[G]e estado esp[Em7]erando
 Me d[G]ijo y me son[Asus]rió[A]
@@ -27,3 +30,4 @@ con mi [Em]sangre lo com[Asus]pré[A]
 Entoncés pude [Em7]ver
 Las he[D/F#]ridas de sus man[G]os y sus [Asus]pies[A]
 Que por mí sufri[D]ó
+{end_of_chorus}

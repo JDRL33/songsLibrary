@@ -3,14 +3,18 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A]Tú eres el gozo, tú eres mi paz,
 Tú eres la fuente inagotable de Alegría.
 Tú eres refugio en la tempestad
 Tú eres la fuerza que sostiene toda mi vida.
 Y hoy decl[G]aram[D]os, que toda la ti[G]erra será l[D]lena de tu [E]Gloria.
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [A]Señor de Se[F#m]ñores, que abres los m[D]ares de toda la cr[F#m]eación[E]
 Eres Di[A]os, tu nombre e[F#m]xaltamos y hoy te ado[D]ramos
 Abrázanos c[F#m]on tu a[E]mor.
 Has lim[C#m]piado nuestro cor[D]azón, nos has da[E]do tu perd[B]ón,
 Y por [Bm]eso hoy ven[C#m]imos a re[E]ndir, Toda[D] nuestra adoración.
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D#m7] [Fm/C#] [F#] [G#m] [Fm/C#]
 [D#m7] Viene[Fm/C#],  yeshu[F#]a hamash[G#m]íaj[F/C#]
 V[D#m7]engan, l[C#]as bod[F#]as cer[G#m]ca est[C#]án
@@ -24,3 +24,4 @@ La iglesia celebrando
 La iglesia celebrando
 [B]Ohhh ohhh[Bb7] ohhh
 Viene yeshua hamashiaj
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 T[E]ú, el único R[C#m7]ey que tiene qu[E/G#]e  rein[A]ar
 El único Señ[B]or al que voy a alab[E]ar
 Hoy levanto el cor[C#m7]azón
@@ -20,7 +21,9 @@ El único Señ[B]or al que voy a alab[E]ar
 Hoy levanto el cor[C#m7]azón
 Al que lo conqu[A]istó
 Simplem[E/B]ente porque T[B]ú eres Di[E]os
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A7M] [E/G#] [F#m7] [E] [B]
 Y a T[A7M]i toda la alab[E/G#]anza
 Todo el pod[F#m7]er y el honor
@@ -46,3 +49,4 @@ Al que lo conquist[A]ó
 Simplem[E/B]ente porque T[B]ú eres Di[A]os
 Simpl[E/B]emente porque T[B]ú eres Di[A]os
 Simplem[E/B]ente porque T[B]ú eres Di[E]os
+{end_of_verse}

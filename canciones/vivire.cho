@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm7] [G] [D2] [F#m7]
 [Bm7]    Oigo voces que[G]
 Me quieren hundir[D2]
@@ -55,3 +55,4 @@ Para cont[D2/A]ar Tus marav[A]illas
 No morir[Bm7]é, vivir[G]é
 Para cont[D2/A]ar Tus marav[A]illas
 Jes[Bm7]ús[G][D2/A][A]
+{end_of_verse}

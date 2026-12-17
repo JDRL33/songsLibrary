@@ -3,9 +3,11 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Am]
-{comment: verso I}
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 Alzar[Am]é mis ojos a los mo[Em]ntes,  ¿De dónde vendr[E7]á mi socorro?[F7m]
 Mi so[Am]corro viene de Jeh[Em]ová,  Que hizo los c[E7]ielos y la tierra[F7m]
 No se dormir[F7m]á, El que guarda mi alma[G], Por siempre me defenderá,No se ca[E7]nsará[Am]
@@ -20,7 +22,9 @@ Mi alabanza será mi arma,  Cuando levanto mis manos Él gana mis batallas
 Y como David escribió este salmo,  Ahora lo tomo y lo vuelvo mi canto
 {comment: Verso I · Pre-Coro · CORO}
 Am
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Mientras yo ala[Am]bo, Él pelea[Am#5] mis batall[Am]as, Mientras yo alabo, Él pelea mis batallas[Am]
 [Am#5] [Am]
 No es con mis fu[Am]erzas que[Am#5] yo vencer[Am]é, Es por Su Espíritu que tiene Poder.[F]
@@ -36,4 +40,4 @@ Ese g[Dm7]igante se va pal’ suelo,  [E7]¡Un, dos, tres!
 Y c[F7m]omo David escri[E7]bió este salmo
 [F7m]                    [E7]2[F][E7][Am]
 Ahora lo tomo y lo vuelvo mi canto.                            ¡amén!
-{comment: Final}
+{end_of_bridge}

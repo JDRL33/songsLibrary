@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [C#m] [F#m] [E] [D]
 [A] [C#m] [F#m] [E] [D]
 A[A]qui, me post[C#m]ro ante Ti
@@ -58,3 +58,4 @@ S[D]ana m[E]i mente
 [F#m]Tu Presenc[E]ia, Me envuelve
 [Bm]Quiero p[A/C#]or siempre estar
 [D]Ante T[E]u maje[A]stad
+{end_of_verse}

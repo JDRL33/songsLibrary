@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [G]
 Est[Bm]amos aquí reunidos[A]    e[D]n un mismo sentir
 C[A]omo en pentecostés en un[F#]idad de [F#]corazón
@@ -23,5 +23,8 @@ Me llenas con tu poder
 [Bm]   Me llena[A]s con tu presencia
 [D]           ()[F#]
 Me llenas con tu poder
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bm]
+{end_of_verse}

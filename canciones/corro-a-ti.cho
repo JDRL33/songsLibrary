@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO:[B][G#m][F#][E]
 T[B]engo hambre y sed de Ti
 V[G#m]en y saciame Señor
@@ -12,7 +13,9 @@ Pac[B]iente esperare en Ti
 Busc[G#m]ándote en la intimidad
 Da[F#]me un nuevo corazón
 Señ[E9]or
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Corro a [B]Ti tómame Señor
 Hoy te entre[G#m]go lo que soy
 En tus br[F#]azos quiero estar
@@ -24,3 +27,4 @@ Nota: las notas de la ultima parte que están
 entre paréntesis las toca la guitarra pongan
 atención a la canción para saber como van los
 cambios ... Bendiciones
+{end_of_chorus}

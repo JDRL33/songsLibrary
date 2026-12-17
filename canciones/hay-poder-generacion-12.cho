@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [G] [C]
 [Em]Soy redimido[C] y mis pecados
 Tú llev[G]aste en esa cr[D]uz
@@ -16,5 +16,8 @@ Hay poder, hay pod[Am]er
 En tu sangre,Jesú[G]s
 Todo ciego ver[D]á y todos confesarán[C]
 -  -  -[Am][G][Em][D]
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 Mi crist[Am]o , corde[G]ro , tu sa[Em]ngre me salv[D]ó
+{end_of_verse}

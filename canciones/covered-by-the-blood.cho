@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G#m] [F#/A#] [B] [B/D#] [E]
 [E] [B/D#] [B7(4/9)/C#] [B] [F#]
 The [G#m7]hill [F#/A#]I     [B]could [B/D#]not   [E]climb
@@ -22,7 +22,9 @@ The [E]cross [B/D#]has  [C#m]ranso[B]med me[F#]
 That [G#m]I    [F#/A#]would [B]find [B/D#]new  [E]life
 [E]Cru[B/D#]cifie[C#m]d wit[B]h Chr[F#]ist
 Oh [E]I’m [B/D#]alive[C#m] in C[B]hri[F#]st
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [G#m] [E] [B] [F#]
 [G#m]    Let all the saints [E]proclaim His glory
 [B]  Sing Worthy is The [F#]Lamb, sing Worthy
@@ -34,3 +36,4 @@ Oh [E]I’m [B/D#]alive[C#m] in C[B]hri[F#]st
 [G#m]    Sing worthy
 [E]  He’s worthy
 [B]  Sing Worthy is The L[F#]amb[B]
+{end_of_verse}

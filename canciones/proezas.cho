@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A/C#] [D] [F#m] [E]
 [A]Algo grande, [F#m]algo digno
 Haremos en Di[E]os,[D] haremos en Di[A]os
@@ -19,3 +19,4 @@ Pro[Bm]ezas yo har[E]e
 En Di[B]os, ha[F#]remos pro[G#m]ezas, pro[F#]ezas
 Solo em D[B/D#]ios, har[F#]emos pro[G#m]ezas, pro[F#]ezas en su no[E]mbre
 ( [B/D#]      [E] )[G#m][F#]
+{end_of_verse}

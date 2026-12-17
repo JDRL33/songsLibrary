@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [F#m] [E] [B/D#]
 [A] [F#m] [E] [B/D#]
 [A]  Anh[F#m]elo sent[E]ir[B/D#]
@@ -68,6 +68,9 @@ Te esc[E]ucho decir: Mi h[B]ijo eres tú
 [A]  Me acerco al trono de tu gr[C#m]acia
 [E]                 .[B][A]
 Me rindo ante ti, tu amor no tiene fin
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C#m] [E] [B]
 [A] [C#m] [E] [B]
+{end_of_verse}

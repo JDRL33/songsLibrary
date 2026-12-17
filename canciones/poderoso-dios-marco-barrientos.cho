@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Dm7]Eterno D[Am]ios, eres mi [C]paz
 Cuando ando en aflic[G]ción
 [Dm7]No temer[Am]é lo que vend[C]rá
@@ -11,7 +12,9 @@ Eres mi salvac[G]ión.
 Aun en mi debilid[G]ad
 [Dm7]En ti pond[Am]ré toda mi [C]fe
 Nunca me deja[G]rás.
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]Cristo mi refugio, ancla de mi fe
 [Gsus4]Tú estás conmigo, [G]nada temeré
 [Dm]Poderoso Dios, [C]Poderoso Dios
@@ -22,6 +25,9 @@ Hacia Ti yo corre[G]ré
 [Dm7]El Gran Yo [Am]Soy, principio y f[C]in
 Toda honra te d[G]aré.
 (CORO)
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [F]Siempre te a[C]labar[G]é
 [F]Siempre te alabaré.
+{end_of_bridge}

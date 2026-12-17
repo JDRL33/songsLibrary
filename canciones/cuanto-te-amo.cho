@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A2] [D2] [A2] [D2]
 [A2]Cuando me siento bien o mal
 Te [D2]adorare hasta el final
@@ -18,7 +18,9 @@ Cuánto[D2/F#] te amo[F#m7], Dios[D2]
 [A2]Cuánto te [A]amo
 Cuánto[D2/F#] te amo[F#m7], Dios[D2]
 Dios
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A2] [D2] [A2] [D2]
 Cua[A2]n do Tú das o quitas, Dios
 No [D2]cambiará tu corazón
@@ -30,3 +32,4 @@ Todo l[D2]o doy, Dios te lo doy
 [A/C#]    Porque m[F#m7]e amaste tu p[E4]rimero
 T[A2]e amo, Dios. Te amo, Dios
 Te[D2] amo, Dios. Te amo, Dios
+{end_of_verse}

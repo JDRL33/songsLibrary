@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Dm] [C] [Dm] [C] [Dm] [C]
 I'm not de[Dm]manding a [C]sign
 Or a [Dm]work of Your [C]hand
@@ -44,3 +44,4 @@ My [C/E]song will be the [G]same
 Whether You [Am]give, whether You [F]take
 My [C/E]song will be the [G]same
 [Am]Christ is eno[F]ugh for me[C]
+{end_of_verse}

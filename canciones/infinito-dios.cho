@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C]
 [C]Nuevas fuerzas tendrán
 Los que esperan en Dios
@@ -16,5 +16,8 @@ Tu no desmayas, [F]nunca   fallas
 [C]Defensor de los débil[F]es
 Nuestro Consolad[Am]or
 Nos levantaste en [F]alas   de ág[C]uilas
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [C  F  Am  F]
+{end_of_verse}

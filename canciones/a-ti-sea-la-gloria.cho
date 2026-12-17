@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: 4/4    [E]  [A]|   [A/C#]||X3[D]
 [E]  [A]|   [A/C#]||[G]
 [A]Al rey de reyes, [A/C#]Señor de Señores
@@ -10,13 +11,18 @@ H[D]oy le rendimos [G]adoraci[E]ón
 [A]Como una ofrenda [A/C#]a ti levantamos
 [D]Un corazón ll[G]eno de p[E]asión
 [C#m]Por aqu[D2]el [C#m]que nos sa[D2]lvo
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [A]A ti sea la gloria po[F#m]r todos los siglos
 Te ex[G]alten los pueblos y [D]cada nac[E]ion
 [A]Que toda la tierra pro[F#m]clame tu nombre
 Cristo [Bm]Jesús, er[D]es El Se[E]ñor, A[A]men
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 Dios Mar[F#m7]avilloso, Oh [E]Rey Majestuoso
 Hoy [D]te ofrezco mi a[Esus]doración[E]
 Ex[F#m7]alto tu nombre, dec[G]laro Eres Digno
 Cor[F#m]dero inmolado,  ED [Fmaj7]S El Señor, Eres[G] el Señor
+{end_of_bridge}

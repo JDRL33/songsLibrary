@@ -3,8 +3,11 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Verso}
 (2x)
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 [F] [F4]
 [F]  It was lonely in the dark
 But You were wo[C/E]rking
@@ -68,3 +71,4 @@ You always do it some[Bb]how
 [C] [Dm] [C/E]
 [Bb] [F/A] [Gm]
 [C] [Dm] [C/E] [B]
+{end_of_verse}

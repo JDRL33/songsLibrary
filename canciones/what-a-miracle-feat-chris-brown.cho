@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [G] [D]
 [Bm] [G] [A]
 [D]Why are you so g[G]ood to [D]me?
@@ -31,7 +31,9 @@ You c[Bm]alled me from the [A]grave
 And p[G]ulled me from the [Em]dirt
 [D]I [A]love how you lo[A]ved me fi[D]rst
 (3x)[D2][D]
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 [Bm] [A] [G] [Em]
 [D4] Oh, how great the [D]love of the father
 [D4] Oh, how great the [D]gift of the son
@@ -50,3 +52,4 @@ I will bless your[Bm] name[F#m]
 When I think of the w[D]ay [A/C#]you  [Bm]saved [D/F#]me
 [G] Every breath I b[A]reathe is for your
 [D2]Praise[D][D2][D]
+{end_of_verse}

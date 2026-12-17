@@ -3,15 +3,21 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[A/C#][D][E][F#m]
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 [A/C#]Me abrazas co[D]n tu amor, de[E]pendo solo de ti[F#m]
 [A/C#]Recuerdo tu[D]s promesas, por siem[E]pre te esperaré
 Pré-Refrão:
 [A/C#]Mi ayuda eres[D] tu contigo est[E]aré nunca te[F#m]meré, c[A/C#]onfiado en ti se[D]ñor tus pasos[E] yo seguiré
 Refrão:
 [A]Cantar[D]é gritar[A/C#]é, en libert[D]ad yo te amaré, c[A]ontigo Dios[D] proclamaré,[F#m]que en victoria v[E]iviré.
-{comment: Verso}
+{end_of_verse}
+
+{start_of_verse: Verso}
 [A/C#]Dispuesto esto[D]y señor tus fuer[E]zas están en mi[F#m]
 [A/C#]Quitaste mi a[D]flicción yo nu[E]nca te dejaré.
 [A]Uoh oh oh oh[Bm] oh, U[A/C#]oh oh oh oh[D]
+{end_of_verse}

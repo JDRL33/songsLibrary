@@ -3,14 +3,18 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A#]Tu dulce am[Dm]or [A#7]bálsamo es a mi [D#]vida
 [D#m]se derra[D#]mó [A#]para darme salvac[E#]ión
 [A#]Tu hijo f[Dm]ue el [A#7]precio por mis pe[D#]cados
 [D#m]su sangre [D#]es el [A#]sello de mi rede[E#]nción
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [D#]Y no tengo m[E#]as que mi [A#]vida [D#]para d[Dm]ar
 [D#]mi voluntad y lo que s[A#]oy
 [D#]ofrenda son en tu a[E#]ltar
 y [D#]mi decisi[E#]ón es vi[A#]vir solo [D#]para [Dm]tí
 y r[D#]esponder a e[A#]ste amor
 que co[D#]nquistó mi c[E#]oraz[A#]ón
+{end_of_chorus}

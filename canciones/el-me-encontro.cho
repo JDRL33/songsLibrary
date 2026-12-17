@@ -3,6 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
+{start_of_verse: Verso}
 No conocí de jus[D#]ticia
 Hasta que fui libre
 Y no pude ser [G#]libre
@@ -40,5 +41,8 @@ Fui ciega/o y puedo ver
 Un Cordero en mi lugar murió
 Y en mi vive el L[Bb]eón
 Por siempre te alabare
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Cm]OH [Fm]OH OH OH
+{end_of_verse}

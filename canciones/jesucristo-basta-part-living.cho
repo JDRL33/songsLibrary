@@ -3,7 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em7] [C9] [G]
 [Em7] [C9] [G]
 [Em7]    Nuestros c[C9]oraz[G]ones
@@ -53,3 +53,4 @@ Jesucr[C9]isto bast[G]a[D2][Em7][C9]
 [Em7]    Y esper[C9]anza fi[G]el[G9]
 [Em7]    En su am[C9]or confi[G]amos
 Hay desc[D]anso en [G]él
+{end_of_verse}

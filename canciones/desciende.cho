@@ -3,9 +3,11 @@
 {key: E}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 [A]  [E/G#]|  |   [B/F#]|[A][E/G#][B/F#]
-{comment: VERSO}
+{end_of_verse}
+
+{start_of_verse: Verso}
 [A]Tú que reinas e[E/G#]n los c[B/F#]ielos
 [A]Y habitas en[E/G#] la t[B/F#]ierra
 Tu re[A]ino se ha es[E/G#]tablec[B/F#]ido
@@ -17,14 +19,18 @@ VERSO(CAMBIAN LOS BAJOS)
 [A]Y habitas en[E] la t[B]ierra
 Tu re[A]ino se ha es[E/G#]tablec[B]ido
 En me[A]dio de es[E/G#]te    [B]lugar
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Desc[A]iende
 Des[C#m7]ciende
 Lo que h[A]aces en el c[E]ielo
 Hazlo aq[B]uí
 Lo que h[A]aces en el c[E]ielo
 Hazlo aq[B]uí
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 Hazlo aq[A]uí, Ha[A/B]zlo a[C#m7]quí
 [C#m7/G#]Hazlo   aq[A]uí, Ha[A/B]zlo a[C#m7]quí [C#m7/G#]
 INTERLUDIO II
@@ -47,3 +53,4 @@ COROx2
 Lo que haces en el cielo
 Hazlo aquí
 [A]Hazlo aquí
+{end_of_bridge}

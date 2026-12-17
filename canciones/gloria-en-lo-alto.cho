@@ -3,13 +3,15 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb] [Gm] [Ab]
 Quebrant[Eb]ado fuiste
 ¡Oh Je[Gm7]sús! Por mi re[Ab]belión
 Resucit[Eb]aste y hoy puedo vi[Gm7]vir
 Y de nuevo na[Ab]cer
-{comment: Pre CORO}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [Fm]Cuanto am[Ab]aste al mundo D[Eb]ios[Bb]
 [Fm]Cuanto te q[Ab]uiero agrad[Eb]ecer[Bb]
 [Cm]Gloria, Gloria en lo [Ab]Alto
@@ -50,5 +52,8 @@ Gloria en lo [Eb]Alto, Gloria al R[Bb]ey, oh
 [Cm]Gloria, Gloria en lo [Ab]Alto
 Gloria y [Eb]Honra
 Tu nombre por s[Bb]iempre grande Es
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Eb] [Gm] [Ab]
+{end_of_verse}

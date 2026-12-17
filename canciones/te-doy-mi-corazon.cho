@@ -3,11 +3,14 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [E]Mi Rey[B] y Dios
 [C#]tu ere[B]s mi lu[A]z, quiero a[C#]dorart[B]e mi Je[A]sús
 [E]hermoso Di[B]os
 [C#]mi sal[B]vador, [A]quien se comp[C#]arara,[B] a ti[F#]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C#]derrama tu Espí[B]ritu Señor[A]
 [C#]envía tu[B] miserico[A]rdia
 [C#]yo se Que en la cr[B]uz, hay salvación[F#]
@@ -20,3 +23,4 @@ A          C#        B  ==== 4 VECES
 t[E]odo lo doy por ti, te sigo [B]solo a ti
 [C#]recibe hoy mi adoración[A]
 E  adoración
+{end_of_chorus}

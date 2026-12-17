@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [E]Cuando pienso en tu[B9] amor y en tu fidelid[C#m]ad
 No puedo hacer[B9] mas,que postr[A9]arme y ad[E]orar
 [C#m]Y cuando pienso en como he si[B9]do
@@ -25,5 +26,8 @@ Tu sangre por [A9]mi, por llev[B9]ar mi pecad[E]o
 Por tu fidelid[B9]ad
 [C#m]Y no me qu[B9]iero conform[A9]ar
 [C#m]He proba[B9]do y quiero [A9]mas[B9]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E] [B9] [C#m] [B9] [A9] [E]
+{end_of_verse}

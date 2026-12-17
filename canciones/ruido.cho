@@ -3,7 +3,7 @@
 {key: Eb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Eb]
 [Eb]Sábado en silencio, s[Eb]eguro te[Eb]rminó[Cm]
 ¿Pero qué es impo[Bb]sible [Ab]para[Eb/G] mi Di[Eb]os?
@@ -44,3 +44,4 @@ Voy a vivi[Ab]r, a vivir otra [Eb]vez
 De la tumba h[Cm]oy, voy a sali[Bb]r
 Voy a vivi[Ab]r, a vivir otra [Eb]vez
 Este es el ruido que aviva los huesos[Ab][Eb/G][Eb]
+{end_of_verse}

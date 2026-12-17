@@ -3,14 +3,20 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Espí[Bm]ritu de Dios
 llena t[G]odo este lugar
 Desci[D]ende una v[A]ez mas (2)
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Con pod[Bm]er. Con pod[G]er.
 Desciende una v[D]ez mas
 y llena est[A]e lugar (2x)
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 Quiero [Bm]ver gente danzar
 Quiero [G]oír la gente hablar
 lenguas c[D]elestiales, sobren[A]aturales
+{end_of_bridge}

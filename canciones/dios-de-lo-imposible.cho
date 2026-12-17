@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A#m] [F#] [C#] [G#]
 [A#m]Jesucristo, reinas con po[F#]der
 [C#]Soberano, victorioso[G#] Rey
@@ -26,7 +26,9 @@ Soberano
 [G#]Sobera[Db/F]no
 [F#]Tuya es toda la g[G#]loria[A#m][G#]
 [F#]Tuyo es todo el [G#]honor
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [D#m] [A#m] [F#] [G#]
 [D#m] [A#m] [F#] [G#]
 [C#]Dios de lo imposible
@@ -37,3 +39,4 @@ Soberano
 [F#]Tuyo es todo el [G#]honor
 [D#m]Tuya es toda la [A#m]gloria
 [F#]Tuyo es todo el [G#]honor[F#]
+{end_of_verse}

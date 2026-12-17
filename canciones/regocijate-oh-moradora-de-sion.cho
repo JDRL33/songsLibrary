@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [A] [B] [F#] [G]
 [B] [A] [B]
 [Em]Regocíjate oh [D]Moradora de S[C]ion en tu [B]Rey[D]
@@ -19,3 +19,4 @@ Eres [Eb]Digno de suprema [F]alabanza[Gm]
 ( [F]   [G]   [Bb]    [C]   [Eb]    [F])[G][Bb][G]
 Er[Eb]es Digno de [F]suprema a[Gm]labanza
 ( [F]   [G]   [Bb]    [C]   [Eb]    [F])[G][Bb][G]
+{end_of_verse}

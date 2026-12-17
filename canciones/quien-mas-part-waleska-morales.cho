@@ -3,6 +3,7 @@
 {key: Ab}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Un instrum[G]ento soy de exaltaci[D4]ón
 Y yo nac[Em7]í para tu n[D11]ombre levant[C9]ar
 Tú escuchas [G]el cantar de la creaci[D4]ón
@@ -69,7 +70,9 @@ No hay n[Em7]adie, solo Tú, Cr[C9]isto
 Quién más es dign[G]o
 Quién más es dign[Am7]o
 No hay n[Em7]adie, solo Tú, Cr[C9]isto
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [G] [Am7] [Em7] [C9]
 Tu eres d[C9]igno, Tu eres d[D2]igno
 Y tu eres d[Em7]igno
@@ -118,3 +121,4 @@ Quién más es dign[Am7]o
 No hay n[Em7]adie, solo Tú, Cr[C9]isto
 No hay n[Em7]adie, solo Tú, Cr[C9]isto
 No hay n[Em7]adie, solo Tú, Cr[C9]isto
+{end_of_verse}

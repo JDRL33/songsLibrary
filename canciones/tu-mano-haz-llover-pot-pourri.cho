@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Em] [C] [G] [D]
 [Em] [C] [G] [D/F#]
 [Em]Escucha [C]hoy mi [G]oración
@@ -59,3 +59,4 @@ Haz [Em]llover, haz [C]llover
 [G]Abre las puertas del [D]cielo
 Haz [Em]llover, haz [C]llover
 [G]Abre las puertas del [D/F#]cielo
+{end_of_verse}

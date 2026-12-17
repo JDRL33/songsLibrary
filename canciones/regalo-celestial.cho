@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [A]
 Por am[D]or te ofreciste a la cr[A]uz por mí
 Por am[D]or fuiste presa del dol[A]or por mí
@@ -21,3 +21,4 @@ Por am[D]or tengo futuro, tengo v[A]ida en ti
 S[E]obre la muerte eres Señ[D]or resucitaste santo Di[E]os
 Eres el victorioso r[D]ey venciste con tu gran pod[E]er
 Hoy te exaltamos salva[D]dor por ti tenemos vida r[D9]ey
+{end_of_verse}

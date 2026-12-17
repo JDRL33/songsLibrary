@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [E/G#] [D7M] [E]
 [A]Eres[E/G#]   el Sol cada [D7M]mañana
 [F#7]En las buenas,[E] en las malas
@@ -39,3 +39,4 @@ Oh
 [A]Papá[C#7]
 Cada paso [D]que di junto a ti
 [Dm7]Te hizo sonreír
+{end_of_verse}

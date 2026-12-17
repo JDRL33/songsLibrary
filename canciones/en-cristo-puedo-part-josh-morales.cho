@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [Dm9] [C]
 [C] [D] [E] [G]
 [C] [D] [E] [G]
@@ -67,5 +67,8 @@ Nada es imposible para Dios
 [F]           [Dm9]           ([C]      [C]  )[D][E][G]
 Nada es imposible para Dios
 ( [F]   [Dm9]    )[C][C][D][E][G]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F]   [Dm9]  (  [C]    [C]  )[D][E][G][D][F]
+{end_of_verse}

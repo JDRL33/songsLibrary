@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 Al iniciar el piano hace Bbm - G# - F#-F# - G#-G#
 ([Bbm/C#] -  - )[F#][G#]
 ([Bbm] -  - [F#])[G#]
@@ -36,3 +36,4 @@ Eres tu[F#] mi fu[G#]erza y salvaci[Bbm]ón
 la gl[C#]oria y el hono[F#]r te p[C#/G#]ertenecen D[G#]ios
 (FIN)
 [Bbm/C#] -  -[F#][G#]
+{end_of_verse}

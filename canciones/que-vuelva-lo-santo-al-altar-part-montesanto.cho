@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb] [Eb] [F]
 [Bb] [F/A] [Gm]
 Yo no quiero s[Eb]er como los hijos de El[F4]í
@@ -34,7 +34,9 @@ Conforme [F]a tu coraz[Bb]ón
 Y el que se c[F/A]ela tu c[Gm]asa
 Dios, yo quiero s[Eb]er[Cm][Gm][F]
 Conforme a t[Bb]i[Bb4]
-{comment: Interlúdio 1}
+{end_of_verse}
+
+{start_of_verse: Interludio 1}
 [Eb] [F] [Bb] [F/A] [Gm]
 [Eb] [Cm] [Gm] [F]
 [Bb] [F/A] [Gm]
@@ -64,7 +66,9 @@ Dios, yo quiero s[Eb]er[Cm][Gm][F]
 Conforme a t[Bb]i[F/A][Gm]
 Dios, yo quiero s[Eb]er[Cm][Gm][F]
 Conforme a t[Bb]i
-{comment: Interlúdio 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [F/A] [Gm]
 [Eb] [F]
 [Bb] [F/A] [Gm]
@@ -73,3 +77,4 @@ Conforme a t[Bb]i
 [Eb] [F]
 [Bb] [F/A] [Gm]
 [Eb] [Cm] [Gm] [F]
+{end_of_verse}

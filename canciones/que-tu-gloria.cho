@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E7] [C] [Am] [B7]
 [E7] [C] [Am] [B7]
 [Em7]Nunca me he sentido así
@@ -24,6 +24,9 @@ Veo  Ángeles,  adorando al creador
 [Am]  Tú prese[G]ncia est[D/F#]a en este lugar
 [Am]Tóca[G]me [D/F#]Dios              T[Am]ócam[G]e Di[D/F#]os
 Tócame Dios!
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [E7] [C] [Am] [B7]
 [E7] [C] [Am] [B7]
+{end_of_verse}

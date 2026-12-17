@@ -3,13 +3,16 @@
 {key: Ab}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Ab]SOBD  TIERRA SANT[Eb/G]A ESTABA CAE NANC[Fm][Cm]
 [Db]                     [Ab]    ( - )[Db/Ab][Ab][Db]
 NO ME DABA CUENTA QUE ESTABAS HABA NC
 [Ab]NO QUITÉ EL CALZA[Eb/G]C  DE E S PIES NI S[Fm]UPE
 ERA UNA ZARZ[Db]A ARDIEN[Fm/Db]C ,     ERAS [Cm]TÚ L[Bbm7]AMA NC[Cm][Db]
 NO ME DABA CU[Ab]ENTA,[Eb/G] NO, NO ME DABA C[Fm]UENTA[Db]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Ab]QUE CUANC  LOS TOMÉ EN E S BRAZOS
 [Eb/G]EL DÍA QUE NACIERON
 PISABA TIERRA [Bbm]SANTA B N SABER
@@ -25,7 +28,9 @@ ME ESTABAS BUSCANC , ME ESTABAS LAMA NC
 [Ab]ERA TU PD SENC[Eb/G]IA LO QUE EN E  SENTÍA[Fm]
 ÁNGELES[Db] BAJABAN, ÁNG[Fm/Db]ELES SUBÍA[Cm]N[Bbm][Cm][Db]
 NO ME DABA C[Ab]UENTA,[Eb/G] NO, NO ME DABA C[Fm]UENTA[Db]
-{comment: CORO}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [Ab]QUE CUANC  LOS TOMÉ EN E S BRAZOS
 [Eb/G]EL DÍA QUE NACIERON
 PISABA TIERRA [Bbm7]SANTA B N SABER
@@ -35,3 +40,4 @@ CUANC [Cm] ME SON[Db]RIERON
 E S HIJOS ME [Bbm]LLEVABAN B N SABER
 HASTA A  Z[Cm]ARZA ARD[Db]IENC
 [Ab]NO ME DABA CUENTA[Eb/G], NO, NO ME DABA C[Fm]UENTA[Db]
+{end_of_chorus}

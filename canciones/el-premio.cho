@@ -3,6 +3,7 @@
 {key: Db}
 {time: 4/4}
 
+{start_of_verse: Verso}
 En un jard[C#]ín, caím[F#]os
 En un j[G#]ardín, él or[C#]ó
 No mi volunt[F#]ad,
@@ -11,7 +12,9 @@ Mi pec[C#]ado, él llev[F#]ó
 Para hac[G#]erme como [C#]Él
 Y atr[F#]avesar el v[G#]elo
 Y su rostro v[C#]er
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 La cr[A#m]uz el puente fu[Fm]e
 Par[D#m]a poder entr[C#]ar
 De vu[A#m]elta al jard[Fm]ín
@@ -20,7 +23,9 @@ La cr[A#m]uz el puente [Fm]es
 Por s[D#m]iempre yo dir[C#]é
 D[F#]igno es el cor[G#]dero
 Que muri[C#]ó
-{comment: Puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [C#]Vers[F#]o:[G#][C#][F#][G#]
 En un jard[C#]ín, caím[F#]os
 En un j[G#]ardín, él or[C#]ó
@@ -30,7 +35,9 @@ Mi pec[C#]ado, él llev[F#]ó
 Para hac[G#]erme como [C#]Él
 Y atr[F#]avesar el v[G#]elo
 Y su rostro v[C#]er
-{comment: Coro}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 La cr[A#m]uz el puente fu[Fm]e
 Par[D#m]a poder entr[C#]ar
 De vu[A#m]elta al jard[Fm]ín
@@ -39,9 +46,12 @@ La cr[A#m]uz el puente [Fm]es
 Por s[D#m]iempre yo dir[C#]é
 D[F#]igno es el cor[G#]dero
 Que muri[C#]ó
-{comment: Final}
+{end_of_chorus}
+
+{start_of_verse: Final}
 [A#m]Diiiig[Fm]no, d[D#m]iiiign[C#]o
 [A#m]Digno es el cord[Fm]ero que muri[G#]ó
 Para el p[A#m]remio recib[Fm]ir
 [D#m]Por su gran sufr[C#]ir
 D[F#]igno es el cord[G#]ero que muri[C#]ó
+{end_of_verse}

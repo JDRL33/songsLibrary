@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A#m] [F#] [C#] [Fm]
 [A#m] [F#] [C#] [Fm]
 Cuando el arpa está un[Bbm7]gida
@@ -64,3 +64,4 @@ S[Ab]uena, suena el arpa
 S[Ab]uena, suena el arpa
 S[Ab]uena, suena el arpa
 S[Ab]uena, suena el arpa
+{end_of_verse}

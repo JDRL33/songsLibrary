@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bb2] [C/E] [F]
 [F]A Dios el Padre cel[C/E]esti[Dm]al
 [C/E]    Al H[F]ijo nuestro[Bb/D] rede[Bb]nto[C]r[F/C][C]
@@ -29,3 +29,4 @@ A[F] Dios el Padre cele[C/E]stia[Dm]l
 ( [C2]    [D/F#] )[G]
 ( [C2]    [D/F#] )[G]
 a[G] dios el padre (Ad libitum)
+{end_of_verse}

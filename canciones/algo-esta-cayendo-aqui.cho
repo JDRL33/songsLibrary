@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [Em] [C] [D]
 [G2]Algo esta cayendo aq[Am7]uí
 [D]  Es tan fuerte sobre [G4]mi
@@ -13,8 +13,11 @@
 Sobre [D/F#]mi sanando her[Am7]idas
 Levantando al[G/B] caíd[C]o
 Su gloria esta aqu[D4]í
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [D] [D4] [D7(4/9)] [D]
 [Em] [D] [C] [D]
 [Em] [D] [Am7]
 [D] [G2]
+{end_of_verse}

@@ -3,8 +3,11 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[G][C][Am7][C]
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [G]The song of the redeemed rises through the clouds
 [G]There's freedom in the blood of Jesus
 [G]Darkness trembles at His feet, Satan has no power
@@ -15,7 +18,9 @@ Refrão:
 [G]I [C]will sing until my lungs give out
 [Am7]I'm [C]go[D]nna shout now that I've found victory
 [G] [C] [Am7] [C]
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [G]Oh, how great a love to take my sin and shame
 [Em7]Ther[C]e's power in the blood of Je- sus
 [G]This same Spirit that's in me overcame the grave
@@ -38,3 +43,4 @@ Refrão:
 [G]I [C]will sing until my lungs give out
 [Am7]I'm [C]go[D]nna shout now that I've found victory
 [G] [C] [Am7] [C] [G] [C] [Am7] [C] [G]
+{end_of_verse}

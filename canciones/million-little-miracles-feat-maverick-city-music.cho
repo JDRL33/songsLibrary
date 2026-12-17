@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E9]
 [E9]   All my life I’ve been
 Carried by grace
@@ -81,3 +81,4 @@ I [A2]   can’t even count 'em all
 ( [E9] )
 One, two, three, four
 I can’t even count 'em all
+{end_of_verse}

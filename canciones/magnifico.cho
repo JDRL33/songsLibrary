@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#m] [E] [A]
 [Bm] [A] [F#m]
 [Bm] [F#m] [E]
@@ -35,3 +35,4 @@ Toda [D]alma y corazón tendrá [F#m]que decla[E]rar
 [D]Salva[A]dor hi[E]jo del [F#m]Dios mag[D]níf[E]ico[F#m] magn[A/C#]ífico[E]
 Mag[D]níf[E]ico[F#m], magn[A/C#]ífico[E]
 Mag[D]níf[E]ico[F#m], magn[A/C#]ífico[D]
+{end_of_verse}

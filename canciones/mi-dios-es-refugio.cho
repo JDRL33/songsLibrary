@@ -3,11 +3,14 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: : Am7 - G - Am7 / Am7 - G - Am7 /   F    /    %  : (2ª Vez Tutti)
 [Am7]   Mi [G]Dios [Am7]es     [Am7]    [G]ref[Am7]ugio,   [F] yo no t[Am7]emeré, [F]  yo no t[Am7]emeré
 [Am7]   Mi [G]Dios [Am7]es     [Am7]   m[G]i fu[Am7]erza   [F]  Él me s[Am7]ostendrá, [F]  el me s[Am7]ostendrá
 [G]  Vida y des[Dm7]canso encuentro en t[G]i. Como un es[Dm7]cudo me cubres a [F]mi
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C(add9)]   Eres mi confianza eterna
 Esperanza tú me [G/B]das en medio de tormentas
 Mi respuesta solo [Dm7]eres tú, [C/E]      [F]eres tú
@@ -27,3 +30,4 @@ Mi respuesta solo [Dm7]eres tú, [C/E]      [F]eres tú
 [C(add9)]    Eres guía de mi vida
 El camino que me [G/B]da seguridad divina
 La respuesta solo [Dm7]eres tú, [C/E]     e[F]res tú   (SE D PITE 2 VECES)
+{end_of_chorus}

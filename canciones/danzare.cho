@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Una co[E]sa demando a jehová
 Y ésta busca[C#m]ré[B][A]
 Estar y[E]o en su casa por siempre
@@ -28,7 +29,9 @@ C[F#m]anta y da tu alab[A]anza
 Y grita a[C#m]mén, am[B]én
 [F#m]Cambia lamento por d[A]anza
 Y grita a[C#m]mén, am[B]én
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [C#] [E] [G#] [B]
 [A#] [F#] [G#] [E] [F#]
 [C#] [E] [G#] [B]
@@ -48,5 +51,8 @@ Y grita a[C#m]mén, am[B]én
 Danza[E]ré en medio de la prueba
 Ad[B]ora[C#m]ré más cuando clamo
 Su resp[A]uesta e[B]s  [A]   que aquí estar[E]ás[F#m][A]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E] [C#m] [B] [E]
+{end_of_verse}

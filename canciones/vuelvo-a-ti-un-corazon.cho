@@ -3,8 +3,11 @@
 {key: Ab}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Ab][Db5]
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 To[Ab]cando el punto más bajo
 Se apagan las l[Db]uces y estamos los dos
 A[Fm]hora entiendo que siempre
@@ -13,12 +16,16 @@ Hemos [Eb]sido tú [Db]y   yo
 Y callas las [Db]voces en contra de mí
 [Fm]Llueve tu gracia sobre
 Lo que un d[Eb]ía yo f[Db]ui
-{comment: Pre Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 Habie[Fm]ndo estado muy l[Eb/G]ejos
 Nunca me sol[Db]taste
 Sin[Fm]tiendo que no lo me[Eb/G]rezco
 Tú me levan[Db]taste
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Padre hoy vu[Ab]elvo
 De vuelta al a[Db]brazo
 Estoy regres[Fm]ando al calor de tus brazos
@@ -31,7 +38,9 @@ Refrain:
 Hoy vuelvo a [Ab]ti
 Vuelvo a [Bbm]ti
 Vuelvo a t[Fm]i[Db]
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 [Ab]Hoy que me acerco confiado
 Pegado a tu[Db] pecho
 Te escucho decir
@@ -42,8 +51,11 @@ Nadie que me ame así
 [Fm]Has sido el único
 Que dio to[Eb]do por [Db]mí
 Instrumental:[Db][Eb][Fm][Eb]
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [Db]Jesucristo [Eb]yo me entrego
 [Fm]Ten mi coraz[Eb]ón
 [Db]Jesucristo [Eb]yo te entrego
 [Fm]Todo lo que [Eb]soy
+{end_of_bridge}

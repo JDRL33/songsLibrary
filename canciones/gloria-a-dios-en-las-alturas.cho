@@ -3,6 +3,7 @@
 {key: F}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: Dm  Bb - F   x2
 Estrofa I
 [Dm]           -[Bb][F]
@@ -11,7 +12,9 @@ A  angelical legión.
 [Dm]            -[Bb][F]
 Con la nueva venturosa
 por los valles la canción.
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F]  -   [Bb]  -      [F] -[C]
 Glo    ooo      ooo     ooria
 a D[F]ios en las alt[C]uras.
@@ -31,3 +34,4 @@ y la paz al pueblo fiel.
 Estribillo:
 [F]Ooh oh
 [F]Ooh Oh    x8
+{end_of_chorus}

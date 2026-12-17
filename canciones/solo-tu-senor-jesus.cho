@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [Em]
 [Em]Desilusión
 Siempre viendo lo [Bm]que no es[Am7]taba ahí[Bm]
@@ -64,5 +64,8 @@ Para[Fm] mi sosté[Cm]n
 [A#m]Siempre confia[D#]ré en tu am[G#]or[C#7M]
 [A#m7]Siempre confiar[D#m]é en tu amor[G#][C#]
 [A#m7]Siempre confiar[D#]é en tu amo[G#]r[C#]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [G#] [C#] [G#]
+{end_of_verse}

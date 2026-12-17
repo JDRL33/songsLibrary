@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO Am - G/B - F/C - D - E (x2)
 INTRO PIANO (x2)
 C  - D  - C  - A  (x3) F  - E  - C  / C  - D  - C  - A  (x3) A  - G   - E
@@ -19,10 +20,13 @@ PD-C ORO
 Eres mi fuerza, mi esc[G]udo y[E/G#] mi salvación
 [Am]Y yo no temer[F]é, en Ti yo conf[D/F#]iaré
 Y me levantar[G]é con tu f[E/G#]uerza y poder... (la primera vez vuelve a INTRO)
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Am]Eres el todopode[F]roso, tem[G]ible en ba[E]talla
 [Am]Y tu justicia es para s[F]iempre, por [G]todos los s[E]iglos
 G  O DE GUITARRA
 Am - F - D/F# - G - E/G# (x2)
 FINAL  (EL PIANO HACE LOS E SMO QUE LO QUE HACE EN A  INTRO)
 [Am] -  -[G/B]  -  -[F/C][D][E]
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Am7] [F2]
 Blessed as - [C]surance,Jesus is [Am7]mine
 He's been my [F2]fourth man in the fire
@@ -63,7 +63,9 @@ He will never [Dm7(11)]fa -   i[F2]l
 I trust in [C]God,my Savior
 The [Am7]One who will never [F2]fail
 He will never [Dm7(11)]fa -   i[F2]l
-{comment: Final 1}
+{end_of_verse}
+
+{start_of_verse: Final 1}
 [F2] [C]
 I Will walk by fa[C]ith
 I Will walk by si[F2]ght
@@ -77,3 +79,4 @@ I Will walk by fa[C]ith
 I Will walk by si[F2]ght
 I trust in G[C]od
 I trust in [Am7]God
+{end_of_verse}

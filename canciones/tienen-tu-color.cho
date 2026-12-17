@@ -3,20 +3,25 @@
 {key: C}
 {time: 4/4}
 
-{comment: Verso}
+{start_of_verse: Verso}
 [C]Y yo que pens[G/B]aba que habias olvid[Am]ado
 todas esas co[F]sas que un dia te pedi[C/E]
 todas las canci[Dm7]ones que un dia te esbri[Gsus]bi[G]
 [C]y hoy me he dado cu[G/B]enta que han estado all[Am]i
 haciendo memo[F]ria delante de Ti[C/E]
 no te has olvid[Dm7]ado de lo que escrib[Gsus]i[G]
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 [F]Pero me con[C/E]oces, [Dm7]    y es tu decisi[Am]on
 y su ti[Dm7]empo me dar[D/F#]as, lo que es mej[Gsus]or[F/A][G/B]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]Todos mis anh[G/B]elos tienen tu col[Am7]or
 tienen el lat[Gsus]ido de tu [G]coraz[F]on
 yo no quiero n[Dm7]ada sin tu direcci[Gsus]on[F/A][G/B]
 [C]todos mis anhe[G/B]los son de Ti Sen[Am7]or
 tienen tu cad[Gsus]encia tienen [G]tu pas[F]ion
 no me importa n[Dm7]ada solo [Am/D]Tu    fa[Gsus]vor[G]
+{end_of_chorus}

@@ -3,6 +3,7 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [Gm] -  -[F]  -[Bb][Cm]
 Los c[Gm]ielos tiemblan con tu v[F]oz
 la tierra canta a su cread[Bb]or
@@ -11,12 +12,17 @@ tus maravillas canta[Gm]rá.
 Dec[Gm]laramos que e[Am]res Santo
 c[Bb]antamos q e[Cm]res digno
 c[Bb]uan grande es nuestro D[F]ios.
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Cuan asombr[Gm]oso es nuestro Di[Cm]os
 inmenso mas que el cielo y [Eb/Bb]maa - [Bb]ar   no tiene fi[F]nal
 inc[Gm]omparable es nuestro D[Cm]ios
 eterno Rey en majes[Eb/Bb]taa - [Bb]ad    no tiene ig[F]ual.
-{comment: Puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [Gm]Poderoso invencibl[F]e
 como Él no hay [Am/E]otro ig[Cm]ual
 grande es nu[Eb]estro D[Cm]ios.
+{end_of_bridge}

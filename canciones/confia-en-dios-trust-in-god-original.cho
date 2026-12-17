@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Am] [F] [Dm] [F]
 [C] [Am] [F] [Dm] [F]
 Grata[C] certeza
@@ -30,10 +30,13 @@ Confio[C] en Dios
 Mi Sa[Am]lvador
 Que no[F] fallara
 Nunca [Dm]falla[F]ra
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [C] [Am] [F] [Dm] [F]
 Bus[C]qué al Señor, me escuchó y respondió
 Bus[Am]qué al Señor, me escuchó y respondió
 Bus[F]qué al Señor, me escuchó y respondió
 Es [Dm]por eso que
 Yo co[F]nfío en Él
+{end_of_verse}

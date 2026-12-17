@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [Em] [Gsus4]
 [C] [Em] [Gsus4]
 [C]Water of [Em]life, what if I said[Gsus4] I was th[F]irsty
@@ -44,5 +44,8 @@ Oh Jesus fill t[C]his room
 [G]Every heart is crying ou[C/E]t to You
 [F]Desperately we need to see Y[C]ou move
 [G]We love You,[C/E]   we love [F]You
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C]
+{end_of_verse}

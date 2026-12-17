@@ -3,8 +3,11 @@
 {key: Ab}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Ab][Eb/G][Fm][Db]
-{comment: Intro}
+{end_of_verse}
+
+{start_of_verse: Intro}
 Ya no quiero luc[Ab]har[Eb/G][Fm]
 Ya no q[Db]uiero pel[Ab]ear[Eb/G][Fm]
 [Db]         [Ab]         [Eb/G]    -  -[Db][Bb/D][Eb][Db]
@@ -27,3 +30,4 @@ Me di cuenta que pierdo si gano esta lucha contra la verdad
 Hasta aquí me alcan[Fm]zo[Db]
 Mi obstinada ra[Ab/C]zón[Eb/G]
 He borrado la [Fm]raya que[Db] me sepa[Bb/D]raba de tu bendic[Eb]ion[Db]
+{end_of_verse}

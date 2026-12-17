@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am7] [D9] [G/B] [C9]
 [Am7]Benditos os pobres de esp[D9]írito
 Pois[G/B] deles é o Reino do [C9]céu
@@ -51,3 +51,4 @@ E Ele proverá
 E Ele proverá
 E El[C9]e proverá
 E Ele proverá
+{end_of_verse}

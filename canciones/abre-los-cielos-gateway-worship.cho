@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] -  [Dm] -[Bb][Dm][C]
 [C]Con todo el corazón
 Quer[Dm]emos ver Tu[Bb] gloria aquí Señor
@@ -12,16 +12,21 @@ Queremos ver
 Tu r[Dm]eino hoy aq[Bb]uí ven muévete
 R[F]ey de majes[C]tad, Haz Tu voluntad
 Manda el [Dm]fuego [Bb]hoy, Manda el fuego hoy
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Abre los ciel[C]os
 Tu espí[Dm]ritu d[Bb]errama hoy
 Ven [Dm]con Tu fueg[C]o
 Aviva [Dm]nuestro c[Bb]orazón
 Abre l[Dm]os c[F]iel[C]os
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 [Dm]   [C]Aquí ahora es
 El t[Dm]iempo para[Bb] hoy, Ver Tu poder
 [C]Las montañas temblarán
 Y[Dm] los [Bb]muertos vivirán
 [Dm]El [C]cautivo libre está
 Aquí a[Bb]quí aquí
+{end_of_verse}

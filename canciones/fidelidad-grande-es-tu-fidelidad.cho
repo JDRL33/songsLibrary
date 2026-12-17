@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [F] [C]
 [Am] [F] [C] [G]
 Es su f[C]orma [F]de mi[C]rar
@@ -39,3 +39,4 @@ Me basta [F]tu fi[G]deli[Am]dad
 Me basta [F]tu fi[G]deli[Am]dad
 ( [Am]    [F] )[C]
 Oh [Am]Tu fi[F]deli[C]dad
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [D] [Em] [C]
 [G] [D] [Em] [C]
 [G]Me he hecho tantas preg[D]untas
@@ -51,3 +51,4 @@ Soy este t[D]rozo de pan[C]
 [D]Romperá el ci[Em]elo desde mi garg[C]anta
 Gritánd[G]ome
 Cuanto [D]me haces falt[C]a
+{end_of_verse}

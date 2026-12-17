@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [G] [D]
 [Bm]Todo lo bueno
 [G]Lo verdadero
@@ -47,3 +47,4 @@ Cantamos (Okay démosle)
 [E]Cielo [A]en [G#]la [F#]tie[E]rra
 [E]Cielo [A]en [G#]la [F#]tie[E]rra
 [E]Cielo [A]en [G#]la [F#]tie[E]rra
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [C#m] [B] [A]
 ¿Cómo e[E]xplicar lo que hic[C#m]iste en mí?
 ¿Cómo e[B]xpresar tanta[A] gratitud?
@@ -53,3 +53,4 @@ Te alabo una y otra [Bm]vez
 Señor, lo que tengo es un [A]Aleluya, [Am]Aleluya
 No ten[E]go nada más, que sea tan digno de un [Bm]Rey
 Solo un corazón cantando [A]Aleluya, [Am]Aleluya[E]
+{end_of_verse}

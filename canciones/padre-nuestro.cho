@@ -3,6 +3,7 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Padre [C]nuestro
 Que estás en el [Em]cielo
 Revela quién [F/C]eres
@@ -11,7 +12,9 @@ Padre [C]nuestro
 Haz lo que [Em]quieras
 Que sea en  la[F/C] tierra
 Como en el [Am]cie[G]lo ([F]Ah)
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Padre [F]nuestro
 Haz en [Dm]mí
 Tu v[G]olunt[C]ad. ([F]Ah, [G]ah, [F]ah)
@@ -23,12 +26,17 @@ Padre [C]nuestro
 Mantennos a [Em]salvo
 Guarda las [F/C]pisadas
 De nuestro [Am]camin[G]o ([F]Ah)
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Padre [Dm]nuestro
 Haz en [F]mí tu[G] volun[C]tad ([F]Ah, [G]ah, [F]ah)
 Tu [G]vol[G/F]unta[C]d ([F]Ah, [G]ah, [F]ah)
-{comment: Outro}
+{end_of_chorus}
+
+{start_of_verse: Final}
 Padre [C]nuestro
 Nos has [F]adoptado
 Y estas prepar[Am]ando
 Una [G]cas[C]a.
+{end_of_verse}

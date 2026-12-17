@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [F#m] [E] [B/D#]
 [A]Anh[F#m]elo sent[E]ir[B/D#]
 [A]Un t[F#m]oque de t[E]i[B/D#]
@@ -61,3 +61,4 @@ Es tu[B/D#] amor para mí
 Te e[E]scucho decir mi hi[B/D#]jo eres tú
 [A]Me acerco al trono de t[C#m]u gracia
 Me r[E]indo ante ti, tu a[B/D#]mor no tiene f[A]in
+{end_of_verse}

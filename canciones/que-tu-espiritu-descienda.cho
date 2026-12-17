@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: INTRO}
+{start_of_verse: Intro}
 [C] [F] [C] [F] [Am] [G] [F]
 [C]NOS UNIMOS
 [Em]Y CAMAM OS
@@ -25,3 +25,4 @@
 [Em]TOMA E  VIDA,
 [Am]QUE E S PAAB RAS
 [F]DECA D N VIDA.
+{end_of_verse}

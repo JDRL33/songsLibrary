@@ -3,14 +3,17 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 Tod[Cm7]a la noche sin parar[Ebmaj7]
 Cantand[Bb]o alabanzas al Señor[Gm7]
 Diciend[Ab]o de su gloria y majestad[Fm7]
 El es el Re[G]y[F+/G]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Tod[Cm]a la noche sin parar
 Cantand[Bb]o alabanzas al Señor
 Diciend[Ab]o de su gloria y majestad[Fm]
 El es el Re[G]y
 De Israe[Cm]l
+{end_of_chorus}

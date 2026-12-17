@@ -3,13 +3,16 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: [Am] -  -[F]  -[C][G]
 [Am]No me dejes ol[F]vidar el lugar en d[C]onde estaba[G]
 [Am]No me dejes ol[F]vidar la soledad q[C]ue me rodeaba
 [Am]Cuando vagaba sin t[F]i, cuando anhe[C]laba vivir
 [Am]No me dejes olvi[F]dar el lugar en d[C]onde estaba
 [F]Cuando me falt[G]abas
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]Sé que en ti tengo esper[G]anza
 El manantial de [Am]fe que me da [F]paz, me da conf[G]ianza
 [C]Sé que en ti tengo la fu[G]erza
@@ -21,9 +24,12 @@ El aire y el c[Am]alor que me da [F]vida y me su[G]stenta
 [Am]La gracia que reci[F]bí es la que me h[C]ace vivir
 [Am]No me dejes ol[F]vidar el lugar [C]en donde estaba[G]
 [F]Cuando me faltaba[G]s
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 [C]Sé que en ti tengo esper[G]anza
 El manantial de [Am]fe que me da [F]paz, me da conf[G]ianza
 [C]Sé que en ti tengo la fu[G]erza
 El aire y el c[Am]alor que me da [F]vida y me su[G]stenta
 [F]Y si me olvido de ti se acaba tod[G]o
+{end_of_chorus}

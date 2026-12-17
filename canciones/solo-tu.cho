@@ -3,7 +3,7 @@
 {key: Bb}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 Gm - Eb - Bb (Se queda en Bb para entrar en la estrofa)
 (Estrofa)
 (Eres) Mi m[Bb]úsica y canción
@@ -29,3 +29,4 @@ solo [Bb]tu
 (Final)
 Solo [Bb]tu, solo t[Gm]u
 Eres qu[Eb]ien me salva, solo [Bb]tu
+{end_of_verse}

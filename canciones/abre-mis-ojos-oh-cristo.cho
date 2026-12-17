@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [E] [B/D#] [A] [E]
 [E]Abre mis ojos oh Cristo
 [B/D#]Abre mis ojos Te pido
@@ -113,3 +113,4 @@ S[A]anto, Santo, Santo
 Yo quiero verte
 Yo quiero verte
 Yo quiero verte
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[A]
 [F#m] –  – [E] -[D][A]
 [F#m]   Aun antes de [E]hablar tu voz po[D]día oír
@@ -10,7 +11,9 @@ Intro:[A]
 [F#m]   Antes de respi[E]rar soplaste tu al[D]iento en mi
 [F#m]                [E]         [D]   –[A][E/G#]
 Has sido tan bueno para mí
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Tu a[F#m]mor me envuelve [E]me sostiene [D]amor sin condic[A]ión
 [E/G#]Me per[F#m]sigue y deja [E]las noventa y n[D]ueve y va por [A]mí
 [E/G#]No puedo [F#m]ganarlo ni merec[E]erlo tu amor s[D]e entregó por [A]mí
@@ -21,7 +24,9 @@ Instrumental:      [F#m] –  – [E] –[D][A]
 [F#m]   Cuando indigno [E]fui pagaste el prec[D]io por mi
 [F#m]                  [E]        [D]     –[A][E/G#]
 Has sido tan bueno para mi
-{comment: Coro}
+{end_of_chorus}
+
+{start_of_chorus: Coro}
 Instrumental:      [F#m] –  – [E] –  [D]–   [A]   /[E/G#]/
 [F#m]   No hay sombra que no a[E]lumbres
 [D]                         [A]–[E/G#]
@@ -29,3 +34,4 @@ monte que no escales para encontrarme a mi
 [F#m]   No hay pared que no de[E]rrumbes
 [D]                         [A]–[E/G#]
 cadena que no rompas para encontrarme a mi
+{end_of_chorus}

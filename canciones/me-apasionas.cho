@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro - Sobre la nota B-Si / Deben escuchar la canción para acompañar
 A  velocidad
 [B] [F#/A#] [G#m] [E]
@@ -29,7 +30,9 @@ de un g[E]ozo nuevo y hoy lo siento Bis
 (Estrofa 1, 2)
 (PD  CORO)
 (CORO)Bis
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 (PD  CORO)
 (CORO)
 Espero les haya servido a todos, esta es mi primera
@@ -39,3 +42,4 @@ Señor Jesús porque suya es la Gloria y la honra de todo
 y lo mejor que podemos hacer con nuestros talentos es ofrecer
 a él con alabanza y adoración
 Que DIOs les bendiga a todos :)
+{end_of_bridge}

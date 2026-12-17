@@ -3,7 +3,7 @@
 {key: C#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m] [A]
 [C#m]   Diste tu v[A]ida en el ca[E/G#]lvario
 Suf[B]riste allí por mí[C#m]
@@ -17,7 +17,10 @@ T[A]e doy mi corazón [B]a ti
 Te quiero ado[B/D#]rar, te quiero exalta[C#m]r
 El unive[A]rso, el mundo en[E]tero
 Te tiene que ado[B/D#]rar, te tiene que exal[C#m]tar
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [C#m] [A] [B] [G#m]
 [C#m]  Ven Espír[A]itu de Di[B]os,llénam[G#m]e de tu unción
 [C#m]   Sana m[A]i coraz[B]ón,llénam[G#m]e de tu unció[C#m]n
+{end_of_verse}

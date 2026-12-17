@@ -3,23 +3,32 @@
 {key: C}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[C]
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [Am] La cr[F]eación oy[C]ó
 [Am] La v[F]oz de su cread[C]or
 [Am] Del p[F]olvo vida [C]Él sopl[F]ó
 [Am] Y al m[G]undo forma di[C]o
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [Am] Tod[F]a la oscurid[C]ad
 [Am] Se f[F]ue al oír Su v[C]oz
 [Am] La n[F]oche pronto [C]se term[F]inar[Am]á
 Tu [G]luz la vencer[C]á
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]  Sólo[F] tu voz
 [C/E]  Tiene[F] toda la autoridad
 [C]  Sólo[F] mi Dios
 [C/E]  Tiene[F] toda la autoridad
-{comment: Verso 3}
+{end_of_chorus}
+
+{start_of_verse: Verso 3}
 [Am] Mi l[F]ucha tuya [C]es[F]
 [Am] Co[F]noces el fin[C]al[F]
 [Am] Te ad[F]oro porque t[C]odo alr[F]eded[Am]or
@@ -47,7 +56,9 @@ Si Di[C]os es por nosotros
 ¿Porq[Am]ue voy a temer?
 Na[C/G]da podra negarle
 Su gl[F]oria y su poder
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]  Sólo[F] tu voz
 [C/E]  Tiene[F] toda la autoridad
 [C]  Sólo[F] mi Dios
@@ -61,3 +72,4 @@ Si D[C/G]ios es por nosotros
 ¿Porq[Am]ue voy a temer?
 Nad[C/E]a podra negarle
 Su gl[F]oria y su poder[C]
+{end_of_chorus}

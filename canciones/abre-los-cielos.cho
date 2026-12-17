@@ -3,8 +3,11 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [Bb], , [D],[Gm][Eb]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Bb]Abre los cielos, sobre nos[D]otros,
 Abre los c[Gm]ielos Señor haz llo[Eb]ver;
 somos tu pu[Bb]eblo, somos tu v[D]iña;
@@ -21,3 +24,4 @@ vuélvenos de nuestro cautiverio,
 haz tu remanente regrasar.
 Final de guitarra:
 [Eb] ,  ,[Bb]  ,  [Adim],  ,[D7][Gm9][Eb2]
+{end_of_chorus}

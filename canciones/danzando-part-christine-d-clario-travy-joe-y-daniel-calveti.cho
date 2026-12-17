@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [G] [D] [A]
 [Bm] [G] [D] [A]
 Tu palabra d[Bm]ice[G]
@@ -85,3 +85,4 @@ Te entr[Bm]ego mi v[G]ida y m[D]i alab[A]anza
 Mi esc[Bm]udo, mi fu[G]erza, mi s[D]egurid[A]ad
 Con Cr[G]isto camino y est[F#7]oy
 Danzando en cada temporada[Bm]
+{end_of_verse}

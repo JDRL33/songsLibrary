@@ -3,16 +3,21 @@
 {key: F#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [B]Si el camino estrecho es[F#]
 Tu es[D#m]píritu yo seguiré[B]
 [B]Aunque quebrantado est[F#]é
 [D#m]Cada pieza te daré[B]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 O[F#]igo t[D#m]u voz
 A[C#]quí estoy[B] Señor
 D[F#]igo s[D#m]í Dios
 A[C#]quí estoy[B] Señor
-{comment: Verso 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 [B]Abro hoy mi corazó[F#]n
 [D#m]Sólo por tu gracia Dios[B]
 M[B]ás de Tí, menos de m[F#]í
@@ -32,8 +37,11 @@ Te[B] lo entrego hoy
 [D#m]Rindo todo lo que soy[B]
 [B]Usa hoy mi vida Dios[F#]
 [D#m]Reina en mi corazón[B]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 O[F#]igo t[D#m]u voz
 A[C#]quí estoy[B] Señor
 D[F#]igo s[D#m]í Dios
 A[C#]quí estoy[B] Señor
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [D] [G] [C]
 [F] [Dm] [C] [G]
 [D] [G] [C]
@@ -13,12 +13,16 @@
 [C]Mi anhelo no es[Am]conderé, mi h[F]ambre
 No la n[Fm]egaré. [D]He [G]oído tu [C]voz dec[F]ir [Dm] acé[C]rcate[G]
 [D]Tan f[G]uerte dent[C]ro de m[F]i, hoy t[Bb]engo que de[G]cir
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [C]Aquí es[F]toy[C],  [Dm] solo qui[G]ero escuch[C]ar tu corazó[F]n
 Es[C]pero en [Dm]ti y [G]no me iré porque [C]muero
 Sin t[F]i, [C]   [Dm]es tu espír[G]itu el que[C] hace vivir[F]
 So[C]y tuyo [Dm]por completo por[G] eso aquí est[C]oy
-{comment: Solo}
+{end_of_chorus}
+
+{start_of_verse: Solo}
 [D] [G] [C] [F]
 [Dm] [C] [G]
 [C]Aunque yo no te [Am]pueda ver
@@ -31,7 +35,9 @@ Y vi[C]niste a m[F]i  [Dm]con t[C]u bonda[G]d
 F       Bb          G    Coro
 Ti mas tengo que clamar
 Por [G]eso aquí estoy
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [A] [Dm] [Eb]
 [C] [F] [D] [G]
 [E] [Am] [G]
@@ -40,3 +46,4 @@ Espe[C]ro en [Dm]ti y[G] no me iré porque [C]muero
 Sin [F]ti,[C]   [Dm] es tu espír[G]itu el [C]que hace vivir[F]
 Soy t[C]uyo p[Dm]or completo por[G] eso aquí es[C]toy[F][C][Dm]
 Por e[G]so aquí es[C]toy[F],  [C]  p[Dm]or eso[G] aquí estoy[C]
+{end_of_verse}

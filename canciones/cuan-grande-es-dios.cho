@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C]
 El [C]esplendor de un Rey[G/B]
 Vest[Am]ido en majestad
@@ -69,3 +69,4 @@ Cuán gr[C]ande es Dios
 Cántal[G/B]e, cuán gr[Am]ande es Dios
 Y todos lo ver[F]án
 Cuán gr[G]ande es Di[C]os
+{end_of_verse}

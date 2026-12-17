@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G/B] [F]
 Tu[C] nombr[G/B]e podr[F]ía yo cant[C]ar
 To[G/B]da mi v[F]ida sin ces[Am]ar
@@ -21,7 +21,9 @@ Solo tú eres d[G]igno
 Y t[G/B]u bond[Dm]ad no olv[F]idar[Am]é
 El n[G]ombre de Jesús yo lev[F]antaré[Am]
 Ca[G]da vez que clamo más d[F]ulce es
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [Dm] [F] [Am] [G]
 Tu nombre es [Dm]como la luz del Sol
 Que a l[F]a oscuridad venció
@@ -39,3 +41,4 @@ Jes[G]ús
 Que [F]a la muerte derrotó
 Su n[Am]ombre es el vencedor
 Jes[G]ús
+{end_of_bridge}

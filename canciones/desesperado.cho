@@ -3,6 +3,7 @@
 {key: B}
 {time: 4/4}
 
+{start_of_verse: Verso}
 {comment: Sin acordes disponibles en CifraClub}
 Desesperado estoy buscando de tu amor
 Te necesito más
@@ -10,8 +11,11 @@ Quiero decirte cuanto te amo mi señor
 Te adoro más y más
 En tu verdad caminare
 Y a tus brazos correre
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 Bajo tu alas estare
 Tu mano tomare
 Me quedare muy junto a ti
 No me importa lo que pueda suceder
+{end_of_chorus}

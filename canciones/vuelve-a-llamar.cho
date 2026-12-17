@@ -3,8 +3,11 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro: [Em9] -  - [Cadd2] -  -[Em9][Dsus4][Cadd2]
-{comment: Verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 Si ll[G]amaras otra vez seria dis[Cadd2]tinto
 no como la ultima v[Em]ez ya no soy el m[Cadd2]ismo
 si ll[G]amaras otra vez yo te ase[Cadd2]guro
@@ -17,7 +20,9 @@ Vu[G]elve a llamar que listo estoy, v[D]uelve a tocar mi corazon
 e[Em]se jardin de intimidad, que se m[Cadd2]archita si no estas
 vu[G]elve a llamar que atento estoy, qu[D]iero escuchar tu dulce voz
 s[Em]era un secreto entre los dos, la intim[Cadd2]idad entre Tu y yo[D/C][C]
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 Si busc[G]aras otra ves mi compan[Cadd2]ia
 tu amistad seria mi p[Em]an de cada d[Cadd2]ia
 si lleg[G]aras otra vez hasta mi pu[Cadd2]erta
@@ -25,3 +30,4 @@ no tendrias qu[D]e aguard[Em]ar  u[Bm7]na respu[Cadd2]esta
 salt[D]aria mi corazon, por tu pres[Em]encia
 no te haria yo espe[Cadd2]rar[D/C][C]
 no tengo f[G]uerzas[Cm6/Eb][D/F#]
+{end_of_verse}

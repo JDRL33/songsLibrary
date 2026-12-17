@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [G] [A] [Bm]
 [D] [A] [Bm]
 Levántate, lev[A]ántate Se[Bm]ñor[G7M][A]
@@ -23,7 +23,10 @@ Algo su[Am]cede en lo [Em]terrenal[F][G]
 Algo su[Am]cede en lo[Em] celestial[F#]
 [F#m]Dios se levanta[G]rá vestido en maje[F#m]stad
 Sus enemigos an[A4]te Él hu[A]irán
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bm] [G] [A] [Bm] [F#m]
 [G] [Bm] [Am] [D/F#]
 [Bm] [A] [B4] [F#m] [G]
+{end_of_verse}

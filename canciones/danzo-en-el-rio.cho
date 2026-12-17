@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm7] [G] [D] [A]
 [G]Un estruendo de muchas aguas
 [Bm7]Se escucha a[A]quí
@@ -21,3 +21,4 @@ Hay v[Bm7]ida e[G]n el r[D]ío de [A]Dios
 Hay g[Bm7]ozo e[G]n el r[D]ío de [A]Dios
 Soy li[Bm7]bre, li[G]bre
 El r[D]ío de D[A]ios está [Bm7]aquí
+{end_of_verse}

@@ -3,6 +3,7 @@
 {key: D}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [Bm] [G] [A]
 On a [Bm]shameful [G]day He [A]died
 In the [Bm]sorrow[D/F#] of d[G]efeat
@@ -27,13 +28,17 @@ Ever[G]lasting love has [D]won
 In e[G]ternal praise we will [Bm]lift [A]Him[G] up
 For the [D/F#]Lamb has [G]over[A]come the [Bm]world
 (x4)
-{comment: Bridge}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [D/F#]Most high and [G]lifted up
 [A]Be glori[Bm]fied forever
 [D/F#]Jesus has [G]overcome
 [A]Declare it[D] now together
 (x2)
-{comment: Chorus}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 For the [G]Lamb has over[D]come
 Ever[G]lasting love has [D]won
 In e[G]ternal praise we will [Bm]lift [A]Him[G] up
@@ -47,8 +52,11 @@ For the [D/F#]lamb has [G]over[A]come the [Bm]world
 [D]
 [D/F#] [G] [A] [Bm]
 [D/F#] (x4)[G][A][Bm]
-{comment: Bridge}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [D/F#]Most high and [G]lifted up
 [A]Be glori[Bm]fied forever
 [D/F#]Jesus has [G]overcome
 [A]Declare it[D] now together
+{end_of_bridge}

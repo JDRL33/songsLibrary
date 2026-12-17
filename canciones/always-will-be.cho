@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A2] [C#m7] [B] [E/G#]
 [A2] [C#m7] [B] [E/G#]
 [A2]You are the One
@@ -34,7 +34,9 @@ The Lion who [C#m7]roared from the [B]grave
 The stone rolled a[B]way
 And [E/G#]You over[A2]came
 You're worthy [C#m7]of all [B]praise
-{comment: Interludio}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A2] [B4]
 [C#m7] [A2]
 [A2] All the glory is Yours
@@ -45,6 +47,9 @@ All the [A2]glory is Yours
 [F#m7] All the glory is Yours
 [E/G#] Now and forevermore
 All the [A2]glory is Yours
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [E] [B4]
 [C#m7] [A2] [E]
+{end_of_verse}

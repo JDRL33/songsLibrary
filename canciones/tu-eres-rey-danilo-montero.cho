@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [D] [C]
 [G] [D] [C]
 [Em] [D] [C]
@@ -18,5 +18,8 @@ Porque [G]grandes s[C]on tus o[Am]bras
 [G]Declaran [D]tu eres [C]Rey
 Tu eres R[G]ey[D], [C]     Tu eres R[G]ey[D][C]
 Tu eres R[G]ey[D], [C]     Tu eres R[Em]ey[D][C]
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Em] [D/F#] [Am] [C] [D] [Em] [F]
+{end_of_verse}

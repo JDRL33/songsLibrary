@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 ||:  [F#m]    [D] :[F#m]||  [D]  ||:   [A]    :||[F#m][D][F#m][D]
 [F#m]Quiero decirte algo nuevo que ha suc[D/A]edido en mi
 [F#m]Desde que llegó el Señor, mi v[D/A]ida la transformó
@@ -13,7 +13,9 @@ No me i[F#m]maginé ser tan feliz, el c[D/A]ambio es total
 Ca[F#m]minaré con el Señor y asi[D/A] no podré fallar
 sata[Bm]nas tendrá que h[D]uir, al o[Bm]irme dec[D]ir
 'Te re[E]sisto sata[C#m]nas en el n[D/A]ombre de Jesus'[E]
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 T[C]engo la Victoria, soy más que v[G]encedor
 [C]                   [Am]              [G]        |[F2]|:   :||[F/G][G]
 Ahora soy su hijo, desde que le dí todo mi ser (al Señor)
@@ -23,7 +25,10 @@ Autoridad me [D]dió el Señor
 Sol[Bm]dado soy del[D] Rey, Su [Bm]gloria canta[D]ré
 Porque El es [E]grande y victo[A]rioso
 Su vic[D]toria el me d[E]ió
-{comment: final}
+{end_of_chorus}
+
+{start_of_verse: Final}
 [G#]Tengo la Victoria, Ten[Fm]go la Victoria
 [G#]       [A#]        ||:    :[G#]||[A#][C]
 Mas que un vencedor en Je - sus.
+{end_of_verse}

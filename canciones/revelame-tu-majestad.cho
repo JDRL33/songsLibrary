@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F#m] [D] [A] [E/G#]
 [F#m]Quiero co[D]nocerte m[A]ás[E/G#]
 [F#m]Que tu dulce [D]amor me [A]llene hoy[E/G#]
@@ -31,5 +31,8 @@ Ven sobre [E]mí, ven sobre [F#m]mí
 Ven sobre [E]mí, ven sobre[F#m] mí
 Que tu pre[D]sencia me inunde [A]hoy
 Ven sobre [E]mí, ven sobre [F#m]mí
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [F#m] [D] [A]
+{end_of_verse}

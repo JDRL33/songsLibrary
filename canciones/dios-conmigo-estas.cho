@@ -3,14 +3,18 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G]ESTR[A]OF [Bm] 1[D/F#]
 [D]Levanto mi [A/C#]voz en la adversidad, yo co[Bm]nfío y T[G]ú obrarás
 [D]No es por m[A/C#]i poder, ni por mi fuerza, [Bm]es tu Es[G]píritu Señor
-{comment: PUENTE}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [D]¿Lo puedes [A/C#]escuchar? La t[Bm]ierra te[G]mblará
 [D]Las puertas[A/C#] se abrirán, a[Bm]lgo está por su[G]ceder
-{comment: CORO}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 [D]Mientras te[A/C#] cantamos las [Bm]cadenas se romp[G]erán
 [D]Mientras te[A/C#] adoramos las [Bm]murallas [G]caerán
 [D]Dios conmig[A/C#]o estás, Dios conmigo [Bm]estás
@@ -20,10 +24,14 @@ Eres [G]el que me levanta
 ESTROF  2
 [D]Con Tu pode[A/C#]r yo pelearé l[Bm]a batalla de la[G] fe
 [D]Y resistiré[A/C#] al enemigo mi[Bm] victoria está [G]aquí
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [D]¿Lo puedes [A/C#]escuchar? La t[Bm]ierra te[G]mblará
 [D/A]Las puertas se [A/C#]abrirán, a[Bm]lgo está por su[G]ceder
-{comment: CORO}
+{end_of_bridge}
+
+{start_of_chorus: Coro}
 [D]Mientras te[A/C#] cantamos las [Bm]cadenas se romp[G]erán
 [D]Mientras te[A/C#] adoramos las [Bm]murallas [G]caerán
 [D]Dios conmig[A/C#]o estás, Dios conmigo [Bm]estás
@@ -38,3 +46,4 @@ Dios conmigo [G]estás, Dios conmigo [A]estás
 PUENTE=FINAL.
 [D]¿Lo puedes [A/C#]escuchar? La t[Bm]ierra te[G]mblará
 [D]Las puertas[A/C#] se abrirán, a[Bm]lgo está por su[G]ceder
+{end_of_chorus}

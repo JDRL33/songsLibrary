@@ -3,7 +3,7 @@
 {key: C#}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m] [A] [F#m]
 [C#m] [A] [F#m]
 [C#m]We are daughters and sons
@@ -37,7 +37,9 @@ W[C#]alls are coming down
 Walls are coming down
 [A]Oh, oh, oh, oh
 [F#m]Oh, oh, oh, oh 6x
-{comment: Solo}
+{end_of_verse}
+
+{start_of_verse: Solo}
 [C#m] [A] [F#m]
 Sing p[A]raise, we p[C#m]raise
 We fill the sk[E]ies with song from our he[B]arts
@@ -47,6 +49,9 @@ Sing p[A]raise, we p[C#m]raise
 We fill the sk[E]ies with song from our he[B]arts
 Sing pr[A]aise, we pr[C#m]aise
 'Til enemies k[E]now faithful you a[B]re, oh God
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C#m] [A] [F#m]
 [C#m] [A] [F#m]
+{end_of_verse}

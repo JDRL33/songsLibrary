@@ -3,6 +3,7 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A]Every imposter, every contender
 Will f[B]ail to compare with you
 [A]There is no other kingdom
@@ -29,7 +30,9 @@ I h[E]ide, c[C#m]overed by your wings
 It's th[B]ere you fight for me
 [A]Every battle, e[B]very battle is yours
 x2
-{comment: Interlude}
+{end_of_verse}
+
+{start_of_verse: Interludio}
 [A] [B] [C#m] [G#m]
 [B]No gods or idols, no p[C#m]rinces or powers
 Will ha[A]ve my worship
@@ -43,3 +46,4 @@ I h[E]ide, cove[C#m]red by your wings
 It's th[B]ere you fight for me
 [A]Every battle, e[B]very battle is yours
 [A]Every battle, e[B]very battle is yours
+{end_of_verse}

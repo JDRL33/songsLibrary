@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [A4] [A] [A4]
 [A]God is too wise
 To ever be mis[A/E]taken[E]
@@ -46,3 +46,4 @@ I [D]trust in the God who [A]knows what's best
 ( [E]   [F#m7])
 I [D]trust in the God who knows what's best
 ( [A]   [E]   [F#m7] )[D]
+{end_of_verse}

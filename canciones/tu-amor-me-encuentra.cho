@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 Ver[Am]so 1[F][C][G]
 ¿A dónde corr[Am]er?   ¿A dónde hui[F]r?
 No hay luga[C]r a donde ir que tú no me encu[G]entres
@@ -14,7 +14,9 @@ Chorus
 [C]   Tuyo so[G]y por siempre
 [Am]   Tu amor me encuentra  [F] Y me rodea
 [C]  Siempre m[G]e sostiene
-{comment: Instrumental}
+{end_of_verse}
+
+{start_of_verse: Instrumental}
 Ver[Am]so 2[F][C][G]
 Nada pod[Am]rá Fuerza no ha[F]y
 en la inm[C]ensa creación que me separe de t[G]u amor
@@ -52,3 +54,4 @@ Cantar[F]é porque tu am[C]or me encuentra
 Cantar[F]é porque tu am[C]or me encuentra
 [G]y aún en la[Am]s tinieblas
 [F]canto de tu am[C]or pues libre s[G]oy[Fsus2]
+{end_of_verse}

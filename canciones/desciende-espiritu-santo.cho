@@ -3,23 +3,29 @@
 {key: F#}
 {time: 4/4}
 
+{start_of_verse: Intro}
 INTRO: [F#m], , ,[A][F#m][E]
 [D]Dios de gloria y [A]poder,[D]  Mi amado Salva[A]dor
 Te queremos s[E]entir
 [D]Santo Dios de Isr[A]ael,[D] Como en pentecost[A]és
 Llénanos ot[E]ra vez
 De [D]ti, de [A]ti
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [F#m]Desciende espíritu de Di[D]os
 Quémanos c[E]on tu gloria
 [F#m]Desciende Espíritu de Di[E]os y llénanos
 [F#m]Desciende Espíritu de Di[D]os
 Cúbrenos c[E]on tu gloria
 [F#m]Desciende Espíritu de Di[E]os y llénanos
-{comment: PUENTE}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [F#m], , ,[D][F#m][E]
 [F#m]Desciende, [D]desciende             x3
 [F#m]Desciende, [E]desciende
 [F#m]Desciende y llena este lu[D]gar
 Derrama gloria en este al[F#m]tar
 Desciende Espíritu de Di[E]os y llénanos
+{end_of_bridge}

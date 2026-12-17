@@ -3,13 +3,18 @@
 {key: G#}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [B] -  [F#]-  -[G#m][E]
 Estrofa I
 [B]Vini[F#]ste[G#] a [E]mí, escuché tu voz. Todo lo he dejado solo por ti,
 [B]ra[F#]zón[G#m] de [E]vivir encontré en ti. Eres el camino que quiero seguir.
-{comment: Pre-Coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 E G#m F# E G#m F# Derramaste tu sangre, sufriste por mí,
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [B]En[F#] la[G#m] cru[E]z [B]te[F#] en[G#]contré. No puedo evitar, llorar a tus pies, sálvame, límpiame,
 [Eb]Restaura mi alma. Siempre te amaré,
 Estrofa II
@@ -18,3 +23,4 @@ Estrofa II
 [G#m]derr[F#]ama[E]st[G#m]e tu[F#] sangre, sufriste por mi.
 Bridge
 [E]Un[G#m] enc[F#]uen[E]tr[G#m]o gl[F#]orioso quiero tener, un encuentro contigo Jesús
+{end_of_chorus}

@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B]
 [B]  Mighty Warrior
 [B]  Sovereign King
@@ -69,7 +69,9 @@ How great[F#] is Your Name
 [G#m]    Yahweh we love You, Yahweh we love You
 [E]  Yahweh we love You, Yahweh we love You
 [G#m]    Yahweh we love You, Yahweh we love You
-{comment: Interlude 1}
+{end_of_verse}
+
+{start_of_verse: Interludio 1}
 [E]
 [B]  Holy Fire
 [B]  Comforter
@@ -107,7 +109,9 @@ And it sounds like, how great is Your Name
 [F#/A#]       [G#m]Yahweh we love You, Yahweh we love You
 [C#m]      [E]Yahweh we love You, Yahweh we love You
 [F#/A#]       [G#m]Yahweh we love You, Yahweh we love You
-{comment: Interlude 2}
+{end_of_verse}
+
+{start_of_verse: Interludio 2}
 [C#m] [E] [F#/A#] [G#m]
 [C#m] [E] [F#/A#] [G#m]
 [B]  Unto the Great I Am
@@ -120,3 +124,4 @@ How great[F#] is Your Name
 [B]  Unto the Great I Am
 I'm [G#m]singing
 How great[F#] is Your Name[B]
+{end_of_verse}

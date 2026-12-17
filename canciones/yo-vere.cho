@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C#m7] [A] [E] [B]
 Cuando el [C#m7]mundo me rech[A]aza y dice qu[E]e tú no eres re[B]al
 Sigo [C#m7]firme, adel[A]ante pues tu re[E]ino revelar[B]as
@@ -34,3 +34,4 @@ Sé que tú lo cumpli[A]rás, yo veré
 ( [E]   [B]   [C#m7] )[A]
 Yo Ver[C#m]é[A]
 Yo Veré[E][B][C#m7]
+{end_of_verse}

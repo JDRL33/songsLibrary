@@ -3,7 +3,7 @@
 {key: A}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [F] [G] [Am] [G]
 Tu a[F]mor me persigue h[G]oy
 Tu dul[Am]ce voz calma mi tempe[E/G]stad
@@ -46,3 +46,4 @@ Queremos estar [F]en tu presencia
 Perma[G]necer en tu presencia
 Queremos est[Am]ar en tu presencia
 En tu habita[E/G]ción
+{end_of_verse}

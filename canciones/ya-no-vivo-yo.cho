@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [A] [E] [F#m] [D]
 [A]Completamen[E]te te entregas[F#m]te
 Fue tu infinito a[D]mor, fue tu infinito a[A]mor
@@ -30,7 +31,10 @@ Y con [A]Cristo estoy crucifi[C#m]cado
 Él llevó mi pe[D]cado y ahora nue[A]vo [E]soy
 Y con [A]Cristo estoy crucifi[C#m]cado
 Y ya no vivo [D]yo, mas Cristo vive [A]en [E]mí
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 [A]Tomaré mi [C#m]Cruz
 Yo te segui[D]ré, yo te segui[A]ré[E]
 [A]
+{end_of_bridge}

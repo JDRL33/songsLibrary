@@ -3,23 +3,35 @@
 {key: Bb}
 {time: 4/4}
 
+{start_of_verse: Intro}
 Intro:[Bb][D#]
-{comment: verso 1}
+{end_of_verse}
+
+{start_of_verse: Verso 1}
 [Bb]nos congregamos hoy, con[D#] anticipación, clamándote a ti;
 [Bb]deseamos presenciar tu glori[D#]a y majestad, revelada aqui..
-{comment: PRE-coro}
+{end_of_verse}
+
+{start_of_verse: Pre-Coro}
 P[Gm]or ti estam[D#]os aq[Gm]ui, por ti esta[D#]mos cantando..
-{comment: CORO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Bb]ábrenos los cielos, queremos verte,
 [D#]abre las compuertas, el río glorioso..
 d[Gm]e tu corazón, [F]llenando n[Bb]uestra adoración...
-{comment: VERSO 2}
+{end_of_chorus}
+
+{start_of_verse: Verso 2}
 T[Bb]u gloria quiero ver, oh has resplandecer,
 l[D#]os rostros que hay aquí... desci[Bb]ende a este lugar
 y muestra tu verdad, m[D#]iramos hacia ti..
 PRE-
 CORO-
-{comment: PUENTE}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 m[Bb]uestra, muestra, tu gloria..
 [D#]muestra, muestra tu fuerza...
 m[Gm]uestra[F], muestra tu [D#]gloria. oh DIOS
+{end_of_bridge}

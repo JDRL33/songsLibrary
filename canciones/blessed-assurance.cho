@@ -3,12 +3,14 @@
 {key: C}
 {time: 4/4}
 
-{comment: Verso 1}
+{start_of_verse: Verso 1}
 [C]Blessed assurance, Jesus is mine
 O what a [Am7]foretaste[F] of glory divi[G]ne
 [C]Heir of salvation, purchase of God
 Born of His[Dm] Spirit,[G] washed in His [C]blood
-{comment: Verso 2}
+{end_of_verse}
+
+{start_of_verse: Verso 2}
 [C]Perfect submission, all is at rest
 I in my[Am7] Savior [F]am happy and b[G]lessed
 [C]Watching and waiting, looking above
@@ -22,3 +24,4 @@ Ponte:
 [F]Oh what a Savior, Won[C]derful Jesus
 [F]Death could not hold You, Y[Am]ou are victorious
 [F]Praise to the risen K[C]ing
+{end_of_verse}

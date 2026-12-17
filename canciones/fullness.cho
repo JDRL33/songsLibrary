@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Am] [F] [C]
 Full[Am]ness of ete[F]rnal pr[C]omise
 [Am]Stirring in You[F]r sons and d[C]aughters
@@ -35,3 +35,4 @@ One de[Am]sire
 [Am]As we hol[F]d to this assuran[C]ce
 Spirit [G/B]come, Spirit [A/F]come
 S[G/B]pirit come, S[A/F]pirit come
+{end_of_verse}

@@ -3,7 +3,7 @@
 {key: F}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Dm] [Bb] [F]
 [Dm]Necesito tu verdad[Bb][F]
 En mi[Dm] cam[Bb]inar[F]
@@ -25,3 +25,4 @@ Ven    [Dm]  visítan[Bb]os S[F]eñor
 Y mu[Dm]évete aq[Bb]uí[F]
 [Bb]Oh oh oh oh o[C]h o[Dm]h[F]
 [Bb]Ven, vis        [C]ítanos Jesús[Dm][F]
+{end_of_verse}

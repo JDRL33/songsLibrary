@@ -3,7 +3,7 @@
 {key: G}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [B] [E] [G#m] [F#] [E]
 Encon[B]tré agua que da vida, encon[E]tré
 Agua que da vida, encon[G#m]tré
@@ -31,7 +31,9 @@ Cuán hermoso eres [F#]Tú, Señor
 Cuán hermoso eres [E]Tú, Señor
 ( C  dm  am )
 ( F  f/g  c/e  f )
-{comment: Puente}
+{end_of_verse}
+
+{start_of_bridge: Puente}
 Cuán [E]grande es tu [F#]amor
 Nada me [G#m]falta
 Nada me [B/D#]falta
@@ -54,3 +56,4 @@ Jesu[B]cristo, yo me in[G#m]clino
 Cuán hermoso eres [F#]Tú, Señor
 Cuán hermoso eres [E]Tú, Señor
 Añadir que puede terminar en(B)
+{end_of_bridge}

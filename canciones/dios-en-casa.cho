@@ -3,7 +3,7 @@
 {key: C}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [C] [G] [Am] [F]
 [C] [G] [Am] [F]
 [C] [G] [Am] [F]
@@ -55,6 +55,9 @@ Dios est[C]á aq[G]uí
 Se mue[Am]ve [F]aquí
 Hay [C]armonía e[G]n su iglesia hoy
 U[Am]nidos en s[F]u amor
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [C] [G] [Am] [F]
 [C] [G] [Am] [F]
+{end_of_verse}

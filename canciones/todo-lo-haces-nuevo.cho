@@ -3,7 +3,7 @@
 {key: E}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [A] [E] [C#m] [B]
 [C#m]Dios te entrego mis ca[A]rgas
 [E/G#]Te doy mi afli[B]cción
@@ -32,3 +32,4 @@ Tú eres Se[A]ñor, mi [E]Dios, [C#m]todo nuevo ha[B]rás
 ( [A]   [E]  )[B]
 [E/G#]Todo l[A]o haces [E]nuevo, lo haces [B]nuevo
 ( [A]   [E]   [C#m] )[B]
+{end_of_verse}

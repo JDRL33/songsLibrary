@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm9] [G] [D/F#] [A]
 [Bm9] [G] [D/F#] [A]
 [Bm9] [G] [D/F#] [A]
@@ -18,8 +18,11 @@ Suspiro [D]hoje dentro de mim cada[F#m7] minuto conto [G]para ver-te
 V[Bm]em a mim[F#m7], vem a[G] mim
 Suspiro [D]hoje dentro de mim e ca[F#m7]da fibra do me[G]u ser te chama
 :[Bm]Vem a mi[F#m7]m, vem [G]a mim
-{comment: Final}
+{end_of_verse}
+
+{start_of_verse: Final}
 [Bm9] [G] [D/F#] [A]
 [Bm9] [G] [D/F#] [A]
 [D] [F#m7] [G]
 [Bm] [F#m7] [G]
+{end_of_verse}

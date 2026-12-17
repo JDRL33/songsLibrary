@@ -3,7 +3,7 @@
 {key: Db}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Db] [Gb] [Bbm7] [Gb]
 [Db]   We have gathered in the name abo[Gb]ve all names
 The name of Jesus[Bbm7]
@@ -35,3 +35,4 @@ He's on the move[Db]
 [Gb]   If you know He's risen
 Glorify His name
 [Bbm7]     Glorify His name[Ab]
+{end_of_verse}

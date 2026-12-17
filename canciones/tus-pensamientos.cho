@@ -3,7 +3,7 @@
 {key: D}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [Bm] [G] [D] [Em]
 [Bm]Veo en el cielo el li[G]enzo de tus ob[D]ras[Em]
 El firma[Bm]mento está ll[G]eno de Tu gl[D]oria[Em]
@@ -18,3 +18,4 @@ Y  las mont[Bm]añas hab[G]lan de tu gra[D]ndeza[Em]
 Y con tu v[Bm]oz creas[G]te las estre[D]llas[Em]
 Somos ob[Bm]ra d[G]el perfecto am[D]or
 Cantamos, [Bm]ale[G]lu[D]ya
+{end_of_verse}

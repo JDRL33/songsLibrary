@@ -3,10 +3,13 @@
 {key: G}
 {time: 4/4}
 
+{start_of_verse: Verso}
 [G]No hay nada que se pueda compar[C]ar
 Eres mi am[G]or, mi consolador
 Tu estas a[C]quí
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [G]Dulce Espíritu, ven sobre mi
 [C]Inunda to[Am]do este lugar Señor
 Tu glor[G]ia es lo que deseó hoy
@@ -16,3 +19,4 @@ Mi vida cambi[G]ó, y libre soy
 [C]Tu estas aq[Am]uí
 [C]Que tu [G/B]presencia me lle[Am]ne y me tran[G/B]sforme
 [C]Que tu E[G/B]spíritu me i[Am]nunde detu glo[G/B]ria
+{end_of_chorus}

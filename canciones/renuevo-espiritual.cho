@@ -3,6 +3,7 @@
 {key: A}
 {time: 4/4}
 
+{start_of_verse: Verso}
 Nece[A]sario es decir a la gente
 Que la v[C#m]ida se ha vuelto incohe[F#m]rente
 Yo no le[E] hallo sentido a la guerra
@@ -11,7 +12,9 @@ Da lo m[A]ismo ignorancia que ciencia
 Si esta obs[C#m]truye sentir y con[F#m]ciencia
 Te qui[E]siera decir que la tierra
 Requiere un ren[D]uevo para continu[A]ar[Asus][A]
-{comment: Coro}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 No m[F#m]e llames hermano
 Si no act[E]úas como humano
 Haces d[D]año en la tierra
@@ -24,8 +27,11 @@ Y cerr[A]amos los ojos al hambre
 Que a los [C#m]niños les trae mortan[F#m]dad
 Y me d[E]igo que vale la vida
 Si damos mill[D]ones al reino nucle[A]ar[Asus][A]
-{comment: puente}
+{end_of_chorus}
+
+{start_of_bridge: Puente}
 [D]  Si busc[E]amos armon[A]ía[Asus][A]
 [D]  No se enc[E]uentra al dialog[A]ar[Asus][A][Asus]
 [D]  Es prec[E]iso en esta [A]vi-[E/G#]i-da[F#m]
 [Bm]  Un renuevo espirit[E]ual[Esus4][E]
+{end_of_bridge}

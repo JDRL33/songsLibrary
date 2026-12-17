@@ -3,7 +3,7 @@
 {key: B}
 {time: 4/4}
 
-{comment: Intro}
+{start_of_verse: Intro}
 [G] [C/G] [G]
 El m[C/G]undo busqu[G]é
 Y no p[C/G]udo llen[G]arme
@@ -62,3 +62,4 @@ Sé que s[Em7]olo t[C9]ú lo har[G]ás
 Sé que s[Em7]olo t[C9]ú lo har[G]ás
 Sé que s[Em7]olo t[C9]ú lo har[G]ás
 ( [C]   [G]   [C] )[G]
+{end_of_verse}

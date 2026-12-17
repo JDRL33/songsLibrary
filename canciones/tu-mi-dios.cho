@@ -3,13 +3,16 @@
 {key: E}
 {time: 4/4}
 
+{start_of_verse: Intro}
 iNtRo: Em    D     A      C   (2 vEcEs
 EStRoFa:
 [Em]Eres tu mi gran an[A]helo; [Am]Mi confianza
 [Em]Todo l[E-/D]o que soy te a[C]dorará y te [A]cantará
 [Em]Nunca yo dejaré de [A]decirte todo[Am] lo que siento
 [Em]Siempre te[E-/D] amaré, [C]toda mi vida te[A] pertenece
-{comment: cOrO}
+{end_of_verse}
+
+{start_of_chorus: Coro}
 [Em]   Tu mi DIOS [D]eres la razón de mi [A]existencia y mi alegría
 [Em]   Cantaré, te[D] daré por siempre ca[A]da instante de mi vida
 [Em]   Tu mi DIOS [D]eres la razón de mi [A]existencia y mi alegría
@@ -25,3 +28,4 @@ del coro asi:
 [Em]Y cua[D]ndo ha[A]cen el coro l[Em]a bat[D/F#]ería y la[A] guit[C]arra es así:
 [Em]   Tu mi DIOS eres la razón de mi [A]existencia y mi alegría
 [Em]   Cantaré, te daré por siempre ca[A]da instante [C]de mi vida
+{end_of_chorus}
